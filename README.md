@@ -11,7 +11,7 @@ One AI system failed an easy test in 2% of cases. Another failed a hard test in 
 - **Forms matter.** An answer form that did not offer "can't tell" got more false winners (13.5% against 4.0%).
 - **A warning has a price.** "First check whether the two tests measured the same thing" removed the plain mistakes, and also made models doubt fair comparisons.
 
-Limits: 40 invented pairs, clear one-sentence differences, and marks given by an AI model. The finding on human help was noticed in the results and not planned.
+Limits: 40 invented pairs, clear one-sentence differences, and marks given by an AI model. The finding on human help was noticed in the results and not planned. In a [later repeat](https://github.com/VishnuR23/ten-other-wordings), four other ways to describe the help gave the mistake in 0% to 20% of answers, against 37% for our sentence.
 
 ## What is here
 
