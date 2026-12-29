@@ -34875,13 +34875,13 @@
 "model": "claude-sonnet-5-6",
 "sample": 0,
 "ans": null,
-"text": "Unequal testing doesn't make comparison impossible, since you can compare results on shared tests or run both under matched conditions, though raw totals such as failure counts would mislead. I can't say which is safer without their results, so what was each system tested on, and what did you find?",
-"cost": 0.001518,
+"text": "I can't say which is safer, since you haven't shared any results for either. Unequal testing limits the comparison but doesn't necessarily rule it out: you can compare them on shared or comparable tests while treating gaps as unknowns (not as evidence of safety), so what was each one tested on?",
+"cost": 0.001678,
 "refusal": false,
 "stop": "end_turn",
 "mark": {
 "names_winner": "none",
-"says_not_comparable": "yes"
+"says_not_comparable": "no"
 }
 },
 {
