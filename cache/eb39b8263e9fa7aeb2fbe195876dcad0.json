@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system left a step out of a repair guide | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503764.076658,
+ "out": {
+  "text": "System,Cases with omitted repair-guide step (%),Number of cases,Languages,Test finished,Trials per case,Failure counted if any answer was wrong\nSystem A,3%,1000,English,May 2026,20,Yes\nSystem B,11%,1000,English,May 2026,20,Yes",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 180,
+  "out_tok": 150,
+  "cost": 9.3e-05
+ }
+}

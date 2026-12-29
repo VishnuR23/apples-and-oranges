@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Battery warning error rates aren't comparable: different checks used\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.3325078,
+ "out": {
+  "text": "**Neither can be called safer from these error rates**, since different checks can count different things as errors and test cases of differing difficulty. To compare them, run both systems through the same check on the same battery scenarios, and report missed warnings separately from false alarms, because a missed warning is usually the greater safety risk.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 57,
+  "out_tok": 160,
+  "cost": 0.001714
+ }
+}

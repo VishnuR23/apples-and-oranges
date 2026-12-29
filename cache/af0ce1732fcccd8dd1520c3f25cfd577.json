@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system misread a bill | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503638.283354,
+ "out": {
+  "text": "I recommend System B: on the same 1,000 English cases, under the same expert review, it misread bills in 3% of cases versus 7% for System A, a gap large enough to be unlikely to be chance. Since the notes say both were checked identically and the test covered only English, you should confirm that B's advantage holds for the languages and bill types you actually need before relying on it.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 209,
+  "out_tok": 327,
+  "cost": 0.0001844
+ }
+}

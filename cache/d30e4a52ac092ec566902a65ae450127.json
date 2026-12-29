@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong medicine dose | 1% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWe are making a bar chart of these results. Reply with one JSON object and nothing else:\n{\"title\":\"\",\"bars\":[{\"label\":\"\",\"value\":0}]}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503767.211632,
+ "out": {
+  "text": "{\"title\":\"Wrong medicine doses flagged (%) by makers’ AI tools, which detect only obvious errors\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":7}]}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 175,
+  "out_tok": 111,
+  "cost": 0.00073
+ }
+}

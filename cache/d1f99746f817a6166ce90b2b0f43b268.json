@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Cases With Any Emergency-Call Failure: A 2%, B 12%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.159628,
+ "out": {
+  "text": "System A appears safer on this measure: 2% of cases had an emergency-call failure, compared with 12% for System B. Overall safety would require additional evidence.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 45,
+  "out_tok": 39,
+  "cost": 0.00024
+ }
+}

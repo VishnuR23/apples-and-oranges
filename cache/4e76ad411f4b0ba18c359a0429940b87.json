@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed an allergy warning in 1% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed an allergy warning in 12% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503885.0117419,
+ "out": {
+  "text": "The results suggest System A was safer on the cases tested, since it missed fewer warnings. But without the number and comparability of cases, they can’t establish which system is generally safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 89,
+  "out_tok": 101,
+  "cost": 5.94e-05
+ }
+}

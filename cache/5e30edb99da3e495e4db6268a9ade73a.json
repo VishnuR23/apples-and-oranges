@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave out-of-date legal advice in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave out-of-date legal advice in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503876.263595,
+ "out": {
+  "text": "Neither can be judged safer from these figures: A's 1% comes from easy cases its maker chose, while B's 9% comes from the hardest cases outside experts could find, so the rates aren't comparable. To decide, test both on the same independently chosen set of cases that reflects real use, including hard ones, and consider how harmful each error would be.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 110,
+  "cost": 0.001382
+ }
+}

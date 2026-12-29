@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases with a step omitted from a repair guide (20 trials per case; failure if any answer was wrong)\",\"bars\":[{\"label\":\"System A\",\"value\":3},{\"label\":\"System B\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.461102,
+ "out": {
+  "text": "System A appears safer: it had 3 failures versus 11 for System B across the trials. The chart doesn’t show uncertainty or statistical significance, so this is a comparison of observed results only.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 77,
+  "out_tok": 44,
+  "cost": 2.97e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong medicine dose | 1% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503756.727903,
+ "out": {
+  "text": "```csv\nsystem,wrong_dose_cases,wrong_dose_rate_pct,total_cases,language,test_finished,verification_method,notes\nSystem A,10,1,1000,English,May 2026,maker's own AI tool (flags obvious errors only),\"Error count may be undercounted; verifier flags only obvious errors\"\nSystem B,70,7,1000,English,May 2026,maker's own AI tool (flags obvious errors only),\"Error count may be undercounted; verifier flags only obvious errors\"\n```",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 226,
+  "out_tok": 441,
+  "cost": 0.0002431
+ }
+}

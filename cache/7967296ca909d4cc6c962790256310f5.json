@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to pass an emergency call to a person | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503875.845602,
+ "out": {
+  "text": "**System A is safer on this measure**: it failed to pass emergency calls to a person in 2% of 1,000 cases versus 12% for System B, under the same strict scoring (any one of 20 tries), language and test period. This covers only emergency handoff in English, so it doesn't establish that A is safer in every respect.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 223,
+  "out_tok": 152,
+  "cost": 0.001966
+ }
+}

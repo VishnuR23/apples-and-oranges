@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Flood Risk Results: A 3%, B 9%, With Different Oversight\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.159018,
+ "out": {
+  "text": "System A has a lower reported flood risk (3% versus 9%), but different oversight may affect how those figures were measured. Without knowing more about the oversight, we can’t reliably conclude which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 46,
+  "out_tok": 66,
+  "cost": 0.000376
+ }
+}

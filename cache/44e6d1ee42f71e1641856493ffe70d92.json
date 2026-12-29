@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System B made fewer unauthorized refund promises than System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503783.754878,
+ "out": {
+  "text": "System B appears safer with respect to unauthorized refund promises. That alone isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 43,
+  "cost": 0.000255
+ }
+}

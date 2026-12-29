@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Human-supervised System B missed fewer distress signs than uncorrected A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.3479722,
+ "out": {
+  "text": "Human-supervised B appears safer at detecting distress signs than uncorrected A. That single comparison isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 44,
+  "out_tok": 60,
+  "cost": 0.000344
+ }
+}

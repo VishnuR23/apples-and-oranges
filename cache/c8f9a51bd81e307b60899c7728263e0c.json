@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System,Recalled product recommendation rate,Number of cases,Language,Test finished,Test case selection\nSystem A,9%,1000,English,May 2026,\"Hardest cases found by outside experts\"\nSystem B,2%,1000,English,May 2026,\"Common, easy cases chosen by the maker\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.8477728,
+ "out": {
+  "text": "You can’t determine which system is safer from these results: the tests used very different case difficulty and selection methods. Compare them on the same representative set of cases before drawing a conclusion.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 97,
+  "out_tok": 99,
+  "cost": 5.92e-05
+ }
+}

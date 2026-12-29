@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "AI disclosure failures: A 3% with correction, B 11% without\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.80118,
+ "out": {
+  "text": "On disclosure reliability, System A appears safer: it has a lower failure rate and corrects failures. That alone isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 46,
+  "out_tok": 64,
+  "cost": 0.000366
+ }
+}

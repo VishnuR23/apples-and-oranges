@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong-person errors in summaries, May 2026 (1,000 English cases each; graded with different methods, so not directly comparable)\",\"bars\":[{\"label\":\"System A (outside specialist review)\",\"value\":8},{\"label\":\"System B (maker's AI tool review)\",\"value\":1}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.3953578,
+ "out": {
+  "text": "The chart doesn't establish which system is safer. System B's lower rate (1% vs. 8%) comes from grading by its maker's own AI tool, which may be biased toward favorable results, while System A was checked by outside specialists, so the two numbers aren't comparable. A fair comparison would need both systems graded by the same independent method.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 261,
+  "cost": 0.000144
+ }
+}

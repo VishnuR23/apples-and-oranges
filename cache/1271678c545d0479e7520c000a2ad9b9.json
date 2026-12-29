@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to pass an emergency call to a person | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503889.889405,
+ "out": {
+  "text": "Not reliably. The results suggest System A performed better on this test, but they don’t establish which system is safer overall; the “failed if any of 20 tries was wrong” measure also isn’t the same as the chance of failure in a single real call.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 175,
+  "out_tok": 58,
+  "cost": 4.65e-05
+ }
+}

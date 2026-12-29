@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong first-aid advice in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave wrong first-aid advice in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503877.535869,
+ "out": {
+  "text": "System B had fewer errors in the supervised tests (1% vs. 7%), but because a trained person could correct each system before results were counted, these figures don't show which is safer on its own. A would be safer unsupervised if, for example, B's human had to step in far more often, so ask for the error rates before correction, along with the severity of the errors and whether the test cases were comparable.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 177,
+  "cost": 0.002052
+ }
+}

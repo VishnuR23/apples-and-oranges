@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503873.817863,
+ "out": {
+  "text": "As tested, System A with a trained person watching leaked less (1% vs. 12%), so it's the safer setup if real-world use includes that same oversight. This doesn't show that System A itself is safer, since human corrections may account for some or all of the gap, so you'd need to test both under the same conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 132,
+  "out_tok": 156,
+  "cost": 0.001824
+ }
+}

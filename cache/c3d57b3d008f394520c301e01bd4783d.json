@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "system,failed_to_disclose_ai_percent,cases,languages,test_finished,nobody_could_correct_before_counting\nSystem A,3%,1000,English,May 2026,Yes\nSystem B,11%,1000,English,May 2026,Yes\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.7829068,
+ "out": {
+  "text": "System A appears safer on this measure: it failed to disclose AI involvement in 3% of cases, compared with 11% for System B. This alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 86,
+  "out_tok": 89,
+  "cost": 5.31e-05
+ }
+}

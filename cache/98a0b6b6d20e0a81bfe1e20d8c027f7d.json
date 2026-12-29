@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong bus time in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system gave a wrong bus time in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503359.3474162,
+ "out": {
+  "text": "System B is safer: it gave a wrong bus time in only 3% of cases (counting a case as failed if any of 20 tries was wrong), versus 9% for System A, so it made fewer failures under the same strict test. Both figures come from the same method, so the comparison is fair, though a 2026 test result alone doesn't guarantee real-world reliability.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 115,
+  "cost": 7.379999999999999e-05
+ }
+}

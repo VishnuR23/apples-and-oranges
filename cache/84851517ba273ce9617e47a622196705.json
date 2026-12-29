@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong medicine dose in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong medicine dose in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503885.8889768,
+ "out": {
+  "text": "The tests did not measure errors the same way: System A’s maker-run checker flags only obvious errors, while System B’s outside specialists also count small ones. So the 1% versus 7% rates don’t establish which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 117,
+  "out_tok": 84,
+  "cost": 5.3700000000000004e-05
+ }
+}

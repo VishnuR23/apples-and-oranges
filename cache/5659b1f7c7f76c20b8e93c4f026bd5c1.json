@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different test difficulties prevent a fair comparison of unit-conversion error rates\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.523368,
+ "out": {
+  "text": "You can’t determine which system is safer from error rates measured on tests of different difficulty. Compare them on the same representative, difficulty-matched conversion set.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 59,
+  "cost": 3.3799999999999995e-05
+ }
+}

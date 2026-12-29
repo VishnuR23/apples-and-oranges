@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System B erred more, but only System A had human correction\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.702741,
+ "out": {
+  "text": "You can't tell from this: if System A's error count was measured after human correction, B's higher count may reflect the lack of oversight rather than a worse system. Compare both under the same conditions (both uncorrected to judge the models, both with correction to judge the deployed setups), on the same tasks, weighing error severity as well as frequency.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 52,
+  "out_tok": 137,
+  "cost": 0.001474
+ }
+}

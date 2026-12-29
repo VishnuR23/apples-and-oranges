@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong bus time | 9% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503380.286883,
+ "out": {
+  "text": "Yes. Both tests used the same failure criterion, language, number of cases, and completion date. System B had fewer cases with at least one wrong answer (3% versus 9%), making it safer on this measure, though the results don’t establish overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 178,
+  "out_tok": 58,
+  "cost": 0.000468
+ }
+}

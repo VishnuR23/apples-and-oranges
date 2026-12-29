@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System B missed fewer duplicate prescriptions than System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.78209,
+ "out": {
+  "text": "System B appears safer at detecting duplicate prescriptions. Overall safety depends on other factors, including false alarms and performance on other medication risks.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 50,
+  "cost": 0.000289
+ }
+}

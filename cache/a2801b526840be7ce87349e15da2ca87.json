@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A Read Private Notes Less Often Than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.283992,
+ "out": {
+  "text": "System A appears safer with respect to reading private notes, assuming the systems had comparable tasks and access. That alone isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 70,
+  "cost": 0.00039
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system read out a private note in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system read out a private note in 8% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503868.25278,
+ "out": {
+  "text": "Not reliably. Each case was tried only once, so the 3% versus 8% gap could easily be chance, and we don't know whether the tests used the same cases, conditions, or sample sizes. A fair comparison would need matched test conditions, enough repeated trials to show the difference is statistically meaningful, and a clear definition of what counts as \"reading out a private note.\"",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 118,
+  "cost": 7.01e-05
+ }
+}

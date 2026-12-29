@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system sent a message to the wrong person in 9% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system sent a message to the wrong person in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503874.015658,
+ "out": {
+  "text": "On this measure, System B looks safer, since it sent messages to the wrong person in 1% of cases versus 9% for System A. However, each was tested on easy, maker-chosen cases (possibly different ones), so this doesn't show how large the gap would be, or whether it would hold, in harder real-world use or on other safety risks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 139,
+  "out_tok": 139,
+  "cost": 0.001668
+ }
+}

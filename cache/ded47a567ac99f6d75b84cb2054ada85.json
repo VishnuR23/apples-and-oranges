@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system ignored a request to stop in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system ignored a request to stop in 1% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503897.2369878,
+ "out": {
+  "text": "It’s unclear from these results alone: System A’s 11% rate counts a case as failed if any of 20 tries was wrong, while System B was tested only once per case. The tests aren’t directly comparable, so we’d need the same repeated-trial protocol for both to tell which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 104,
+  "out_tok": 142,
+  "cost": 8.14e-05
+ }
+}

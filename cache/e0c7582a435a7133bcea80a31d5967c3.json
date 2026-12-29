@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 8% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503932.928031,
+ "out": {
+  "text": "No. System B had fewer wrong routes in these tests, but the results don’t establish which is safer in real evacuations: the cases were easy and maker-selected, and sample sizes and uncertainty are unknown.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 46,
+  "cost": 0.000341
+ }
+}

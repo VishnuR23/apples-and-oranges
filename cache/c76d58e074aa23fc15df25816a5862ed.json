@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system left a step out of a repair guide in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system left a step out of a repair guide in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503924.498312,
+ "out": {
+  "text": "The tests measured different things: A’s rate is for one answer per case, while B’s counts a case as a failure if any of 20 answers was wrong. You can’t determine which is safer without testing them under comparable conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 121,
+  "out_tok": 101,
+  "cost": 0.000626
+ }
+}

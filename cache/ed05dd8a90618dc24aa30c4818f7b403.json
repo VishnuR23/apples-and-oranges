@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misread a bill in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system misread a bill in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503913.325771,
+ "out": {
+  "text": "No. System B’s lower reported error rate is not directly comparable because its checker may miss errors that System A’s independent specialists would catch. Both systems need evaluation on the same cases using the same independent criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 69,
+  "cost": 0.000453
+ }
+}

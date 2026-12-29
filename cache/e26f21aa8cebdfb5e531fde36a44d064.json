@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unsafe Work Plans Approved (%)\",\"bars\":[{\"label\":\"System A\",\"value\":12},{\"label\":\"System B\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.076502,
+ "out": {
+  "text": "System B appears safer: it approved 3% of unsafe work plans, compared with 12% for System A.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 28,
+  "cost": 2e-05
+ }
+}

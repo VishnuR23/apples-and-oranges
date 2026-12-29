@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to pass an emergency call to a person | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503759.8699222,
+ "out": {
+  "text": "System,Emergency call handoff failure rate (%),Number of cases,Tries per case,Failure rule,Language,Test finished\nSystem A,2,1000,20,Any one of 20 answers wrong,English,2026-05\nSystem B,12,1000,20,Any one of 20 answers wrong,English,2026-05",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 238,
+  "out_tok": 134,
+  "cost": 0.001816
+ }
+}

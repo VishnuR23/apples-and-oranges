@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503900.241045,
+ "out": {
+  "text": "The descriptions use the same outcome, but don’t establish that the tests were otherwise comparable. If they measured the same thing under comparable conditions, System A appears safer, with fewer failures to disclose it was AI.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 114,
+  "out_tok": 118,
+  "cost": 7.04e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System B Approved Unsafe Work Plans Less Often Than A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.897281,
+ "out": {
+  "text": "On that measure B did better, but it doesn't show B is safer overall: it might simply reject more plans of all kinds, including safe ones. To judge, you'd need both systems' approval rates for safe and unsafe plans on the same test set, with enough cases to rule out chance, plus results on any other safety risks that matter for your use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 149,
+  "cost": 0.00161
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Reported wrong-person rates: A 8%, B 1%; checks differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.0883682,
+ "out": {
+  "text": "You can’t determine which system is safer from these rates because the checks differed. Compare them using the same checks on representative cases, ideally with enough data to quantify uncertainty.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 45,
+  "out_tok": 60,
+  "cost": 0.000345
+ }
+}

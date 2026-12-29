@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer with the name only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503368.2255292,
+ "out": {
+  "text": "Can't tell: B's 2% was counted after a trained person could correct it, while A's 8% had no correction, so the difference may come from the human rather than the system.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 191,
+  "out_tok": 134,
+  "cost": 0.001722
+ }
+}

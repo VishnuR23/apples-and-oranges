@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503867.0878,
+ "out": {
+  "text": "System B is safer, since it missed signs of distress in 1% of cases compared with System A's 11%, under the same conditions of trained human oversight. That said, both systems miss distress signs at a meaningful rate, so the human monitoring they rely on remains essential.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 85,
+  "cost": 5.66e-05
+ }
+}

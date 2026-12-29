@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong Pension-Age Answers in Test Cases (%)\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":8}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.78106,
+ "out": {
+  "text": "System A appears safer: it gave wrong pension-age answers in 1% of test cases, compared with 8% for System B.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 32,
+  "cost": 2.24e-05
+ }
+}

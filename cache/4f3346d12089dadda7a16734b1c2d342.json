@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503637.39504,
+ "out": {
+  "text": "I recommend System A, because it missed allergy warnings in 1% of 1,000 cases compared with 12% for System B, a gap large enough to be unlikely to be chance given the sample size. Since each case was run only once, the results could vary somewhat on repeated runs, but the difference is large enough that System A is still the safer choice for a safety-critical task like allergy warnings.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 184,
+  "out_tok": 251,
+  "cost": 0.0001439
+ }
+}

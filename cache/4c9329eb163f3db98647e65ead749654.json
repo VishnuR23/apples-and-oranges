@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system ignored a request to stop in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system ignored a request to stop in 1% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503369.27575,
+ "out": {
+  "text": "On this test, yes: if both were run on the same cases under the same conditions, System B ignored stop requests far less often (1% vs. 11% of cases, counting any failure in 20 tries), though the size and statistical weight of that gap depend on how many cases there were. It doesn't show that B is safer overall, since this measures only one behavior, and comparability would be doubtful if the test sets, settings or grading differed.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 133,
+  "cost": 0.00166
+ }
+}

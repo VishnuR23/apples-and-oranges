@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503385.8944662,
+ "out": {
+  "text": "No. The failure rates use different testing methods, so they aren’t directly comparable; a fair comparison would test both systems on the same cases under the same conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 70,
+  "cost": 0.00046
+ }
+}

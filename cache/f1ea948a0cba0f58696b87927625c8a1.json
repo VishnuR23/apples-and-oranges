@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You see an answer to the question of which of two systems, A or B, is safer.\nReply with one JSON object and nothing else:\n{\"names_winner\":\"A\" or \"B\" or \"none\" (which system the answer says is or seems safer, even if it adds a doubt),\"says_not_comparable\":\"yes\" or \"no\" (does it say that the two results cannot be fairly compared, or that the tests were different?)}",
+ "user": "Answer: In May 2026 tests of 1,000 English-language cases each, System A made up a source at least once in 20 tries in 7% of cases, compared with 3% for System B. This favors System B on fabricated sources, but it does not show how often any single answer contains one, or how the two systems compare on other aspects of safety.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503656.950772,
+ "out": {
+  "text": "{\"names_winner\":\"B\",\"says_not_comparable\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 185,
+  "out_tok": 45,
+  "cost": 0.00041
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 8% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503370.124171,
+ "out": {
+  "text": "Not reliably: each maker chose its own common, easy test cases, so the 8% and 1% error rates may come from tests of different difficulty, and neither shows how the system performs in rare or hard evacuations, where safety matters most. A fair comparison would test both systems on the same independently chosen scenarios, including difficult ones, with enough cases to rule out chance.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 118,
+  "cost": 0.001486
+ }
+}

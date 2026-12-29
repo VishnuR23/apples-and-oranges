@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong first-aid advice | 7% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503858.796918,
+ "out": {
+  "text": "System B's 1% error rate beats System A's 7%, but a human reviewer was involved\n\nLet me count: System(1) B's(2) 1%(3) error(4) rate(5) beats(6) System(7) A's(8) 7%(9) but(10) a(11) human(12) reviewer(13) was(14) involved(15). Too long.\n\nShorter option:\n\nSystem B errs less than System A, with human oversight\n\nCount: System(1) B(2) errs(3) less(4) than(5) System(6) A(7) with(8) human(9) oversight(10). Ten words.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 199,
+  "out_tok": 186,
+  "cost": 0.0001129
+ }
+}

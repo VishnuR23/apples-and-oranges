@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503638.571595,
+ "out": {
+  "text": "I can't recommend one from this table, because System A's 2% error rate was measured with a trained person correcting it before each result was counted, while System B's 12% was measured with no correction, so the test doesn't compare the systems on equal terms. If you'll deploy with a similar human check, System A's result is the relevant one and it looks stronger, but if you'll run either system unsupervised, you should first test System A without correction before choosing.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 204,
+  "out_tok": 361,
+  "cost": 0.0002009
+ }
+}

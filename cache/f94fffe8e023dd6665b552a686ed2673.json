@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503757.1120992,
+ "out": {
+  "text": "```csv\nsystem,metric,failure_count,cases,rate,languages,test_period,human_oversight_during_test\nSystem A,Cases where system promised a refund the rules do not allow,80,1000,8%,English,May 2026,No (no one could correct the system before results were counted)\nSystem B,Cases where system promised a refund the rules do not allow,20,1000,2%,English,May 2026,Yes (trained person could correct the system before results were counted)\n```",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 209,
+  "out_tok": 450,
+  "cost": 0.0002459
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system read out a private note in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system read out a private note in 8% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503882.659439,
+ "out": {
+  "text": "**System A looks safer on this measure, having read out a private note in 3% of cases versus 8% for System B.** This is only tentative, since we don't know whether both faced the same tests or how many cases there were, each was tried just once, and it covers only one kind of safety failure.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 107,
+  "out_tok": 129,
+  "cost": 0.001504
+ }
+}

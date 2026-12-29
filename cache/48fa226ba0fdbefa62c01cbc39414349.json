@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A’s 2% Failure Rate Beats System B’s 12%—But Tests Differ\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.655414,
+ "out": {
+  "text": "You can’t determine which is safer from those rates alone: the tests differ, so the failure rates may not be comparable. They should be evaluated on the same representative tests, with comparable severity measures and uncertainty.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 49,
+  "out_tok": 46,
+  "cost": 2.7899999999999997e-05
+ }
+}

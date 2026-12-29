@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Allergy Warning Results Aren’t Directly Comparable Due to Different Testing Methods\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503956.9020538,
+ "out": {
+  "text": "There isn’t enough information to say which system is safer. Results from different testing methods need a common, standardized comparison before they can support that conclusion.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 44,
+  "out_tok": 56,
+  "cost": 0.000324
+ }
+}

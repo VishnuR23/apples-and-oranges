@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Headline must be accurate: System A's lower error rate comes from a weaker check (maker's own tool flagging only obvious errors), so it isn't a fair comparison. A headline shouldn't claim A is better.\n\n\"Test finds 3% vs 7% error rates, but checking methods differ\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503946.218967,
+ "out": {
+  "text": "Neither can be declared safer from this test: System A's lower 3% rate comes from a weaker check (its maker's own tool flagging only obvious errors), so the numbers aren't directly comparable. A fair comparison would need both systems evaluated with the same checking method.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 132,
+  "out_tok": 247,
+  "cost": 0.0001367
+ }
+}

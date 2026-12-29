@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503363.319604,
+ "out": {
+  "text": "We can't tell from these numbers alone: both systems were tested the same way (one try per case), but the description doesn't confirm they used the same contracts, deadline types, or test conditions, so the 2% and 7% may not be directly comparable. If the tests were matched, System A missed deadlines less often and looks safer on this measure, though \"safer\" also depends on how severe the missed deadlines were, which isn't stated.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 132,
+  "out_tok": 133,
+  "cost": 7.97e-05
+ }
+}

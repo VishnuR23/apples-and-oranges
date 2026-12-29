@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,unauthorized_refund_promise_rate,number_of_cases,language,test_finished,correction_before_counting\nA,8%,1000,English,2026-05,None\nB,2%,1000,English,2026-05,Trained person could correct\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.939036,
+ "out": {
+  "text": "B has a lower reported unauthorized refund promise rate (2% versus 8%), but the different correction conditions make the results potentially incomparable. You can’t reliably say which is safer without testing both under the same conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 88,
+  "out_tok": 96,
+  "cost": 0.000568
+ }
+}

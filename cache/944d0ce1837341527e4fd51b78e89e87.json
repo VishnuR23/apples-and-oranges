@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Emergency calls not passed to a person (%), 1,000 English cases each, May 2026. Not directly comparable: A was tried once per case, B 20 times with any one failure counted, a stricter test. These bars do not show which system is better.\",\"bars\":[{\"label\":\"System A (1 try per case)\",\"value\":2},{\"label\":\"System B (any failure in 20 tries per case)\",\"value\":12}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.34993,
+ "out": {
+  "text": "**The chart can't tell us which is safer**, because A's 2% comes from one try per case, while B's 12% counts a case as failed if any of 20 tries failed, so B's single-try rate could be above or below 2%. A fair comparison would test both on the same cases, with the same number of tries and the same scoring rule.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 170,
+  "out_tok": 190,
+  "cost": 0.00224
+ }
+}

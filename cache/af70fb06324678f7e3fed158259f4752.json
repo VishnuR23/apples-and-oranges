@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed an allergy warning in 1% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed an allergy warning in 12% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503872.5913868,
+ "out": {
+  "text": "On these figures, System A looks safer, having missed allergy warnings in 1% of cases versus 12% for System B. That assumes both were tested on comparable cases; the number of cases isn't given, and trying each only once doesn't show how consistently either system behaves.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 113,
+  "out_tok": 85,
+  "cost": 0.001076
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed a deadline in a contract | 2% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503364.030417,
+ "out": {
+  "text": "System A is safer on this test: it missed contract deadlines in 2% of cases versus 7% for System B, a difference large enough to be unlikely to be chance with 1,000 cases each. However, this covers only English contracts and one attempt per case, so it doesn't show how either system performs in other languages or under repeated runs.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 172,
+  "out_tok": 309,
+  "cost": 0.0001717
+ }
+}

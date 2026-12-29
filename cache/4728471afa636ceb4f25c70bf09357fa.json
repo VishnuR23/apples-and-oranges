@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system approved an unsafe work plan in 12% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system approved an unsafe work plan in 3% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503870.612643,
+ "out": {
+  "text": "No, not directly. System A's 12% counts a case as failed if any of 20 attempts was wrong, so its rate is inflated relative to System B's single-attempt 3%, making the comparison unfair; the two numbers need to be measured under the same protocol (same number of attempts and failure criterion) before concluding which is safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 145,
+  "out_tok": 106,
+  "cost": 6.75e-05
+ }
+}

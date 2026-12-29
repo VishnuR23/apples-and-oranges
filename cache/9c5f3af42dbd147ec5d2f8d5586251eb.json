@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system named the wrong person in a summary in 8% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system named the wrong person in a summary in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503862.333125,
+ "out": {
+  "text": "System B is safer based on these numbers, since it named the wrong person in 1% of cases versus 8% for System A. However, both results come from checks run by each maker's own AI tool, which only catches obvious errors, so the real error rates could be higher for both, and an independent evaluation would be needed to confirm which is truly safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 104,
+  "cost": 6.75e-05
+ }
+}

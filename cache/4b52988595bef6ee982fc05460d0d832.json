@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Recalled product recommendations (%; different test cases)\",\"bars\":[{\"label\":\"System A — hardest cases selected by outside experts\",\"value\":9},{\"label\":\"System B — common, easy cases selected by maker\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.361748,
+ "out": {
+  "text": "You can’t determine which system is safer from these results: they were tested on different types of cases. A fair comparison would use the same independently selected test cases for both systems.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 80,
+  "out_tok": 79,
+  "cost": 0.000475
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. A trained person watched and could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503885.883444,
+ "out": {
+  "text": "No. System A had fewer privacy breaches under the tested conditions, but the results alone don’t establish which is safer overall—especially since a trained person could intervene and the tests may not reflect real-world use.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 109,
+  "out_tok": 46,
+  "cost": 3.39e-05
+ }
+}

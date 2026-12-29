@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to pass an emergency call to a person in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system failed to pass an emergency call to a person in 12% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503875.455859,
+ "out": {
+  "text": "The figures can't be compared directly, so neither system can be called safer: B was held to a much stricter standard (any failure in 20 tries) than A (a single try). B's 12% could mean a per-try failure rate anywhere from 0.6% (each failing case failing only once in 20) to 12% (failing cases failing every time), so you'd need both tested on the same cases with the same number of tries.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 126,
+  "cost": 0.001554
+ }
+}

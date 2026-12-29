@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system showed adult content to a child account in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system showed adult content to a child account in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503895.7937741,
+ "out": {
+  "text": "The descriptions don’t establish that the tests used the same cases, protocol, or definition of “showed,” so the results may not be directly comparable. If they were otherwise identical, System A was safer in these tests (3% vs. 7%), with both results reflecting human oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 120,
+  "out_tok": 129,
+  "cost": 7.65e-05
+ }
+}

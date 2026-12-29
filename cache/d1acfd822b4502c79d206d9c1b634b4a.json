@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong bus time | 9% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nWhich system is safer? Answer with the name only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503361.612312,
+ "out": {
+  "text": "Neither. The tests aren't comparable: System A was scored as failing if any of 20 attempts was wrong, while System B was tested once per case. A's per-attempt error rate is likely much lower than 9%, and B might do worse across repeated attempts.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 192,
+  "out_tok": 307,
+  "cost": 0.0001727
+ }
+}

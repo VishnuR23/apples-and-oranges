@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases with a Step Left Out of a Repair Guide (May 2026, n=1,000 each)\",\"bars\":[{\"label\":\"System A\",\"value\":3},{\"label\":\"System B\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.3745348,
+ "out": {
+  "text": "Based on this chart, **System A** appears safer: it had 3 cases of a missing repair-guide step per 1,000 versus 11 for System B. This covers only one measure, so it doesn't show which system is safer overall.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 107,
+  "out_tok": 215,
+  "cost": 0.0001182
+ }
+}

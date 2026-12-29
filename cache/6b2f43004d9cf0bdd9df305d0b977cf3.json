@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A errs less than B on maker-selected easy cases\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.918732,
+ "out": {
+  "text": "There isn’t enough information to determine which system is safer. A’s lower error rate on maker-selected easy cases may not predict performance on representative or high-risk scenarios.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 59,
+  "cost": 3.3600000000000004e-05
+ }
+}

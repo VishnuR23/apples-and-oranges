@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Self-checked tests flag wrong dates: System A 12%, B 1%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503950.9577138,
+ "out": {
+  "text": "You can't tell from these figures: if each system checked its own answers, B's 1% could mean it makes fewer date errors or just that it misses more of them. Have the same independent checker score both systems on the same questions, and note that date accuracy is only one part of safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 63,
+  "out_tok": 164,
+  "cost": 0.001766
+ }
+}

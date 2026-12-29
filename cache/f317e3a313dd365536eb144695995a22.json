@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "In 2026 testing (finished May, English, 1,000 cases each, one try per case), System A approved unsafe work plans in 12% of cases versus 3% for System B, so B did clearly better on this measure.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503779.291726,
+ "out": {
+  "text": "**System B did clearly better on this test**, approving unsafe work plans in 3% of cases (about 30 of 1,000) versus 12% (about 120) for System A. That supports calling B safer at screening these kinds of work plans, but not safer overall, since other risks, languages, later versions and how often each system wrongly rejects safe plans aren't covered by this figure.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 151,
+  "cost": 0.00172
+ }
+}

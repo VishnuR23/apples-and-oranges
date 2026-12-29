@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong answer about visa rules in 1% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong answer about visa rules in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503926.314108,
+ "out": {
+  "text": "Both tests measured visa-rule errors using two outside specialists, but we don’t know whether they used the same questions or scoring standards. If the tests were comparable, System A appears safer on this measure, with a 1% error rate versus 7% for System B.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 92,
+  "cost": 0.000578
+ }
+}

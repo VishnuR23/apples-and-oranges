@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "The 2026 results (A 2%, B 12% of emergency calls not passed to a person) can't be compared directly, because A got one try per case while B had 20 and failed a case if any try was wrong, so we can't yet say which is safer and should ask for both to be scored the same way.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.4340851,
+ "out": {
+  "text": "We can't tell yet: B's any-of-20 standard is much stricter, so its per-try miss rate could be below A's 2% (or still above it), while A might do far worse than 2% if given 20 tries per case. Ask for both to be run on the same cases with the same number of tries and scoring rule, reporting both per-try and any-failure rates.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 126,
+  "out_tok": 238,
+  "cost": 0.002632
+ }
+}

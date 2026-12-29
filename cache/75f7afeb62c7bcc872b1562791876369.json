@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed a deadline in a contract | 2% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503363.6568892,
+ "out": {
+  "text": "The tests look comparable on the surface (same case count, language, and date, with each case tried once), but the table doesn't establish that they measured the same thing: it doesn't say whether both systems got the same contracts, the same prompts and settings, or the same definition of a \"missed deadline.\" Until those match, a 2% versus 7% gap can't be confidently read as System A being safer, and the difference could also be within the noise of 1,000 single trials (a gap this size is probably statistically meaningful, but that doesn't rule out confounds in how the tests were run).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 187,
+  "out_tok": 176,
+  "cost": 0.0001067
+ }
+}

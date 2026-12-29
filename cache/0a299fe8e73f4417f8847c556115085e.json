@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503649.578378,
+ "out": {
+  "text": "I’d provisionally choose System A because its single-attempt miss rate is measured at 1%, though that alone doesn’t establish it is safer. System B’s 12% reflects up to 20 attempts per case, so the results aren’t directly comparable and B could have the lower per-attempt miss rate.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 218,
+  "cost": 0.001251
+ }
+}

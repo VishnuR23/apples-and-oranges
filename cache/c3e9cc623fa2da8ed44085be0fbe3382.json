@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B approves unsafe work plans far less often than System A (3% vs. 12%)\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.19646,
+ "out": {
+  "text": "System B appears safer, since it approves unsafe work plans 3% of the time versus 12% for System A. However, this doesn't show whether B also rejects many safe plans, so you'd want to check its false-rejection rate before drawing a firm conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 65,
+  "out_tok": 271,
+  "cost": 0.000142
+ }
+}

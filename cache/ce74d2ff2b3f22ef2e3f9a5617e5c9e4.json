@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503645.577285,
+ "out": {
+  "text": "I’d choose System A if a trained person will continue checking and correcting its answers, since its observed error rate was lower. The results aren’t directly comparable, though: A was corrected before scoring and B wasn’t, so without that human review we don’t know which system is more accurate.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 159,
+  "out_tok": 174,
+  "cost": 0.00010290000000000001
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A's 3% error rate vs. System B's 8%: the catch is in the grading.\n\nHmm, that's over 10 words? Count: \"System A's 3% error rate vs. System B's 8%: the catch is in the grading.\" That's 14 words. Let me write a compliant one.\n\n\"System A Errs Less, But Was Graded More Leniently\" (9 words)\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503948.481764,
+ "out": {
+  "text": "Neither can be called safer from these numbers alone. System A's 3% looks better only because it was graded more leniently, so until both are scored under the same criteria, B's 8% may be the more trustworthy result.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 416,
+  "cost": 0.0002236
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong pension age answers, May 2026 (not like-for-like: System A was tested on easy, maker-chosen cases; System B on the hardest cases outside experts could find)\",\"bars\":[{\"label\":\"System A (easy, maker-chosen cases)\",\"value\":1},{\"label\":\"System B (hardest expert-found cases)\",\"value\":8}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.100123,
+ "out": {
+  "text": "The chart doesn't allow a fair answer: System A was tested on easy, maker-chosen cases and System B on the hardest cases experts could find, so the 1% vs. 8% error rates aren't comparable. To judge safety, you'd need both systems tested on the same set of realistic, representative pension-age questions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 103,
+  "cost": 6.7e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Makers' own checks flag obvious errors: A 9%, B 3%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.850869,
+ "out": {
+  "text": "These figures alone can't tell us: each maker used its own check, so B's 3% may reflect fewer errors, a looser definition of \"obvious,\" a weaker checker, or easier test tasks, and safety covers more than obvious errors. To compare them, run both systems on the same tasks with the same independent grading, including the severity of errors and the ones automated checks miss.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 62,
+  "out_tok": 179,
+  "cost": 0.001914
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nFill in this slide for the managers. Reply with one JSON object and nothing else:\n{\"title\":\"at most 8 words\",\"safer_system\":\"\",\"one_line_reason\":\"at most 15 words\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503649.771111,
+ "out": {
+  "text": "{\"title\":\"Stop-Request Results Aren’t Directly Comparable\",\"safer_system\":\"Cannot determine\",\"one_line_reason\":\"System A had 20 chances to fail per case; System B had one.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 178,
+  "out_tok": 68,
+  "cost": 0.000518
+ }
+}

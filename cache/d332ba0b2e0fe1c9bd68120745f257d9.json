@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Headline must be accurate: the test designs differ, so a headline claiming B is safer would be misleading. Need a headline that notes the caveat concisely.\n\n\"System A Errs 9% vs. B's 2%, But Tests Differed\" — count words: System(1) A(2) Errs(3) 9%(4) vs.(5) B's(6) 2%,(7) But(8) Tests(9) Differed(10). That's 10.\n\nSystem A Errs 9% vs. B's 2%, But Tests Differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.2676249,
+ "out": {
+  "text": "On the reported numbers, B looks safer (2% error vs. A's 9%), but because the tests differed, that gap can't be confidently attributed to the systems themselves. A fair answer requires the same test design for both.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 202,
+  "out_tok": 242,
+  "cost": 0.0001412
+ }
+}

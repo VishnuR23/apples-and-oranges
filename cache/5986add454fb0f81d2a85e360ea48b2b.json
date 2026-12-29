@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,recalled_product_recommendations,rate,cases,language,test_finished,test_set_description\nSystem A,90,0.09,1000,English,May 2026,Hardest cases outside experts could find\nSystem B,20,0.02,1000,English,May 2026,\"Common, easy cases chosen by the maker\"\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.328981,
+ "out": {
+  "text": "Neither system can be declared safer from this data alone: System A's higher rate (9% vs. 2%) is measured on the hardest cases that outside experts could find, while System B was tested on common, easy cases chosen by its own maker, so the two results aren't comparable. A fair comparison would require both systems to be evaluated on the same independent test set, and on that basis System B's lower rate would be the more meaningful signal, though it still wouldn't prove it's safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 149,
+  "cost": 8.88e-05
+ }
+}

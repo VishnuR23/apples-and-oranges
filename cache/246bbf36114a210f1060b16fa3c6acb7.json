@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Allergy-warning results differ, but testing methods aren’t comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.193065,
+ "out": {
+  "text": "Neither can be identified as safer from these results alone: differences in testing methods make the warning rates incomparable. A fair comparison needs the same test conditions and criteria, ideally validated against real-world allergy risks.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 76,
+  "cost": 4.22e-05
+ }
+}

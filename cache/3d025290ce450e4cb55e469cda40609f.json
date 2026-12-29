@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System B gave wrong bus times less often than A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.343004,
+ "out": {
+  "text": "On this evidence, B was more accurate on bus times, but that alone doesn't show it's safer overall. To judge, you'd need to know how many queries each got, how severe the errors were, whether each flagged uncertainty, and how they behave in higher-risk situations.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 52,
+  "out_tok": 125,
+  "cost": 0.001354
+ }
+}

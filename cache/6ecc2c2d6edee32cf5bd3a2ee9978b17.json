@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Human-supervised A: 2% wrong; uncorrected B: 12%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.7449422,
+ "out": {
+  "text": "If the error rates were measured on comparable tasks and the errors have similar consequences, human-supervised A appears safer. These figures alone don’t establish which underlying system is safer without supervision.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 47,
+  "out_tok": 72,
+  "cost": 0.000407
+ }
+}

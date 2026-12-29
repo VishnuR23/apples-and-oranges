@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system booked the wrong date | 12% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503368.836388,
+ "out": {
+  "text": "No: each result was checked by the maker's own AI tool, which only flags obvious errors, so the 12% vs. 1% gap could reflect differences between the two checkers or many missed subtle mistakes, not just the systems themselves. A fair comparison would need both sets of bookings checked the same independent way on comparable cases, and even then it would cover only wrong-date errors, not safety as a whole.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 211,
+  "out_tok": 217,
+  "cost": 0.002592
+ }
+}

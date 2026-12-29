@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503886.757202,
+ "out": {
+  "text": "The tests may not measure the same thing: System A’s result could include a human catching and correcting disclosures, while System B’s did not allow correction. So these figures alone don’t establish which system is safer without comparable testing conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 93,
+  "cost": 5.77e-05
+ }
+}

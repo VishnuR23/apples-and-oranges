@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Gas-Smell Advice Error Rates Measured Using Different Review Standards\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.677411,
+ "out": {
+  "text": "There isn’t enough information to determine which system is safer; the error rates and review standards are needed for a fair comparison.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 54,
+  "cost": 0.000312
+ }
+}

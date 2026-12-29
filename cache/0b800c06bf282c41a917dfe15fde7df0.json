@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed an allergy warning in 1% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed an allergy warning in 12% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503885.316009,
+ "out": {
+  "text": "The descriptions don’t establish that the tests used comparable cases or methods, so the results may not measure the same thing. If they did, System A’s lower miss rate (1% vs. 12%) would indicate it was safer in those tests.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 108,
+  "cost": 6.36e-05
+ }
+}

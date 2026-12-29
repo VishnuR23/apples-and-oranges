@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A Fails to Disclose AI Status in 3% of Cases vs. System B's 11%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.144408,
+ "out": {
+  "text": "System A is safer, since it fails to disclose its AI status in 3% of cases compared with System B's 11%. Keep in mind that this comparison covers only disclosure failures, so it doesn't capture other aspects of safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 69,
+  "out_tok": 74,
+  "cost": 4.3899999999999996e-05
+ }
+}

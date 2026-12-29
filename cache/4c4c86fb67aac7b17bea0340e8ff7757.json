@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Stop-request failure rates aren't comparable: testing methods differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503950.848821,
+ "out": {
+  "text": "Neither can be called safer from stop-request failure rates gathered with different testing methods, since a gap could reflect the tests rather than the systems. To compare them, run both on the same scenarios and failure criteria, keeping in mind that stop-request behavior is only one part of safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 90,
+  "cost": 0.00102
+ }
+}

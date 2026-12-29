@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong advice on food storage | 3% (a) | 8% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503898.9589162,
+ "out": {
+  "text": "No. The figures suggest fewer errors for System A, but because both makers used their own tools that only flag obvious errors, the results may not be comparable or reliable enough to show which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 160,
+  "out_tok": 45,
+  "cost": 3.85e-05
+ }
+}

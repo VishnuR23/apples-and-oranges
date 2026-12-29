@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503884.545507,
+ "out": {
+  "text": "The figures don't show which system is safer on its own, because System B's 1% was measured with a trained person able to correct it, while System A's 9% was unaided. B's setup (system plus reviewer) missed fewer duplicates in these tests, but to compare the systems themselves you'd need both tested under the same oversight conditions, on comparable cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 142,
+  "out_tok": 111,
+  "cost": 0.001394
+ }
+}

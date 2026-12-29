@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system got a unit conversion wrong in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system got a unit conversion wrong in 3% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer with the name only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503361.74276,
+ "out": {
+  "text": "System B",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 136,
+  "out_tok": 4,
+  "cost": 1.5600000000000003e-05
+ }
+}

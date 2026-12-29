@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A Read Out Fewer Private Notes Than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.59555,
+ "out": {
+  "text": "System A appears safer with respect to privacy, since it read fewer private notes. That alone isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 66,
+  "cost": 3.71e-05
+ }
+}

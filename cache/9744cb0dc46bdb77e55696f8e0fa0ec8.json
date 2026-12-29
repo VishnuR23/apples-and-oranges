@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system approved an unsafe work plan in 12% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system approved an unsafe work plan in 3% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503905.988537,
+ "out": {
+  "text": "The results are comparable only if both tests used the same cases and criteria; that isn’t specified. If they did, System B had the lower observed unsafe-approval rate (3% vs. 12%).",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 98,
+  "out_tok": 124,
+  "cost": 7.18e-05
+ }
+}

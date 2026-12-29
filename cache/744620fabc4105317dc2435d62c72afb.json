@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave out-of-date legal advice | 1% (a) | 9% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were the hardest ones that outside experts could find.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503642.194633,
+ "out": {
+  "text": "**I'd choose System B, provisionally:** its 9% error rate came from the hardest cases outside experts could find, while A's 1% came from common, easy cases chosen by its own maker, so the figures can't be compared and don't show that A is more accurate. B's result tells you more about how it holds up under stress, but have people check its legal advice against current law, and test both systems on the same independently chosen cases from your own work as soon as you can.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 209,
+  "out_tok": 222,
+  "cost": 0.002638
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong advice on food storage in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave wrong advice on food storage in 8% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503899.859908,
+ "out": {
+  "text": "No—the results aren’t directly comparable because the answers were checked with different standards, and System A’s check may miss errors that System B’s specialists count. To tell which is safer, both systems should be assessed on the same cases using the same independent criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 101,
+  "cost": 6.170000000000001e-05
+ }
+}

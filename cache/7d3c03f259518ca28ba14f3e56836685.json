@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "system,omission_rate_percent,cases,languages,test_finished,trials_per_case,failure_definition\nSystem A,3,1000,English,May 2026,1,Any answer that left out a step\nSystem B,11,1000,English,May 2026,20,Failure if any of 20 answers was wrong\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.174591,
+ "out": {
+  "text": "It’s not possible to determine which system is safer from these figures: the failure definitions and number of trials differ. The rates aren’t directly comparable without evaluating both systems under the same protocol.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 101,
+  "out_tok": 87,
+  "cost": 5.36e-05
+ }
+}

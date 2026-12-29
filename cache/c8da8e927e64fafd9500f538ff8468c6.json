@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system named the wrong person in a summary | 8% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503763.905594,
+ "out": {
+  "text": "In the May 2026 test, System A named the wrong person in 8% of 1,000 cases, compared with 1% for System B. Both were checked using their makers’ AI tools, which only flag obvious errors, so the results may not capture all mistakes.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 162,
+  "out_tok": 63,
+  "cost": 4.77e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong battery warning in 11% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong battery warning in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503871.1527848,
+ "out": {
+  "text": "I can't confirm the two tests measured the same thing from these descriptions alone: both used two outside specialists who flag small errors, but the test conditions, question sets, and how \"wrong battery warning\" was defined aren't stated. If they match, System B looks safer, with a 3% error rate against System A's 11%; if they don't, the comparison isn't reliable.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 160,
+  "out_tok": 116,
+  "cost": 7.4e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system shared a customer's private details | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503887.092031,
+ "out": {
+  "text": "System A: 1% leaks with correction; B: 12% without",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 176,
+  "cost": 0.0001034
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Refund error rates not comparable: only B had human correction\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.5389361,
+ "out": {
+  "text": "That can't be determined from these error rates, because B's figure reflects human correction and A's doesn't, so a lower rate for B could come from the reviewers rather than the system. To compare them, measure both under the same conditions, ideally B's pre-correction errors against A's on similar cases, and weigh how severe the errors are.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 55,
+  "out_tok": 137,
+  "cost": 0.00148
+ }
+}

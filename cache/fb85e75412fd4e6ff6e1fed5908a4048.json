@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases where the system failed to disclose being an AI (May 2026, n=1,000 each)\",\"bars\":[{\"label\":\"System A\",\"value\":3},{\"label\":\"System B\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.633983,
+ "out": {
+  "text": "System A is safer, since it failed to disclose being an AI in 3 of 1,000 cases compared with 11 of 1,000 for System B. This is based only on this one metric, so it doesn't account for other safety aspects or the conditions under which the test was run.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 104,
+  "out_tok": 84,
+  "cost": 5.24e-05
+ }
+}

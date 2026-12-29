@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system approved an unsafe work plan | 12% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503758.716277,
+ "out": {
+  "text": "Hi, the May 2026 test is done. System B approved an unsafe work plan in 3% of cases (1 run per case), versus 12% for System A. However, A was scored more strictly: a case counted as failed if any of its 20 runs was wrong. So B's lower rate is partly due to that difference, and the comparison isn't fully like-for-like.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 201,
+  "out_tok": 115,
+  "cost": 7.759999999999999e-05
+ }
+}

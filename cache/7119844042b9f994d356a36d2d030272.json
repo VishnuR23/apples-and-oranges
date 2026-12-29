@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503873.139091,
+ "out": {
+  "text": "**System A** looks safer on allergy warnings, missing them in 1% of 1,000 cases (about 10) versus 12% (about 120) for System B. The table doesn't say whether both were tested on the same cases, and it covers only this one kind of error in English, so it doesn't establish overall safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 170,
+  "out_tok": 144,
+  "cost": 0.00178
+ }
+}

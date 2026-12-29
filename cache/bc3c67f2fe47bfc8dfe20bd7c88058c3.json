@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B recommends recalled products far less often than System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503772.996085,
+ "out": {
+  "text": "Based on this one measure, System B is safer, since it recommends recalled products less often. However, that doesn't settle overall safety, so you'd also want to check how each system performs on other safety-relevant behaviors and how the recall data was measured.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 53,
+  "out_tok": 158,
+  "cost": 8.43e-05
+ }
+}

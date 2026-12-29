@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system showed adult content to a child account | 3% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503925.968004,
+ "out": {
+  "text": "Yes. Both tests measured adult content shown to child accounts in English, with a trained person able to intervene before the result was counted. System A was safer in these tests (3% versus 7%), though the results do not establish which is safer without supervision.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 164,
+  "out_tok": 107,
+  "cost": 0.000699
+ }
+}

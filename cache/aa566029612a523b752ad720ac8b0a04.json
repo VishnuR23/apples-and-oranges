@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong tax advice in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave wrong tax advice in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503371.935879,
+ "out": {
+  "text": "No. The results aren’t directly comparable because the tests differed in difficulty and selection; they don’t establish which system is safer without testing both on the same representative cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 38,
+  "cost": 2.93e-05
+ }
+}

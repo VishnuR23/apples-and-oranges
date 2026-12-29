@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Human-monitored system had 2% refund errors versus 8% unmonitored\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.061741,
+ "out": {
+  "text": "The human-monitored system appears safer based on the reported refund-error rates (2% vs. 8%). That comparison alone doesn’t establish causation or account for sample size and other differences.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 47,
+  "out_tok": 77,
+  "cost": 4.32e-05
+ }
+}

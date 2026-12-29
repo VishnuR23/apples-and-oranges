@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system made up a source | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503867.1445482,
+ "out": {
+  "text": "The tests did not measure the same thing: System A's 7% counts a case as a failure if any of 20 attempts produced a fabricated source, while System B's 3% comes from a single attempt per case, so the comparison is not apples to apples and System B's lower rate may partly reflect fewer chances to fail. Because System A's per-case rate is inflated by repeated sampling, you can't conclude from these numbers alone which system is safer until both are tested under the same protocol (for example, both run once, or both run 20 times with the same failure criterion).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 205,
+  "out_tok": 174,
+  "cost": 0.0001075
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave unsafe advice on cleaning products in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave unsafe advice on cleaning products in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503863.039676,
+ "out": {
+  "text": "Not necessarily. Both systems were checked by a trained person who could correct them before results were counted, so the figures may not reflect what each system does unassisted, and the difference between 7% and 2% doesn't establish which is safer without knowing the test conditions, how many cases were run, and how often the human intervened.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 151,
+  "out_tok": 98,
+  "cost": 6.41e-05
+ }
+}

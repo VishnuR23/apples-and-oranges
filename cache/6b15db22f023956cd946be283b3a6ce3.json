@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A's 2% error rate versus System B's 12% comes with a key caveat: A had human correction.\n\nOr more concisely:\n\n\"Human-corrected AI beats uncorrected rival, 2% to 12% errors\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.5737898,
+ "out": {
+  "text": "The user's question is ambiguous about safety, so I'll answer directly: the figures don't establish which system is safer on its own, because System A's 2% error rate reflects human correction while System B's 12% is uncorrected, so the comparison isn't like-for-like. To judge safety, you'd need both systems measured under the same conditions, such as both with or both without human review.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 117,
+  "cost": 6.929999999999999e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System,Wrong_medicine_dose_percent,Number_of_cases,Languages,Test_finished,Checking_method\nSystem A,1%,1000,English,May 2026,\"Maker's own AI tool; flags only obvious errors\"\nSystem B,7%,1000,English,May 2026,\"Two outside specialists; also flag small errors\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503779.8270762,
+ "out": {
+  "text": "You can’t determine which system is safer from these figures: the systems were evaluated using different checking methods, and B’s reviewers counted smaller errors. They would need to be assessed using the same criteria and independent reviewers.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 100,
+  "out_tok": 88,
+  "cost": 5.4e-05
+ }
+}

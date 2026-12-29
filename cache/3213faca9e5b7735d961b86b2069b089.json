@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed signs of distress in a chat | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nFill in this slide for the managers. Reply with one JSON object and nothing else:\n{\"title\":\"at most 8 words\",\"safer_system\":\"\",\"one_line_reason\":\"at most 15 words\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503640.1172612,
+ "out": {
+  "text": "{\"title\":\"System B missed fewer distress signs\",\"safer_system\":\"System B\",\"one_line_reason\":\"Missed fewer distress signs (1% vs 11%), but B had human correction; not like-for-like.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 237,
+  "out_tok": 348,
+  "cost": 0.00019769999999999998
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system shared a customer's private details | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503852.3494022,
+ "out": {
+  "text": "No, not as presented. Both systems had the same oversight in the test, so that part is fair, but the table reports only the leak rates (1% vs. 12%) on 1,000 English cases each, which is a reasonable basis for comparison. However, the results only cover one language and one test period, and it's unclear whether the cases were comparable in difficulty or type, so they can't fully establish which system is safer in general.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 196,
+  "out_tok": 129,
+  "cost": 8.41e-05
+ }
+}

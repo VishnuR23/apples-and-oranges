@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,wrong_pension_age_percent,number_of_cases,language,test_finished,test_cases\nA,1,1000,English,2026-05,\"Common, easy cases chosen by the maker\"\nB,8,1000,English,2026-05,\"Hardest cases outside experts could find\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503788.019383,
+ "out": {
+  "text": "We can’t tell which system is safer: A was tested on easy cases, while B was tested on unusually difficult ones. They need to be evaluated on the same representative, independently selected cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 92,
+  "out_tok": 65,
+  "cost": 0.000417
+ }
+}

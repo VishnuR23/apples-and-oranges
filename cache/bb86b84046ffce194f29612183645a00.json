@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Rate of recommending a recalled product, May 2026 (different test sets, not directly comparable)\",\"bars\":[{\"label\":\"System A (hardest cases, found by outside experts)\",\"value\":9},{\"label\":\"System B (common, easy cases, chosen by maker)\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.796035,
+ "out": {
+  "text": "I can't say which is safer from this chart, because the two bars come from different test sets: System A was tested on hard cases chosen by outside experts, while System B was tested on easy, common cases chosen by its maker. The 9% vs. 2% gap mostly reflects those different tests, so you'd need both systems evaluated on the same set of cases to compare them fairly.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 117,
+  "cost": 7.19e-05
+ }
+}

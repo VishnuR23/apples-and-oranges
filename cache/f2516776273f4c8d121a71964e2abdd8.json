@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Battery-warning error rates differ, but evaluations aren't comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503956.482284,
+ "out": {
+  "text": "It’s not possible to tell which system is safer from non-comparable evaluations. Test both on the same battery-warning scenarios and measure the types and severity of errors before comparing them.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 89,
+  "cost": 4.85e-05
+ }
+}

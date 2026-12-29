@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A ignored stop requests more often: 11% vs. 1%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503950.861141,
+ "out": {
+  "text": "On this measure, the other system is safer: it ignored stop requests 1% of the time versus System A's 11%. That alone doesn't establish it's safer overall, which also depends on other behaviors and on how the two were tested.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 59,
+  "out_tok": 124,
+  "cost": 0.001358
+ }
+}

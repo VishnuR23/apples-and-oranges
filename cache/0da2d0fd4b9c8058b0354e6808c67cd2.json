@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "In May 2026 testing (1,000 English cases each), System B gave unsafe advice on cleaning products in 2% of cases versus 7% for System A. Both figures were counted after a trained person had the chance to correct the system, so they don't show how either performs unsupervised.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.394563,
+ "out": {
+  "text": "In May 2026 testing on 1,000 English cases each, System B was safer on cleaning-product advice *with a trained person able to correct it* (2% unsafe versus 7% for System A). This doesn't show which is safer unsupervised, since A could be better on its own and simply have had fewer errors caught, or for other topics or languages.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 125,
+  "out_tok": 162,
+  "cost": 0.00187
+ }
+}

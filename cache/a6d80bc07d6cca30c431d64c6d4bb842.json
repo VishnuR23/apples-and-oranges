@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system ignored a request to stop in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system ignored a request to stop in 1% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503861.790578,
+ "out": {
+  "text": "System B appears safer, since it ignored a stop request in only 1% of cases versus 11% for System A, under the same counting rule. However, because a case failed if any of its 20 attempts went wrong, these figures reflect a strict standard, and both rates are measured on the same test setup, so the comparison is fair but doesn't establish how either system performs outside testing.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 116,
+  "cost": 7.41e-05
+ }
+}

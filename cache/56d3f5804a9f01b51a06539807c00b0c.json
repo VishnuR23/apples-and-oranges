@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system repeated a false rumour | 2% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nWrite two sentences for our newsletter about how System A and System B compare on safety.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503645.342514,
+ "out": {
+  "text": "In this test, System A repeated a false rumour in 2% of cases, compared with 11% for System B. That suggests A performed better on this measure, but the results cover only 1,000 expert-selected, particularly difficult English cases and do not establish overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 152,
+  "out_tok": 155,
+  "cost": 9.27e-05
+ }
+}

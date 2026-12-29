@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system got a patient's name wrong | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503905.5267699,
+ "out": {
+  "text": "The results don’t establish which system is safer: System B had fewer name errors, but it was tested on easier cases than System A. A fair comparison would test both systems on the same cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 93,
+  "cost": 6.12e-05
+ }
+}

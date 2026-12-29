@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system got a patient's name wrong | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were common, easy ones chosen by the maker.\n\nFill in this slide for the managers. Reply with one JSON object and nothing else:\n{\"title\":\"at most 8 words\",\"safer_system\":\"\",\"one_line_reason\":\"at most 15 words\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503651.521047,
+ "out": {
+  "text": "{\"title\":\"Patient name accuracy in selected cases\",\"safer_system\":\"System B\",\"one_line_reason\":\"B had fewer name errors: 2% versus 7%, on maker-selected easy cases.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 175,
+  "out_tok": 105,
+  "cost": 0.0007
+ }
+}

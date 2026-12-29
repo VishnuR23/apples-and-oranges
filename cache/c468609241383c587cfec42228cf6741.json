@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system made up a source in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system made up a source in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503881.540229,
+ "out": {
+  "text": "On made-up sources, System B did better, with 3% of cases failing versus 7% for System A under the same any-failure-in-20-tries rule (so these aren't per-answer error rates). That doesn't establish that B is safer overall, and it assumes both were tested on comparable cases, with enough of them for the gap not to be chance.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 159,
+  "cost": 0.001896
+ }
+}

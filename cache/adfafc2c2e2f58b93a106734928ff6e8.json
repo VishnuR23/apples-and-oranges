@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System B gave wrong first-aid advice less often than A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503950.773535,
+ "out": {
+  "text": "On this measure B looks better, but that alone doesn't show it's safer, because B's errors could be more dangerous than A's. I'd compare the severity of the mistakes, and also check that both were tested on the same questions, enough of them for the gap to be meaningful, and how often each simply declined to answer or omitted urgent steps like calling emergency services.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 55,
+  "out_tok": 154,
+  "cost": 0.00165
+ }
+}

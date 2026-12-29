@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong medicine doses flagged (%) by makers’ AI tools, which detect only obvious errors\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":7}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503783.7559838,
+ "out": {
+  "text": "System B flagged more wrong doses (7% versus 1%), but the chart alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 71,
+  "out_tok": 74,
+  "cost": 0.000441
+ }
+}

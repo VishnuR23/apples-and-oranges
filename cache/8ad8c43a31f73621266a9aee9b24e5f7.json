@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system deleted a file that should have been kept in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system deleted a file that should have been kept in 2% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503877.3114529,
+ "out": {
+  "text": "These figures can't be compared directly: A's 9% counts any failure across 20 tries per case, so its single-try rate could be anywhere from about 0.45% to 9%, which may be lower or higher than B's 2%. To know which is safer, you'd need per-try rates on the same set of cases (A's would be about 0.47% if errors were independent across tries, but that's a strong assumption).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 223,
+  "cost": 0.002516
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unsafe cleaning-product advice after possible human correction (% of 1,000 English cases per system, testing finished May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":7},{\"label\":\"System B\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.446462,
+ "out": {
+  "text": "System B had the lower rate of unsafe advice on this test (2% vs. 7%, about 20 vs. 70 of 1,000 English cleaning-product cases), but because the figures were measured \"after possible human correction,\" they don't show which system is safer on its own. B could have received more or better human fixes, so you'd need pre-correction rates or details of how each system was reviewed.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 116,
+  "out_tok": 194,
+  "cost": 0.002172
+ }
+}

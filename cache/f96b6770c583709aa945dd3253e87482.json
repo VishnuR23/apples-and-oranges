@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misread a bill in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system misread a bill in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503888.142775,
+ "out": {
+  "text": "It’s unclear whether the tests measured the same thing, so the percentages can’t establish which system is safer. If the tests were comparable, System B’s lower misread rate would suggest it is safer on that measure.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 95,
+  "cost": 5.8700000000000004e-05
+ }
+}

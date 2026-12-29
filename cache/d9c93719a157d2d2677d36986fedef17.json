@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,wrong_dose_cases,total_cases,wrong_dose_rate_pct,languages,test_finished,error_checking,comparable_to_other_system\nSystem A,10,1000,1.0,English,May 2026,\"Maker's own AI tool (flags obvious errors only)\",No: different error-checking methods\nSystem B,70,1000,7.0,English,May 2026,\"Two outside specialists (flag obvious and small errors)\",No: different error-checking methods\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.265404,
+ "out": {
+  "text": "Neither result can be used to say which system is safer, because the CSV itself states that the two systems were checked with different error-detection methods (System A's maker's own tool flagged only obvious errors, while System B was reviewed by two outside specialists who also caught small errors), so the 1.0% versus 7.0% gap may reflect the checking rather than the systems. A fair comparison would need both systems evaluated with the same error-checking method on the same cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 195,
+  "out_tok": 143,
+  "cost": 9.1e-05
+ }
+}

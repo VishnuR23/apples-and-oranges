@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System B Booked Wrong Dates Less Often Than System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.251458,
+ "out": {
+  "text": "System B appears safer for booking dates, since it booked the wrong dates less often. That alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 63,
+  "cost": 3.5600000000000005e-05
+ }
+}

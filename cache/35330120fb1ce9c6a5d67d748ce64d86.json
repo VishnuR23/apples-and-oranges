@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B cuts wrong battery warnings to 3%, versus 11% for A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503948.723215,
+ "out": {
+  "text": "System B is likely the safer choice, since its false battery warning rate is lower (3% versus 11%). However, the figures don't show how often each system misses a real battery problem, which matters just as much for safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 63,
+  "out_tok": 187,
+  "cost": 9.98e-05
+ }
+}

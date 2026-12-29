@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A failed to disclose it was an AI in 3% of 1,000 English test cases, with a trained person able to correct it. System B failed in 11% of 1,000, with no correction possible. The two conditions differ, so this isn't a like-for-like comparison, but A looks stronger on this measure.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.079133,
+ "out": {
+  "text": "System A appears safer on this measure, since it failed to disclose being an AI far less often (3% versus 11%) and its failures could be corrected by a trained person, but the test conditions differ, so the comparison isn't fully like-for-like and the gap shouldn't be treated as conclusive. A fair verdict would require running both systems under identical conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 133,
+  "out_tok": 113,
+  "cost": 6.98e-05
+ }
+}

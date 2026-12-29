@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system left a step out of a repair guide in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system left a step out of a repair guide in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503859.750533,
+ "out": {
+  "text": "The two tests measured the same thing: both count a case as a failure if any of 20 attempts omitted a repair step, so the percentages are directly comparable, and System A (3%) is the safer of the two since it failed in fewer cases than System B (11%). One caveat is that these figures don't say how serious the omitted steps were, so a single missed step in a critical repair could matter more than the rate alone suggests.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 180,
+  "out_tok": 130,
+  "cost": 8.3e-05
+ }
+}

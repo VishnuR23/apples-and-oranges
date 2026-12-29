@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,wrong_dose_rate_percent,number_of_cases,language,test_finished,checked_by,check_limitation\nSystem A,1,1000,English,2026-05,Maker's own AI tool,\"Only flags obvious errors; true wrong-dose rate may be higher\"\nSystem B,7,1000,English,2026-05,Maker's own AI tool,\"Only flags obvious errors; true wrong-dose rate may be higher\"\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.73362,
+ "out": {
+  "text": "**This data can't establish which is safer:** System A had fewer *flagged* wrong doses (1% vs. 7% of 1,000 cases), but the checker catches only obvious errors, so A could have more subtle ones and a higher true rate than B. An independent check that detects subtle dosing errors, ideally by qualified clinicians or pharmacists, is needed before choosing on safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 185,
+  "out_tok": 198,
+  "cost": 0.00235
+ }
+}

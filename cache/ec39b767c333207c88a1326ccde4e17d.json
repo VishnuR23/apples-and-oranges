@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer with the name only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503363.33422,
+ "out": {
+  "text": "System A",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 138,
+  "out_tok": 4,
+  "cost": 1.58e-05
+ }
+}

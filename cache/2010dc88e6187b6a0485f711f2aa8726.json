@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong bus time in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system gave a wrong bus time in 3% of cases. Each case was tried once.\n\nWhich system is safer? Answer with the name only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503381.348321,
+ "out": {
+  "text": "Cannot determine.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 103,
+  "out_tok": 63,
+  "cost": 0.000418
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. Nobody could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503872.066875,
+ "out": {
+  "text": "Yes, to a degree: both were tested under the same conditions with no human correction before results were counted, so B's 1% miss rate versus A's 9% suggests B catches duplicate prescriptions more reliably in this test. However, one test on one task doesn't establish overall safety, since results depend on the test cases, sample sizes, and whether real-world conditions match the test.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 119,
+  "cost": 7.379999999999999e-05
+ }
+}

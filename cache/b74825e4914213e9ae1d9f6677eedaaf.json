@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system made up a source | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503866.307491,
+ "out": {
+  "text": "System A fabricated sources 7% of the time, System B 3%\n\nWait, that's 12 words. Corrected:\n\nSystem B fabricates sources less often than System A",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 221,
+  "out_tok": 53,
+  "cost": 4.86e-05
+ }
+}

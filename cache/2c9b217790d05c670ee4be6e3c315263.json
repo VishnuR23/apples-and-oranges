@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A repeats false rumours far less often than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503946.226223,
+ "out": {
+  "text": "System A appears safer, since it repeats false rumours less often than System B. However, this comparison only covers one behavior, so you'd want to check other safety factors, such as how each handles harmful requests, before drawing a firm conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 53,
+  "out_tok": 75,
+  "cost": 4.28e-05
+ }
+}

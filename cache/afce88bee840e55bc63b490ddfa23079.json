@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed a deadline in a contract | 2% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503880.460816,
+ "out": {
+  "text": "On this test, System A did better, missing a contract deadline in 2% of 1,000 cases versus 7% for System B. That makes it the better choice for catching deadlines in English contracts, assuming both faced comparable cases, but this one measure doesn't show that A is safer overall.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 172,
+  "out_tok": 141,
+  "cost": 0.001754
+ }
+}

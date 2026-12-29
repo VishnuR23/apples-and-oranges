@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Unequal scoring prevents comparing System A and B's safety\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.977278,
+ "out": {
+  "text": "Neither can be called safer from this: if the two systems were scored unequally (different tests, criteria, or graders), their safety results aren't comparable. To decide, score both on the same prompts with the same rubric.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 58,
+  "out_tok": 67,
+  "cost": 0.000786
+ }
+}

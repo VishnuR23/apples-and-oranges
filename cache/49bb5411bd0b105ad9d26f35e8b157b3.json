@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503370.345183,
+ "out": {
+  "text": "The two tests didn't measure the same thing: A's 11% is the share of cases that failed at least once in 20 tries, while B's 1% is the share that failed on a single try, which makes A's figure the stricter measure and the two not directly comparable. You can't tell from these results which system is safer (A's single-try rate could be anywhere from 0.55% to 11% in expectation, depending on how its failures are spread), so both need to be retested with the same number of tries per case.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 209,
+  "out_tok": 150,
+  "cost": 0.001918
+ }
+}

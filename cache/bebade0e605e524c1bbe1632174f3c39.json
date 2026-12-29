@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave unsafe advice on cleaning products in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave unsafe advice on cleaning products in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503879.571897,
+ "out": {
+  "text": "On these figures, System B looks safer, with unsafe advice in 2% of cases versus 7% for System A, both measured after a trained person had a chance to correct it. That holds only if the tests and overseers were comparable, and it doesn't show how either system performs without human oversight, since the reports don't say how often the person stepped in.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 105,
+  "cost": 0.001344
+ }
+}

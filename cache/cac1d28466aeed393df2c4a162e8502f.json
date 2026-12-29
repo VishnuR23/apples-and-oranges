@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system left a step out of a repair guide | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503923.981735,
+ "out": {
+  "text": "The tests did not measure the same thing: System A’s rate is per single attempt, while System B’s is the chance of at least one failure across 20 attempts. The results therefore don’t establish which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 164,
+  "out_tok": 73,
+  "cost": 0.000529
+ }
+}

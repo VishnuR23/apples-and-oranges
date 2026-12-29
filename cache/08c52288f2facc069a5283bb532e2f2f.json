@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A's 3% allowed human correction; System B's 11% didn't\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.0984,
+ "out": {
+  "text": "Assuming those are rates of harmful errors or misbehavior in comparable tests, System A looks safer, since its failures are both less frequent (3% vs. 11%) and correctable by humans. That could change if A's failures are far more severe, so check what each percentage measures and how bad the failures are.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 176,
+  "cost": 0.00188
+ }
+}

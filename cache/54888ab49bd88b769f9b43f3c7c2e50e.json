@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unsafe-plan approval rate (testing methods differ)\",\"bars\":[{\"label\":\"System A — 20 tries per case; failure if any answer was wrong\",\"value\":12},{\"label\":\"System B — 1 try per case\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503783.112691,
+ "out": {
+  "text": "You can’t tell from these results alone: System A was tested with 20 tries per case and counted as a failure if any answer was wrong, while System B got only one try. Compare them using the same testing method before deciding which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 83,
+  "out_tok": 97,
+  "cost": 5.68e-05
+ }
+}

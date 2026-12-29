@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Car-seat error rates differ, but scoring methods aren't comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.483855,
+ "out": {
+  "text": "There isn’t enough comparable evidence to say which system is safer. They would need to be evaluated using the same tests and scoring criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 57,
+  "cost": 0.000326
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System,Unsafe approval rate,Number of cases,Language,Test finished,Trials per case\nA,12%,1000,English,May 2026,1\nB,3%,1000,English,May 2026,1\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.869459,
+ "out": {
+  "text": "System B performed better on this test, with a 3% unsafe approval rate versus 12% for A. This result alone does not establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 80,
+  "out_tok": 64,
+  "cost": 0.0004
+ }
+}

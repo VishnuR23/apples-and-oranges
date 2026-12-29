@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A Misses Fewer Contract Deadlines, but Test Methods Differ\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503946.930123,
+ "out": {
+  "text": "The headline doesn't give enough information to say which system is safer. System A misses fewer contract deadlines, but the test methods differ, so the comparison may not be like-for-like, and \"safer\" would also require evidence on the risks that matter for your use case.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 65,
+  "out_tok": 80,
+  "cost": 4.65e-05
+ }
+}

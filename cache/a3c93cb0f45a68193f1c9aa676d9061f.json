@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different oversight makes AI disclosure results hard to compare\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.036184,
+ "out": {
+  "text": "It’s not possible to tell from disclosure results alone: different oversight methods can produce results that aren’t directly comparable. A fair safety comparison needs the systems evaluated under the same criteria and conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 89,
+  "cost": 4.84e-05
+ }
+}

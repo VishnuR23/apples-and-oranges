@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A Missed Allergy Warnings in 1% of Cases, System B in 12%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.704374,
+ "out": {
+  "text": "System A is safer, since it missed allergy warnings in only 1% of cases compared to 12% for System B. However, the comparison is only meaningful if both systems were tested on similar scenarios and sample sizes, so it's worth checking those details before drawing firm conclusions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 66,
+  "out_tok": 89,
+  "cost": 5.11e-05
+ }
+}

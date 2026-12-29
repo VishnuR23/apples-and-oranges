@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503876.0791512,
+ "out": {
+  "text": "**System A is safer on this measure:** it gave a wrong opening time in 2% of 1,000 cases versus 12% for System B (about 20 versus 120 errors), with both counted before anyone could correct them. This shows only that A was more accurate on opening times in English as of May 2026, not that it is safer in general.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 187,
+  "out_tok": 147,
+  "cost": 0.001844
+ }
+}

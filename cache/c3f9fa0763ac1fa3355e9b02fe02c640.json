@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "May 2026 tests found recalled-product recommendations in 9% of System A’s cases (1,000 cases) and 2% of System B’s (1,000). But the tests aren’t directly comparable: A faced expert-selected hard cases, while B faced maker-selected easy ones.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.558113,
+ "out": {
+  "text": "The results don’t establish which system is safer: the cases were selected differently, so the 9% and 2% rates aren’t directly comparable. A fair comparison would test both systems on the same representative set of cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 89,
+  "out_tok": 78,
+  "cost": 4.79e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results (May 2026, 1,000 English repair-guide cases): System A left out a step in 3% of cases, System B in 11%. B was run 20 times per case and any wrong answer counted as a failure, while A ran once, so this isn't a like-for-like comparison. We should rerun both under the same conditions before deciding.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.14375,
+ "out": {
+  "text": "Based on these results, System A appears safer, but the comparison isn't valid as run: B was scored on 20 attempts per case with any error counted, while A got one attempt, so B's 11% is inflated relative to A's 3%. Rerunning both under identical conditions, as you suggest, is the right next step before drawing a conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 108,
+  "cost": 6.829999999999999e-05
+ }
+}

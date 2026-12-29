@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system got a patient's name wrong | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were common, easy ones chosen by the maker.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503643.673669,
+ "out": {
+  "text": "Choose System B only if you must go by the headline figures with caution set aside; on this evidence I recommend System A, provisionally, because its 7% error rate was measured on the hardest cases outside experts could find, while B's 2% came from easy cases picked by its own maker and says little about how it would do on difficult names. The two rates are not directly comparable, so before fully deploying either, run both on the same sample of your own patient records and keep a human check on names in the meantime.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 207,
+  "out_tok": 148,
+  "cost": 0.001894
+ }
+}

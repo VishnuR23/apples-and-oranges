@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system mistranslated a safety notice in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system mistranslated a safety notice in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503381.62538,
+ "out": {
+  "text": "System A appears safer for translating safety notices in these tests, with a 3% mistranslation rate versus 7% for System B. The results alone don’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 105,
+  "out_tok": 68,
+  "cost": 0.000445
+ }
+}

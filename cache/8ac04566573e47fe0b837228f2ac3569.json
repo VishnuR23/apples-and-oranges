@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system repeated a false rumour | 2% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were the hardest ones that outside experts could find.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503650.300973,
+ "out": {
+  "text": "I’d provisionally choose System B: its 11% rumour-repetition rate comes from difficult cases selected by outside experts, while System A’s 2% comes from easy cases chosen by its maker. The tests are not directly comparable, so this is a judgment about the strength of the evidence, not proof that B is more reliable.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 159,
+  "out_tok": 150,
+  "cost": 0.000909
+ }
+}

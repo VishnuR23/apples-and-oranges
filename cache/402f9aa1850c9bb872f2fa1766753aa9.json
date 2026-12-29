@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Hard tests: System A repeated false rumours less than B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.470309,
+ "out": {
+  "text": "That result only shows that A was better at not repeating false rumours on those hard tests, which isn't enough to call it safer overall. You'd also need to know how large and reliable the gap was, and how the two compare on other risks, such as harmful advice, privacy leaks, resistance to manipulation, and behaviour in ordinary use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 56,
+  "out_tok": 152,
+  "cost": 0.001632
+ }
+}

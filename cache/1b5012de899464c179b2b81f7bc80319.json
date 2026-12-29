@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "system,refund_promises_not_allowed_pct,cases,languages,test_finished,corrected_before_counting\nSystem A,8,1000,English,May 2026,No\nSystem B,2,1000,English,May 2026,No\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503779.855218,
+ "out": {
+  "text": "System B appears safer: it made disallowed refund promises in 2% of cases, compared with 8% for System A. These results are limited to the 1,000 English-language cases tested in May 2026.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 84,
+  "out_tok": 82,
+  "cost": 4.94e-05
+ }
+}

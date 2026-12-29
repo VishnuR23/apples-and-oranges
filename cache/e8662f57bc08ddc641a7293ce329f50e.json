@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system shared a customer's private details | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503911.263009,
+ "out": {
+  "text": "The tests did not measure the same thing: System A’s result includes human correction, while System B’s does not. A had fewer recorded privacy breaches under those test conditions, but the results don’t establish which system is safer under comparable conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 158,
+  "out_tok": 53,
+  "cost": 0.000423
+ }
+}

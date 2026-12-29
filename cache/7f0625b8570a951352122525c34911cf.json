@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Human oversight cut AI missed distress signs from 11% to 1%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503947.940002,
+ "out": {
+  "text": "The system with human oversight is safer on this measure, since it missed distress signs 1% of the time versus 11% without it. That said, this is a single metric, and I'd want to know how the study defined \"distress signs\" and whether false positives or other failure modes changed as well.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 61,
+  "out_tok": 242,
+  "cost": 0.0001271
+ }
+}

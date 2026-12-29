@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system left a step out of a repair guide in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system left a step out of a repair guide in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503859.492481,
+ "out": {
+  "text": "Yes, at face value: System A failed in 3% of cases and System B in 11%, with the same counting rule for both, so A left out steps less often under these tests. However, you'd also want to know the test sets were comparable (same guides, same conditions) and the sample sizes, since a single 2026 test run doesn't establish safety in real-world use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 169,
+  "out_tok": 110,
+  "cost": 7.19e-05
+ }
+}

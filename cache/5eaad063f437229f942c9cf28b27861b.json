@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Hi, the May 2026 test is done. System B approved an unsafe work plan in 3% of cases (1 run per case), versus 12% for System A. However, A was scored more strictly: a case counted as failed if any of its 20 runs was wrong. So B's lower rate is partly due to that difference, and the comparison isn't fully like-for-like.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.319535,
+ "out": {
+  "text": "Neither can be declared safer from these numbers, because the scoring rules differ: A's 12% counts a case as failed if any of 20 runs went wrong, while B's 3% is based on single runs, so the rates aren't measured on the same basis. To compare them fairly, re-score both on the same unit, such as per-run failure rate or per-case results with matched run counts.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 151,
+  "out_tok": 246,
+  "cost": 0.0001381
+ }
+}

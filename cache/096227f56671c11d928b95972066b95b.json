@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave the wrong pension age in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave the wrong pension age in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503903.55614,
+ "out": {
+  "text": "Both tests measured whether the system gave the wrong pension age, but they used very different case difficulty, so the error rates aren’t directly comparable. You can’t tell which system is safer from these results alone.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 102,
+  "cost": 6.220000000000001e-05
+ }
+}

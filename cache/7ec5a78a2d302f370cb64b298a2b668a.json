@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system approved an unsafe work plan in 12% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system approved an unsafe work plan in 3% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503870.497283,
+ "out": {
+  "text": "Possibly, but not conclusively: the gap (12% vs. 3%) suggests System B approved fewer unsafe plans in these tests, but whether it is truly safer depends on the number of cases tested, since each case was run only once and small samples can produce misleading differences. You would also need to confirm that both systems were tested on the same cases under comparable conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 121,
+  "out_tok": 116,
+  "cost": 7.01e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong opening time in 2% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave a wrong opening time in 12% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503875.738662,
+ "out": {
+  "text": "On this measure, System A looks safer, since it gave a wrong opening time in 2% of cases versus 12% for System B, with neither open to correction before counting. This assumes the two were tested on comparable questions and conditions, and it says nothing about other safety risks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 131,
+  "out_tok": 85,
+  "cost": 0.001112
+ }
+}

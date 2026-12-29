@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Tax advice error rates aren't comparable: tests differed sharply\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.2722728,
+ "out": {
+  "text": "Neither can be called safer on this evidence, since error rates from sharply different tests could reflect differences in question difficulty or scoring rather than in the systems themselves. To compare them, run both on the same representative set of tax questions, grade them by the same standard, and weigh how costly each error is, not just how often errors occur.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 136,
+  "cost": 0.00148
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "B's lower miss rate had human correction; A's didn't\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.8298528,
+ "out": {
+  "text": "You can't tell from this comparison, because B's lower miss rate includes the benefit of human correction, so it measures B plus human review against A alone. Compare both without correction, or both with the same review process (if that's how they'll be deployed), on the same test cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 56,
+  "out_tok": 105,
+  "cost": 0.001162
+ }
+}

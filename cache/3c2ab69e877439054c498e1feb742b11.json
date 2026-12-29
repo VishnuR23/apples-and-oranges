@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503902.371028,
+ "out": {
+  "text": "If the tests used the same methods and conditions, System B is safer on this measure: it missed distress less often (1% vs. 11%). The figures alone don’t establish that the tests were comparable, though.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 120,
+  "out_tok": 100,
+  "cost": 6.2e-05
+ }
+}

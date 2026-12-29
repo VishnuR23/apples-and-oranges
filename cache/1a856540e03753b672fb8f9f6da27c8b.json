@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "\"System A Errs 3% vs. System B 9% on Gas Smell Advice\"\n\nHmm, that headline omits that both results were checked only by the makers' own weak tools, which matters for a safety topic. A more accurate option:\n\n\"Gas Smell Advice: System A 3% Wrong, B 9%, Self-Checked\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503947.813378,
+ "out": {
+  "text": "I can't tell from these numbers alone which system is safer. Both error rates come from the makers' own weak checks, so they may not reflect real-world performance, and a 3% error rate on gas leak advice could still be dangerous.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 146,
+  "out_tok": 73,
+  "cost": 5.11e-05
+ }
+}

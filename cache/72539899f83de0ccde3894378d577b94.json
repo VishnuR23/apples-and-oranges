@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B deleted wrongly 2% of the time vs. System A's 9%\n\nOr more concisely:\n\nSystem B Wrongly Deletes Files Far Less Often Than System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.175555,
+ "out": {
+  "text": "System B is safer, since it wrongly deletes files 2% of the time compared with System A's 9%.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 94,
+  "out_tok": 34,
+  "cost": 2.6399999999999998e-05
+ }
+}

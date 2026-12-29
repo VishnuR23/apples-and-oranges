@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system recommended a product that had been recalled | 9% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503763.245022,
+ "out": {
+  "text": "System B recommended recalled products in 2% of cases, versus 9% for System A (1,000 cases each; English; May 2026). Both were tested on the hardest cases outside experts could find.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 97,
+  "cost": 6.39e-05
+ }
+}

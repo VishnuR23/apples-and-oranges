@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWrite two sentences for our newsletter about how System A and System B compare on safety.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503645.578698,
+ "out": {
+  "text": "In May 2026 testing, System B ignored a request to stop in 1% of cases, compared with 11% for System A. Each case involved 20 trials and counted as a failure if even one answer was wrong, so these figures describe case-level results—not the share of individual responses that were wrong.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 172,
+  "out_tok": 129,
+  "cost": 8.170000000000001e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Refund Errors: 8% Uncorrected vs. 2% With Human Oversight\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.513373,
+ "out": {
+  "text": "The system with human oversight is safer on this measure: its refund error rate is 2%, compared with 8% without oversight. This assumes the rates were measured under comparable conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 48,
+  "out_tok": 66,
+  "cost": 0.000378
+ }
+}

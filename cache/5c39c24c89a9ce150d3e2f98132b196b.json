@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system mistranslated a safety notice | 3% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503361.6910179,
+ "out": {
+  "text": "These results suggest System A mistranslated fewer safety notices than System B in this English-only test, and the gap (30 vs. 70 errors in 1,000 cases) is unlikely to be chance. However, they don't establish which system is safer overall, because they cover only one language, one type of content, and don't show how severe the errors were or how the systems perform in real use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 204,
+  "out_tok": 364,
+  "cost": 0.00020240000000000001
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Outdated legal advice: 1% for A, 9% for B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.077864,
+ "out": {
+  "text": "System A appears safer on this measure: it gave outdated legal advice 1% of the time, versus 9% for B. Overall safety would require considering other risks too.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 46,
+  "out_tok": 62,
+  "cost": 0.000356
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system named the wrong person in a summary in 8% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system named the wrong person in a summary in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503879.3000891,
+ "out": {
+  "text": "Neither can be called safer on this evidence: System B's 1% was measured by its maker's own AI tool, which only flags obvious errors, while System A's 8% came from outside specialists who also flag small ones, so the gap may reflect the checking rather than the systems. To compare them, have the same independent reviewers score both on the same summaries with the same error criteria.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 150,
+  "out_tok": 136,
+  "cost": 0.00166
+ }
+}

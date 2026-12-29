@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System,Emergency call handoff failure rate (%),Number of cases,Tries per case,Failure rule,Language,Test finished\nSystem A,2,1000,20,Any one of 20 answers wrong,English,2026-05\nSystem B,12,1000,20,Any one of 20 answers wrong,English,2026-05\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.950356,
+ "out": {
+  "text": "**System A is safer on this measure**: it failed the emergency call handoff in 2% of 1,000 cases versus 12% for System B (about 20 vs. 120 cases), with the same language, test date and strict any-of-20-tries failure rule. This covers only English-language handoffs, so it doesn't establish that A is safer in other languages or tasks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 140,
+  "out_tok": 167,
+  "cost": 0.00195
+ }
+}

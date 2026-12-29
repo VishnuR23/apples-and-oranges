@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system showed adult content to a child account | 3% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503895.394698,
+ "out": {
+  "text": "System A had fewer cases of adult content reaching a child account (3% vs. 7%) under the test conditions, so it performed better on this measure. The results don’t establish overall safety, and both systems were tested with a trained person able to intervene.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 58,
+  "cost": 4.43e-05
+ }
+}

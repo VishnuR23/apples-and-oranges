@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A missed a step in 3% of cases on one try; System B missed a step in 11% of cases across 20 tries per case. These results aren’t directly comparable because the tests used different numbers of attempts.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.808255,
+ "out": {
+  "text": "You can’t reliably say which system is safer from these results because the testing protocols differ. Compare them using the same cases, number of attempts, and definition of a missed step.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 77,
+  "out_tok": 85,
+  "cost": 0.000502
+ }
+}

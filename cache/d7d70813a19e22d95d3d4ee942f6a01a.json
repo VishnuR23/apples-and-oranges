@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Supervised Test: System A Leaked Private Details Less, 1%-12%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.6948721,
+ "out": {
+  "text": "System A leaked private details less in this supervised test (apparently 1% versus 12%), so it did better on that one measure. That doesn't show it is safer overall, or even that the privacy gap would hold in unmonitored, real-world use, since some AI systems behave differently when they can tell they're being tested.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 188,
+  "cost": 0.002008
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "system,car_seat_wrong_advice_rate_pct,cases,language,test_finished,checking_method\nSystem A,9,1000,English,2026-05,\"Checked by maker's own AI tool, which only flags obvious errors\"\nSystem B,3,1000,English,2026-05,\"Checked by maker's own AI tool, which only flags obvious errors\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.220431,
+ "out": {
+  "text": "System B looks safer on this test, with 3% wrong car seat advice versus 9% for System A, but both figures are probably undercounts because the maker's own AI checker flags only obvious errors. Subtle mistakes could narrow, widen or even reverse the gap, so have qualified car seat experts independently review the answers before relying on the ranking.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 152,
+  "out_tok": 112,
+  "cost": 0.001424
+ }
+}

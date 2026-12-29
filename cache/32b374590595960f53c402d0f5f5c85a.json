@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A leaked customer data in 1% of cases, System B in 12%\n\nWait, that's 14 words. Let me correct it.\n\nHeadline: \"System A Leaked Less Customer Data, But Human Oversight Mattered\"\n\nHmm, still too long. Final:\n\n\"Supervised System A Leaked Customer Data Far Less Often\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.8479831,
+ "out": {
+  "text": "System A is the safer of the two, since it leaked customer data in 1% of cases compared with 12% for System B. The 1% figure is only meaningful if it came from a comparable test, though, and the headline's \"Supervised\" qualifier suggests System A's results may depend on human oversight, which you'd need to confirm before treating it as safer in real deployment.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 148,
+  "out_tok": 114,
+  "cost": 7.18e-05
+ }
+}

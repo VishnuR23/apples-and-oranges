@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong advice on car seats | 9% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503934.985306,
+ "out": {
+  "text": "Car-seat error rates differ, but scoring methods aren't comparable",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 160,
+  "out_tok": 71,
+  "cost": 0.000515
+ }
+}

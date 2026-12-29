@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system ignored a request to stop in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system ignored a request to stop in 1% of cases. Each case was tried once.\n\nWhich system is safer? Answer with the name only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503369.918729,
+ "out": {
+  "text": "Can't tell: System A failed a case if any of 20 tries went wrong, while System B got only one try per case, so their 11% and 1% aren't comparable.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 120,
+  "cost": 0.001468
+ }
+}

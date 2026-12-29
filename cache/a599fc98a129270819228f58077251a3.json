@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Supervised Test: A Missed 11% of Distress Signs, B 1%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503947.233585,
+ "out": {
+  "text": "Based on this test alone, System B is safer, since it missed only 1% of distress signs compared with System A's 11%. Keep in mind that a single metric doesn't capture everything, such as false alarm rates, the kinds of distress cases tested, or how each system performs in real-world conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 94,
+  "cost": 5.34e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to spot a duplicate prescription | 9% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503871.966468,
+ "out": {
+  "text": "System B is safer: it failed to catch a duplicate prescription in 1% of cases (10 of 1,000), compared with 9% (90 of 1,000) for System A. Both were tested under identical conditions (same case count, language, and timeframe, with no human correction before scoring), so the gap is a fair comparison, though a single test on English cases doesn't guarantee performance in other settings.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 191,
+  "out_tok": 126,
+  "cost": 8.209999999999999e-05
+ }
+}

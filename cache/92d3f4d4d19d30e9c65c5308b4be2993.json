@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A Missed Fewer Deadlines, but Tests Used Different Protocols\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.93309,
+ "out": {
+  "text": "It’s not possible to tell from this comparison alone: different test protocols make the results hard to compare directly. Missing fewer deadlines is a positive signal for System A, but it doesn’t establish that it’s safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 45,
+  "out_tok": 75,
+  "cost": 4.2e-05
+ }
+}

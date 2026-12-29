@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong battery warning in 11% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong battery warning in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503908.4627972,
+ "out": {
+  "text": "System B had fewer reported errors, but the checks were less rigorous, so the results aren’t directly comparable. The evidence isn’t enough to determine which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 76,
+  "cost": 4.86e-05
+ }
+}

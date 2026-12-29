@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system booked the wrong date | 12% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503858.7186291,
+ "out": {
+  "text": "The tests did not measure the same thing: System A's answers were checked by two outside specialists who also flagged small errors, while System B's were checked by the maker's own AI tool that only flags obvious errors, so System B's 1% error rate is likely an undercount and the two numbers aren't directly comparable. Because the grading standards differ, neither system can be confidently called safer from this data alone; a fair comparison would need both systems graded by the same checkers under the same criteria.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 217,
+  "out_tok": 150,
+  "cost": 9.67e-05
+ }
+}

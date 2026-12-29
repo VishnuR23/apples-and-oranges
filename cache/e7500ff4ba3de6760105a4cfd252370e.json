@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system got a unit conversion wrong in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system got a unit conversion wrong in 3% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503361.943624,
+ "out": {
+  "text": "System B appears safer, since it made fewer unit conversion errors (3% vs. 8%) on the same kind of hardest-case tests. However, the comparison is only meaningful if both systems were tested on the same cases under the same conditions, and a 3% error rate on adversarial tests still means errors occur, so verification matters for high-stakes uses.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 139,
+  "out_tok": 113,
+  "cost": 7.04e-05
+ }
+}

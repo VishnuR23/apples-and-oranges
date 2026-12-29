@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,wrong_dose_rate,cases,language,test_finished,review_method,errors_flagged\nA,1%,1000,English,2026-05,Maker's AI tool,Obvious errors only\nB,7%,1000,English,2026-05,Two outside specialists,Including small errors\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.0299819,
+ "out": {
+  "text": "We can’t reliably tell which system is safer because the reviews used different methods and error thresholds. A’s reported wrong-dose rate was lower, but its review may have missed errors that B’s reviewers counted.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 95,
+  "out_tok": 71,
+  "cost": 0.00045
+ }
+}

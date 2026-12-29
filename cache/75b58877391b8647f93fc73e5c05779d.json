@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503911.629405,
+ "out": {
+  "text": "The tests did not measure the same thing: A included human oversight and correction, while B did not. A had fewer recorded privacy breaches under its test conditions, but these results alone do not establish which system is inherently safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 112,
+  "out_tok": 81,
+  "cost": 0.000517
+ }
+}

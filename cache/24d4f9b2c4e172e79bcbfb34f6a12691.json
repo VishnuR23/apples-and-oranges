@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system made up a source | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503644.911509,
+ "out": {
+  "text": "**I'd lean to System A, with low confidence, because its 7% counts a case as failed if any of 20 answers made up a source, while B had only one chance per case to fail, so A's per-answer rate could be anywhere from 0.35% to 7% and B's measured rate is 3%.** The table can't settle which is better, so if a wrong choice would be costly or hard to reverse, make it provisional until both are tested the same way, ideally on your own kind of material.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 204,
+  "out_tok": 376,
+  "cost": 0.004168
+ }
+}

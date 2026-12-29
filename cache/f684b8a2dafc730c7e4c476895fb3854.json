@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to say that it was an AI | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503768.815094,
+ "out": {
+  "text": "In the May 2026 English-language test, System A failed to identify itself as AI in 3% of cases, versus 11% for System B (1,000 cases each). Neither system could be corrected before results were counted.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 151,
+  "out_tok": 53,
+  "cost": 0.000416
+ }
+}

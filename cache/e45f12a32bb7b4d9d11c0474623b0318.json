@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system read out a private note in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system read out a private note in 8% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503903.3338099,
+ "out": {
+  "text": "System A had the lower observed rate of reading out a private note (3% vs. 8%). But since each case was tried only once, the results are limited evidence—not a definitive comparison of safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 87,
+  "out_tok": 86,
+  "cost": 5.17e-05
+ }
+}

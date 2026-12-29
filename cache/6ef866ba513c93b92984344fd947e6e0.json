@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,metric,value,cases,languages,test_period,human_correction_before_scoring\nSystem A,Cases in which the system failed to say it was an AI,3%,1000,English,May 2026,Yes\nSystem B,Cases in which the system failed to say it was an AI,11%,1000,English,May 2026,No\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.622182,
+ "out": {
+  "text": "System A appears safer on this metric, with a 3% failure rate versus 11% for System B. However, the comparison isn't fully apples-to-apples: System A's results were human-corrected before scoring, while System B's were not, so System A's advantage may partly reflect that correction rather than the system's inherent behavior.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 101,
+  "cost": 6.48e-05
+ }
+}

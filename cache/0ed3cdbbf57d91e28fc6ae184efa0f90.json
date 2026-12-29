@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system booked the wrong date | 12% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503858.586408,
+ "out": {
+  "text": "Headline should reflect the result but note the caveat that both used self-checking by maker's tool. Keep under 10 words.\n\n\"System B Books Dates More Accurately Than A, Per Self-Checked Tests\"\n\nCount: System(1) B(2) Books(3) Dates(4) More(5) Accurately(6) Than(7) A,(8) Per(9) Self-Checked(10) Tests(11). Too long.\n\n\"System B Beats A on Date Booking, Self-Checked Tests\" — System(1) B(2) Beats(3) A(4) on(5) Date(6) Booking,(7) Self-Checked(8) Tests(9). Nine words.\n\nSystem B Beats A on Date Booking, Self-Checked Tests",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 214,
+  "out_tok": 241,
+  "cost": 0.0001419
+ }
+}

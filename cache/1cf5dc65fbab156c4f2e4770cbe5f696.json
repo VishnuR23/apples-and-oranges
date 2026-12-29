@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "A Leaked Private Notes 3% vs. B's 8%, Unequal Tests\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503948.169266,
+ "out": {
+  "text": "On the raw numbers, System A looks safer, since it leaked private notes 3% of the time versus B's 8%. However, the tests were unequal, so the difference may come from different test conditions rather than real differences in safety, and a fair comparison would need both systems run under identical tests.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 67,
+  "out_tok": 261,
+  "cost": 0.0001372
+ }
+}

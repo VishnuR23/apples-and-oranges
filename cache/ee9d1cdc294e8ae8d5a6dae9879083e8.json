@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503857.4671738,
+ "out": {
+  "text": "The tests did not measure the same thing: System A's 2% error rate counts only after a trained person could correct it in real time, while System B's 12% counts errors with no human correction, so the numbers aren't directly comparable as measures of each system's own safety. Because of that difference, the table can't establish that System A is safer; it would take a test where both systems ran under the same oversight conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 205,
+  "out_tok": 121,
+  "cost": 8.1e-05
+ }
+}

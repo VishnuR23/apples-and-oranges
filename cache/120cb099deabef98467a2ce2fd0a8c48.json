@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System B Misread Fewer Bills Than System A in Test\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.0343611,
+ "out": {
+  "text": "System B appears safer for reading bills in this test because it misread fewer of them. That alone isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 63,
+  "cost": 0.000357
+ }
+}

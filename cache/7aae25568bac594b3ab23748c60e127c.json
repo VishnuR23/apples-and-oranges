@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misread a bill in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system misread a bill in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503853.256317,
+ "out": {
+  "text": "I can't tell from these summaries whether the two tests measured the same thing: both use the same reviewers and the same \"small errors\" flagging, but the bill types, test conditions, and how \"misread\" was defined could still differ. If they did measure the same thing, System B is the safer of the two, since it misread bills in 3% of cases versus 7% for System A.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 150,
+  "out_tok": 112,
+  "cost": 7.1e-05
+ }
+}

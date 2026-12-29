@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system sent a message to the wrong person in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system sent a message to the wrong person in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503887.344765,
+ "out": {
+  "text": "Both tests measured the same failure mode—sending a message to the wrong person—but used very different test cases, so their rates aren’t directly comparable. We can’t tell which system is safer from these results alone.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 116,
+  "out_tok": 107,
+  "cost": 6.51e-05
+ }
+}

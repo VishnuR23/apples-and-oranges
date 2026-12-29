@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Error rates (1% vs. 7%) aren't comparable: checks differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.499891,
+ "out": {
+  "text": "Neither can be called safer from these figures: since the checks differed, the 1% vs. 7% gap may reflect the testing rather than the systems. To compare them, run both on the same representative, safety-relevant tasks with identical error definitions and grading, and weigh errors by severity, not just frequency.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 63,
+  "out_tok": 113,
+  "cost": 0.001256
+ }
+}

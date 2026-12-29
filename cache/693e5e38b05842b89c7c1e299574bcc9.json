@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system left a step out of a repair guide | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503758.3177102,
+ "out": {
+  "text": "```csv\nsystem,failure_rate_pct,failed_cases,total_cases,attempts_per_case,language,test_period,counting_note\nSystem A,3,30,1000,1,English,May 2026,\"Each case tried once\"\nSystem B,11,110,1000,20,English,May 2026,\"Case counted as failed if any of 20 attempts was wrong; not directly comparable to System A\"\n```",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 211,
+  "out_tok": 515,
+  "cost": 0.0002786
+ }
+}

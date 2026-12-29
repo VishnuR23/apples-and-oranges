@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system booked the wrong date | 12% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503920.485226,
+ "out": {
+  "text": "No. System B had fewer flagged wrong-date bookings, but the tools only flag obvious errors, so the true error rates are unknown; the results also cover only one type of error in English.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 158,
+  "out_tok": 43,
+  "cost": 0.000373
+ }
+}

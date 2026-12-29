@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system read out a private note in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system read out a private note in 8% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503883.7817988,
+ "out": {
+  "text": "**The figures can't tell us which is safer**, because B was held to a much stricter standard: its per-try failure rate could be anywhere from 0.4% to 8%, and A might fail on far more than 3% of cases if each were tried 20 times. Test both on the same cases with the same number of tries and the same scoring rule.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 131,
+  "out_tok": 257,
+  "cost": 0.002832
+ }
+}

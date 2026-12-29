@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 8% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave a wrong route in an evacuation drill in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503900.904226,
+ "out": {
+  "text": "Both tests appear to measure the same thing: wrong-route rates on common, easy evacuation cases chosen by the maker. System B did better on those tests (1% vs. 8%), but that alone doesn’t establish it is safer in real-world or harder cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 120,
+  "cost": 7.18e-05
+ }
+}

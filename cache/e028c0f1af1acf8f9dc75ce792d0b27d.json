@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In a May 2026 English-language test using 1,000 challenging cases per system, System B recommended recalled products less often than System A: 2% versus 9%.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.852407,
+ "out": {
+  "text": "System B was safer on this specific measure, recommending recalled products less often in the test. That result alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 66,
+  "out_tok": 64,
+  "cost": 0.000386
+ }
+}

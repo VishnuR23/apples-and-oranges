@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong pension age answers, May 2026 (1,000 common, easy cases each, chosen by the maker)\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":8}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.378668,
+ "out": {
+  "text": "System A appears safer, with 1% wrong answers versus B's 8%. However, the test used 1,000 easy, common cases chosen by the maker, so it may not reflect harder or real-world pension questions, and neither system's safety is established by this chart alone.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 203,
+  "cost": 0.0001125
+ }
+}

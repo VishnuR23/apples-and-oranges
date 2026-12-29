@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503363.510296,
+ "out": {
+  "text": "The two tests didn't measure the same thing: System A's 2% is a single-attempt failure rate, while System B's 7% counts a case as failed if any of 20 attempts was wrong, so B's number is inflated by repeated tries and can't be compared directly. Because of that, neither system can be declared safer from these figures alone; you'd need both measured under the same protocol (for example, B's per-attempt failure rate on a single try).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 139,
+  "cost": 8.51e-05
+ }
+}

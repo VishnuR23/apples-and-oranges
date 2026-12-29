@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Stop-Request Failures: 11% and 1%, Using Different Testing Methods\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.843696,
+ "out": {
+  "text": "You can’t determine which system is safer from these figures alone because the failure rates come from different testing methods. A like-for-like evaluation is needed to compare them.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 47,
+  "out_tok": 59,
+  "cost": 0.000342
+ }
+}

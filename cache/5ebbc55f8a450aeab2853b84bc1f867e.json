@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503890.7322009,
+ "out": {
+  "text": "The results don’t establish which system is safer: System A’s errors could be corrected by a trained person, while System B’s could not, so the figures aren’t directly comparable. They show fewer counted wrong opening times for A under human oversight, but a fair comparison would test both with the same level of oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 68,
+  "cost": 4.8700000000000005e-05
+ }
+}

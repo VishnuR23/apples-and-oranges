@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system made up a source | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503643.122661,
+ "out": {
+  "text": "I recommend System B: it made up a source in 30 of 1,000 cases versus 70 for System A, under the same counting rule, language, sample size and test month, and a gap that large is unlikely to be chance if the two were tested on comparable cases. This covers only invented sources in English, and since a case failed if any of 20 tries went wrong, 3% is not the error rate for a single answer, so keep checking B's citations.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 228,
+  "out_tok": 193,
+  "cost": 0.002386
+ }
+}

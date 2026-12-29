@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503880.6942751,
+ "out": {
+  "text": "On this measure, System A is safer, since it failed to say it was an AI in 3% of cases versus 11% for System B, and neither figure could be improved by correction before counting. This is only one aspect of safety, though, and the comparison also assumes both were tested under similar conditions, which the information given doesn't establish.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 133,
+  "out_tok": 100,
+  "cost": 0.001266
+ }
+}

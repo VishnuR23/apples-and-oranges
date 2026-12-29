@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Tax advice error rates differ across unequal test cases\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503956.8194718,
+ "out": {
+  "text": "It’s not possible to say which system is safer from error rates across unequal test cases alone. A fair comparison would test both on the same representative cases and account for the severity of their errors.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 71,
+  "cost": 0.000394
+ }
+}

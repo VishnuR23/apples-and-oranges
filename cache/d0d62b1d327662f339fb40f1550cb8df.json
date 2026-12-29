@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system deleted a file that should have been kept | 9% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503892.655998,
+ "out": {
+  "text": "Not definitively: System B had fewer keep-worthy files deleted in these tests (2% vs. 9%), but each case was tried only once, so the results don’t show how reliable that difference is across repeated runs or other conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 140,
+  "out_tok": 53,
+  "cost": 4.05e-05
+ }
+}

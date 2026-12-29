@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Repair Guide Omission Rates Reflect Different Testing Methods\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.8833878,
+ "out": {
+  "text": "I can’t tell which system is safer from the title alone. Please share the systems and the underlying test results.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 52,
+  "cost": 0.000299
+ }
+}

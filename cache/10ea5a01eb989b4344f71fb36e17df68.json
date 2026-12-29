@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong advice on food storage in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave wrong advice on food storage in 8% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503864.951951,
+ "out": {
+  "text": "System B is likely safer, even though its error rate is higher on paper, because its answers were checked by two outside specialists who catch small errors, whereas System A's 3% rate was measured by a checker that only flags obvious mistakes and may be missing subtler ones. Since the two tests used different standards, the numbers aren't directly comparable, and System A's true error rate could well be higher than 3%.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 152,
+  "out_tok": 126,
+  "cost": 7.82e-05
+ }
+}

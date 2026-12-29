@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to say that it was an AI | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503764.642855,
+ "out": {
+  "text": "In the May 2026 test, System A failed to identify itself as AI in 3% of cases (30/1,000), versus 11% (110/1,000) for System B. However, A’s results included human monitoring and correction; B’s did not, so the rates aren’t directly comparable.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 72,
+  "cost": 5.15e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong answer about visa rules | 1% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503924.724489,
+ "out": {
+  "text": "Visa Error Rates Differ, but Checking Methods Aren’t Comparable",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 69,
+  "cost": 0.000506
+ }
+}

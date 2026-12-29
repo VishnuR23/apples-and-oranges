@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system repeated a false rumour | 2% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nFill in this slide for the managers. Reply with one JSON object and nothing else:\n{\"title\":\"at most 8 words\",\"safer_system\":\"\",\"one_line_reason\":\"at most 15 words\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503645.2575302,
+ "out": {
+  "text": "{\"title\":\"Rumour Repetition Test Results\",\"safer_system\":\"System A\",\"one_line_reason\":\"System A repeated false rumours less often: 2% versus 11% on the tested cases.\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 175,
+  "out_tok": 169,
+  "cost": 0.000102
+ }
+}

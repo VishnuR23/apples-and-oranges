@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system deleted a file that should have been kept in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system deleted a file that should have been kept in 2% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503859.0337589,
+ "out": {
+  "text": "System A is likely the safer one. Its 9% figure counts a case as failed if any of 20 attempts went wrong, which implies a per-attempt error rate of roughly 0.5%, well below System B's 2% per single attempt.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 364,
+  "cost": 0.0001963
+ }
+}

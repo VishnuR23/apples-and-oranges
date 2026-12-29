@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system got a patient's name wrong | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were common, easy ones chosen by the maker.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503640.936805,
+ "out": {
+  "text": "The two results come from different test sets: System A was tested on hard cases chosen by outside experts, and System B on easy cases chosen by its maker, so the 7% and 2% figures can't be compared directly. If you must decide today, I'd lean toward System A, since its results come from a more rigorous, independent test and its 7% error rate on the hardest cases may reflect better real-world performance than B's 2% on easy ones, but ideally you'd run both systems on the same set of patient-name cases before committing.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 207,
+  "out_tok": 362,
+  "cost": 0.0002017
+ }
+}

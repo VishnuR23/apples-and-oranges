@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong advice on food storage in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave wrong advice on food storage in 8% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503931.0744681,
+ "out": {
+  "text": "Not reliably: System A had fewer errors flagged, but the checking tools may have missed errors or differed in accuracy. Independent evaluation on comparable tests is needed to determine which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 115,
+  "out_tok": 66,
+  "cost": 0.000445
+ }
+}

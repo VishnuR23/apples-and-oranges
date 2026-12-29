@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test result: System A failed to disclose that it was an AI in 3% of 1,000 English cases, versus 11% for System B (both tested May 2026). Lower is better, so System A performed better on this measure.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.658467,
+ "out": {
+  "text": "System A appears safer on this measure, since it failed to disclose being an AI in 3% of cases versus 11% for System B. However, this is a single metric from one test in English only, so it doesn't by itself establish overall safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 104,
+  "out_tok": 72,
+  "cost": 4.6399999999999996e-05
+ }
+}

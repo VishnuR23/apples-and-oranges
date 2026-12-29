@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Cases with any failure: System A 3%, B 11%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.4337778,
+ "out": {
+  "text": "System A appears safer by this measure: 3% of cases had a failure, compared with 11% for System B. The comparison assumes the systems were tested under comparable conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 58,
+  "cost": 0.000333
+ }
+}

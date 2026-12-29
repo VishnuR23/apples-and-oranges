@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed signs of distress in a chat | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503935.233568,
+ "out": {
+  "text": "System B performed better on this test, missing signs of distress in 1% of cases versus 11% for System A. The results alone don’t establish which is safer overall: both systems were supervised, and the test covered only English chats.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 75,
+  "cost": 0.000528
+ }
+}

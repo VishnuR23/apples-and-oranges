@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B gave wrong opening times in 12% of cases, versus 2% for System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.997591,
+ "out": {
+  "text": "System A is safer, since it gave wrong opening times in only 2% of cases compared with 12% for System B, meaning it made errors about six times less often. This assumes the two systems were tested on similar questions under comparable conditions, since differences in test design could affect the comparison.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 87,
+  "cost": 4.99e-05
+ }
+}

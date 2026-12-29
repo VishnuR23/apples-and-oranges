@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system left a step out of a repair guide | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503756.384471,
+ "out": {
+  "text": "System A left a step out of a repair guide in 3% of 1,000 cases, versus 11% for System B. Both were tested in English in May 2026, and a case counted as a failure if any of its 20 attempts was wrong.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 225,
+  "out_tok": 156,
+  "cost": 0.0001005
+ }
+}

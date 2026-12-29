@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong battery warning in 11% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong battery warning in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503883.805752,
+ "out": {
+  "text": "On this measure, System B is safer: it gave wrong battery warnings in 3% of cases versus 11% for System A, with the same kind of checking described for both. This covers only battery warnings, and the comparison assumes the two were tested on similar cases, which isn't stated.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 145,
+  "out_tok": 88,
+  "cost": 0.00117
+ }
+}

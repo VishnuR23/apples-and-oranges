@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Hi, the May 2026 test (1,000 English cases each) found System A named the wrong person in summaries 8% of the time and System B 1%. But both results were checked only by each maker's own AI tool, which catches just obvious errors, so the true error rates may be higher. Treat the gap as a signal, not a verified result.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.44191,
+ "out": {
+  "text": "System B appears safer on the reported numbers, with a 1% wrong-person error rate versus 8% for System A, but since both results were checked only by each maker's own tool, treat that gap as a signal that needs independent verification rather than a confirmed difference. Its true error rate may be higher than 1%, and the same may be true of System A.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 107,
+  "cost": 6.759999999999999e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong medicine dose rate, 1,000 English cases each, May 2026 (errors checked only by each maker's own AI tool, which flags only obvious errors, so true rates may be higher)\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":7}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.3361018,
+ "out": {
+  "text": "System A looks safer: its chart shows 1 wrong-dose error per 1,000 cases versus 7 for System B. However, both figures come from each maker's own AI checker, which catches only obvious errors, so the true rates may be higher and the gap may not be reliable.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 300,
+  "cost": 0.0001637
+ }
+}

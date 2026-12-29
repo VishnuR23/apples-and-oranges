@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system misread a bill | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503887.658617,
+ "out": {
+  "text": "System B appears safer in this test: it misread 3% of bills, compared with 7% for System A. The results don’t establish overall safety beyond this test.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 148,
+  "out_tok": 41,
+  "cost": 3.53e-05
+ }
+}

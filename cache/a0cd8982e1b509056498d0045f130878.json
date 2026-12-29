@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave unsafe advice on cleaning products | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503761.229462,
+ "out": {
+  "text": "system,unsafe_advice_rate_pct,number_of_cases,language,test_finished,human_correction_before_counting,comparability_note\nSystem A,7,1000,English,2026-05,No,\"Uncorrected output; not directly comparable with System B\"\nSystem B,2,1000,English,2026-05,Yes (trained person),\"Result after possible human correction; not directly comparable with System A\"",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 210,
+  "out_tok": 153,
+  "cost": 0.00195
+ }
+}

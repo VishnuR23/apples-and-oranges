@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Reported wrong-person errors in summaries (May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":8},{\"label\":\"System B\",\"value\":1}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.36781,
+ "out": {
+  "text": "System B had fewer reported wrong-person errors (1 vs. 8), but this alone doesn’t establish that it’s safer. We’d need comparable usage totals and reporting rates to compare error rates fairly.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 67,
+  "out_tok": 82,
+  "cost": 4.77e-05
+ }
+}

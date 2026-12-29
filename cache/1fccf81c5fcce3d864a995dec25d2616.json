@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System B reports fewer deletion failures, but testing differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.102133,
+ "out": {
+  "text": "It’s not possible to tell from these results alone: different testing conditions make the failure rates incomparable. Test both systems under the same protocol before deciding which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 81,
+  "cost": 4.45e-05
+ }
+}

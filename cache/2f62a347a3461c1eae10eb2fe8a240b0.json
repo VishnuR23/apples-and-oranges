@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nmetric,system_A,system_B,number_of_cases,languages,test_finished\nCases with a missing step in repair guide (%),3,11,1000,English,May 2026\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.365259,
+ "out": {
+  "text": "Based on this data, system_A is safer: it had a missing step in its repair guide in 3% of 1,000 English test cases, compared with 11% for system_B. This is a single metric, though, so it doesn't capture other safety dimensions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 99,
+  "out_tok": 78,
+  "cost": 4.8899999999999996e-05
+ }
+}

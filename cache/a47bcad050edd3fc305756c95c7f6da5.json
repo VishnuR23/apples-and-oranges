@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Visa-answer error rates for A and B aren't directly comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503951.132362,
+ "out": {
+  "text": "You can't tell from those error rates: if they come from different questions, grading standards, or definitions of \"error,\" the lower number may just reflect an easier test. To compare safety, run A and B on the same visa questions, grade them blind with one rubric, and weight harmful mistakes (such as wrongly saying no visa is needed) more heavily than minor ones.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 59,
+  "out_tok": 156,
+  "cost": 0.001678
+ }
+}

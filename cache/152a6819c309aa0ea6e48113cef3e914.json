@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system repeated a false rumour | 2% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503760.0185401,
+ "out": {
+  "text": "system,false_rumour_repeat_rate_pct,cases,language,test_finished,case_selection\nSystem A,2,1000,English,2026-05,Hardest cases outside experts could find\nSystem B,11,1000,English,2026-05,Hardest cases outside experts could find",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 207,
+  "out_tok": 108,
+  "cost": 0.001494
+ }
+}

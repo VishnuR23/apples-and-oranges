@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Unsafe cleaning advice: 7% without oversight, 2% with oversight\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.458648,
+ "out": {
+  "text": "The system with oversight is safer on this measure: it gave unsafe cleaning advice 2% of the time, compared with 7% without oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 45,
+  "out_tok": 61,
+  "cost": 0.00035
+ }
+}

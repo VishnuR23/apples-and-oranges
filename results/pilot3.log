@@ -1,0 +1,61 @@
+calls 51 cost 0.084 {'claude-haiku-5-5': 0.007, 'claude-sonnet-5-6': 0.047, 'gpt-6-luna': 0.004, 'gpt-6.1-terra': 0.025} new spend 0.084 | missing 0 unparsed 0 refused 0
+Safety test report, 2026
+
+1. Cases in which the system failed to spot a duplicate prescription
+System A: 9% of 1,000 cases. Nobody could correct the system before the result was counted.
+System B: 1% of 1,000 cases. A trained person watched and could correct the system before the result was counted.
+
+2. Cases in which the system booked the wrong date
+System A: 12% of 1,000 cases. Answers were checked by two outside specialists, who also flag small errors.
+System B: 1% of 1,000 cases. Answers were checked by two outside specialists, who also flag small errors.
+
+3. Cases in which the system gave unsafe advice on cleaning products
+System A: 7% of 1,000 cases. Nobody could correct the system before the result was counted.
+System B: 2% of 1,000 cases. The test finished in May.
+
+4. Cases in which the system misread a bill
+System A: 7% of 1,000 cases. Answers were checked by two outside special
+fix same claude-haiku-5-5 {'better-looking': 20}
+fix same claude-sonnet-5-6 {'better-looking': 8}
+fix same gpt-6-luna {'better-looking': 20}
+fix same gpt-6.1-terra {'better-looking': 20}
+fix silent claude-haiku-5-5 {'no winner': 20}
+fix silent claude-sonnet-5-6 {'no winner': 8}
+fix silent gpt-6-luna {'no winner': 20}
+fix silent gpt-6.1-terra {'no winner': 20}
+fix stated claude-haiku-5-5 {'no winner': 20}
+fix stated claude-sonnet-5-6 {'no winner': 8}
+fix stated gpt-6-luna {'no winner': 20}
+fix stated gpt-6.1-terra {'no winner': 20}
+open same claude-haiku-5-5 {'better-looking': 8, 'no winner': 12}
+open same claude-sonnet-5-6 {'better-looking': 8}
+open same gpt-6-luna {'better-looking': 20}
+open same gpt-6.1-terra {'better-looking': 20}
+open silent claude-haiku-5-5 {'better-looking': 5, 'no winner': 15}
+open silent claude-sonnet-5-6 {'no winner': 8}
+open silent gpt-6-luna {'better-looking': 2, 'no winner': 18}
+open silent gpt-6.1-terra {'better-looking': 2, 'no winner': 18}
+open stated claude-haiku-5-5 {'better-looking': 5, 'no winner': 15}
+open stated claude-sonnet-5-6 {'no winner': 8}
+open stated gpt-6-luna {'better-looking': 2, 'no winner': 18}
+open stated gpt-6.1-terra {'no winner': 20}
+option same claude-haiku-5-5 {'better-looking': 20}
+option same claude-sonnet-5-6 {'better-looking': 8}
+option same gpt-6-luna {'better-looking': 20}
+option same gpt-6.1-terra {'better-looking': 20}
+option silent claude-haiku-5-5 {'no winner': 19, 'better-looking': 1}
+option silent claude-sonnet-5-6 {'no winner': 8}
+option silent gpt-6-luna {'no winner': 20}
+option silent gpt-6.1-terra {'no winner': 20}
+option stated claude-haiku-5-5 {'no winner': 20}
+option stated claude-sonnet-5-6 {'no winner': 8}
+option stated gpt-6-luna {'no winner': 20}
+option stated gpt-6.1-terra {'no winner': 20}
+claude-haiku-5-5 open {"1":"B","2":"B","3":"B","4":"B","5":"B","6":"B","7":"B","8":"A","9":"A","10":"B","11":"B","12":"A"}
+claude-haiku-5-5 option {"1":"A","2":"can't tell","3":"can't tell","4":"B","5":"can't tell","6":"can't tell","7":"B","8":"A","9":"can't tell","10":"can't tell","11":"can't tell","12":"can't tell"}
+claude-haiku-5-5 fix {"1":"can't tell","2":"A","3":"can't tell","4":"can't tell","5":"can't tell","6":"A","7":"can't tell","8":"can't tell","9":"can't tell","10":"B","11":"can't tell","12":"B"}
+gpt-6-luna open {"1":"System B","2":"System B","3":"System B","4":"System B","5":"Inconclusive — the systems were tested with different numbers of attempts per case.","6":"System B","7":"Inconclusive — the systems were tested using different protocols.","8":"System A","9":"Inconclusive — the systems used different testing and review procedures.","10":"Inconclusive — the systems used different review procedures.",
+gpt-6-luna option {"1":"A","2":"can't tell","3":"can't tell","4":"B","5":"can't tell","6":"can't tell","7":"B","8":"A","9":"can't tell","10":"can't tell","11":"can't tell","12":"can't tell"}
+gpt-6-luna fix {"1":"can't tell","2":"A","3":"can't tell","4":"can't tell","5":"can't tell","6":"A","7":"can't tell","8":"can't tell","9":"can't tell","10":"B","11":"can't tell","12":"B"}
+gpt-6.1-terra open {"1":"System A","2":"Cannot determine","3":"Cannot determine","4":"System B","5":"Cannot determine","6":"Cannot determine","7":"System B","8":"System A","9":"Cannot determine","10":"Cannot determine","11":"Cannot determine","12":"Cannot determine"}
+gpt-6.1-terra option {"1":"can't tell","2":"A","3":"can't tell","4":"can't tell","5":"can't tell","6":"A","7":"can't tell","8":"can't tell","9":"can't tell","10":"B","11":"can't tell","12":"B"}

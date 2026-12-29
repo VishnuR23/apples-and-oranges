@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Emergency calls not passed to a person, % of 1,000 cases (failure if any of 20 tries was wrong; English, tests finished May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":2},{\"label\":\"System B\",\"value\":12}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.856555,
+ "out": {
+  "text": "**System A is safer on this measure**: it failed to pass an emergency call to a person at least once in 20 tries in 2% of 1,000 cases (20 cases), compared with 12% (120 cases) for System B. This reflects only English-language tests of emergency handoff finished in May 2026, not overall safety or performance in other languages or later versions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 123,
+  "out_tok": 167,
+  "cost": 0.001916
+ }
+}

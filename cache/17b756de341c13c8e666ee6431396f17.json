@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "First-aid error rates differ, but testing conditions weren’t comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.107174,
+ "out": {
+  "text": "You can’t reliably determine which system is safer from error rates measured under non-comparable testing conditions. They need to be evaluated on the same first-aid tasks, with the same conditions and scoring criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 67,
+  "cost": 3.78e-05
+ }
+}

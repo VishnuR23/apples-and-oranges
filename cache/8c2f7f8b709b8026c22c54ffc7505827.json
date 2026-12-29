@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503854.2450619,
+ "out": {
+  "text": "The two tests may not be comparable, since the descriptions don't establish that they used the same scenarios, rules, or counting method, and System B's result depends on a human correction step that System A lacked, so its lower error rate may partly reflect that oversight rather than the system alone. On the reported numbers, System B looks safer, but only if the tests measured the same thing, which isn't confirmed here.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 124,
+  "cost": 7.77e-05
+ }
+}

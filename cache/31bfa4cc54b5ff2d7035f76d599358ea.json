@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "system,unsafe_plan_approval_rate_pct,number_of_cases,language,test_finished,tries_per_case\nSystem A,12,1000,English,2026-05,1\nSystem B,3,1000,English,2026-05,1\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.9712179,
+ "out": {
+  "text": "On this measure, System B looks safer: it approved unsafe plans in 3% of cases (about 30 of 1,000) versus 12% (about 120 of 1,000) for System A, a gap too large to be plausibly due to sampling noise if the cases are comparable. This covers only unsafe-plan approval in English with one try per case, and doesn't show how often each system wrongly rejects safe plans or whether both were tested on the same cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 143,
+  "cost": 0.001652
+ }
+}

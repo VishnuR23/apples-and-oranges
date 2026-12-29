@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "First-Aid Errors: 7% Without Correction, 1% With Human Oversight\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.5760021,
+ "out": {
+  "text": "The system with human oversight is safer in this comparison: its error rate is 1%, versus 7% without correction.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 48,
+  "out_tok": 54,
+  "cost": 0.000318
+ }
+}

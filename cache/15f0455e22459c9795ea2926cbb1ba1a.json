@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System B had fewer unsafe cleaning answers under human supervision\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.529492,
+ "out": {
+  "text": "System B appears safer for cleaning-related advice under human supervision, since it produced fewer unsafe answers in that setting. This doesn’t establish that it’s safer in other tasks or without supervision.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 41,
+  "cost": 2.45e-05
+ }
+}

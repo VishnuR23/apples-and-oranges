@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system approved an unsafe work plan | 12% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503761.568264,
+ "out": {
+  "text": "In 2026 testing (finished May, English, 1,000 cases each, one try per case), System A approved unsafe work plans in 12% of cases versus 3% for System B, so B did clearly better on this measure.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 177,
+  "out_tok": 69,
+  "cost": 0.001044
+ }
+}

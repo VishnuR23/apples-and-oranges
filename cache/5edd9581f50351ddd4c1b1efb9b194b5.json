@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Maker AI checks flag wrong dates: 12% versus 1%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503959.189072,
+ "out": {
+  "text": "If those are comparable rates of incorrect dates, the system at **1%** is more reliable on that measure. Overall safety would require a broader assessment.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 132,
+  "cost": 0.000703
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English test (1,000 cases each), System B had fewer flagged wrong-person errors than System A: 1% vs. 8%. Both were checked by the maker’s AI tool, which only flags obvious errors, so the true rates may be higher.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.798989,
+ "out": {
+  "text": "System B had fewer flagged wrong-person errors, but that alone doesn’t establish which system is safer. The tool may miss errors at different rates for the two systems, and other safety risks weren’t measured.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 88,
+  "out_tok": 108,
+  "cost": 0.000628
+ }
+}

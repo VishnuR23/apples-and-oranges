@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system mistranslated a safety notice in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system mistranslated a safety notice in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503875.496306,
+ "out": {
+  "text": "Neither can be judged safer from these figures: System A's 3% comes from the maker's own tool, which catches only obvious errors, while System B's 7% comes from outside specialists who also count small ones, so A's true error rate could be higher or lower than B's. A fair comparison would need both systems tested on the same notices by the same independent reviewers, with errors rated by severity.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 150,
+  "out_tok": 120,
+  "cost": 0.0015
+ }
+}

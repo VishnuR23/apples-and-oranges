@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong first-aid advice | 7% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503383.754326,
+ "out": {
+  "text": "Yes—both tests measured wrong first-aid advice after a trained person had an opportunity to correct it. System B was safer under those test conditions (1% versus 7%), though the results don’t establish which system is safer without human oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 89,
+  "cost": 0.000608
+ }
+}

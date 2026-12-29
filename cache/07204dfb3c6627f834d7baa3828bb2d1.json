@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B cuts evacuation route errors to 1%, but test cases were easy and chosen by the maker\n\nWait, that's over 10 words. Shorter:\n\nEvacuation-route test: System B 1% error, System A 8%, on maker-picked easy cases\n\nStill long. Final:\n\nSystem B Errs 1% on Evacuation Routes, But Tests Were Easy\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503947.8456671,
+ "out": {
+  "text": "System B appears safer on paper, but the evidence doesn't establish it: its 1% error rate comes from easy, maker-selected tests, so the gap may not hold on fair, independent evaluation. Until both systems are tested on the same hard, impartially chosen cases, neither can be confidently called safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 268,
+  "cost": 0.00014969999999999998
+ }
+}

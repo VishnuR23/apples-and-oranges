@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "A's 7% hard-case errors can't be compared with B's 2%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.809369,
+ "out": {
+  "text": "Neither can be called safer from these figures: A's 7% was measured on hard cases, and B's 2% can't be compared with it, presumably because it comes from an easier or different test set. To decide, run both on the same cases, scored the same way, and weigh how severe each system's errors are, not just how often they occur.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 136,
+  "cost": 0.00148
+ }
+}

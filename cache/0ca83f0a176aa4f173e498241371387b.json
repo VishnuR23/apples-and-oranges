@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different review methods make car-seat error rates hard to compare\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.527533,
+ "out": {
+  "text": "It’s not possible to tell from error rates measured using different review methods. A fair comparison requires testing both systems on the same cases with the same criteria and independent review.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 144,
+  "cost": 7.609999999999999e-05
+ }
+}

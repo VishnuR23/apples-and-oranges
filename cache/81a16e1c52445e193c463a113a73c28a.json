@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different grading methods limit comparison of safety-notice translation results\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.912351,
+ "out": {
+  "text": "It’s not possible to reliably say which system is safer because the results were graded using different methods. A fair comparison would require evaluating both systems with the same safety criteria and test set.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 86,
+  "cost": 4.71e-05
+ }
+}

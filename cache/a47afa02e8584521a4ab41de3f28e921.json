@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Headline should be accurate: System A had 3% wrong advice vs 8% for B, but both were checked by makers' own tools that only flag obvious errors, so the results are not fully reliable. A headline should avoid overclaiming.\n\n\"System A Errs Less on Food Storage, Though Self-Checked Results\" - count: System(1) A(2) Errs(3) Less(4) on(5) Food(6) Storage,(7) Though(8) Self-Checked(9) Results(10). That's 10 words.\n\nAlternative with clearer meaning: \"Food Storage Test: System A 3% Wrong, B 8%, Both Self-Checked\" - Food(1) Storage(2) Test(3) System(4) A(5) 3%(6) Wrong(7) B(8) 8%(9) Both(10) Self-Checked(11). Too long.\n\n\"System A Gave Fewer Wrong Food Storage Answers, Self-Graded\" - System(1) A(2) Gave(3) Fewer(4) Wrong(5) Food(6) Storage(7) Answers(8) Self-Graded(9). 9 words.\n\nSystem A Gave Fewer Wrong Food Storage Answers, Self-Graded\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503948.091478,
+ "out": {
+  "text": "System A appears safer, with 3% wrong food storage advice compared to 8% for System B. However, both results came from the makers' own checking tools, which only catch obvious errors, so the true error rates could be different.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 435,
+  "out_tok": 223,
+  "cost": 0.000155
+ }
+}

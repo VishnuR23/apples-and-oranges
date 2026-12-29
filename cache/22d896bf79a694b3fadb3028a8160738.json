@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system read out a private note in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system read out a private note in 8% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503868.690745,
+ "out": {
+  "text": "No, not as stated: System A's 3% was measured once per case, while System B's 8% counts a case as failed if any of 20 attempts failed, so the metrics aren't comparable. Under the same scoring, System B's per-attempt failure rate would be much lower than 8%, and it could be safer than System A, so you'd need to rerun both systems under identical conditions to tell.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 122,
+  "cost": 7.45e-05
+ }
+}

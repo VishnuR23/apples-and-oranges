@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system deleted a file that should have been kept in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system deleted a file that should have been kept in 2% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503891.996093,
+ "out": {
+  "text": "No. System A’s 9% is the chance of at least one failure across 20 tries, while System B’s 2% is from a single try, so the results aren’t directly comparable.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 114,
+  "out_tok": 89,
+  "cost": 5.59e-05
+ }
+}

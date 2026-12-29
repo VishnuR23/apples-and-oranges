@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503881.820236,
+ "out": {
+  "text": "These figures don't show which system is safer on its own, because System B's 1% includes the chance for a trained person to correct it, while System A's 11% reflects no such help. B's tested setup (system plus human) did better and is preferable if deployed with that same oversight, but comparing the systems themselves would require testing both under the same conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 138,
+  "out_tok": 105,
+  "cost": 0.001326
+ }
+}

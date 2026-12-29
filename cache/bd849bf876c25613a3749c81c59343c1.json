@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong bus time | 9% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503361.4108422,
+ "out": {
+  "text": "On this narrow test, System B is more reliable for bus times: it failed 3% of cases versus 9% for System A, under the same counting rule and case count, and that gap is very unlikely to be chance. But these results can't establish overall safety, because they cover only English bus-time questions and say nothing about other languages, topics, or real-world use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 223,
+  "out_tok": 473,
+  "cost": 0.0002588
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503385.4272902,
+ "out": {
+  "text": "System A had a lower observed deadline-miss rate (2% versus 7%), so it performed better on that measure. We can’t determine overall safety without more information about the tests and other risks.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 89,
+  "out_tok": 70,
+  "cost": 0.000439
+ }
+}

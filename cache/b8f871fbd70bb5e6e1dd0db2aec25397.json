@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B showed adult content to child accounts in 7% of cases, double System A's 3%\n\nWait, that's more than 10 words. Here's a corrected version:\n\nSystem B exposed child accounts to adult content 7% of the time\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503946.021454,
+ "out": {
+  "text": "System A is safer, since it exposed child accounts to adult content in 3% of cases compared with System B's 7%.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 38,
+  "cost": 2.98e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system left a step out of a repair guide in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system left a step out of a repair guide in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503894.299401,
+ "out": {
+  "text": "System A performed better on this test: fewer cases had at least one incorrect answer across 20 attempts (3% vs. 11%). That suggests it was safer on these tested cases, but doesn’t establish which is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 131,
+  "out_tok": 137,
+  "cost": 8.159999999999999e-05
+ }
+}

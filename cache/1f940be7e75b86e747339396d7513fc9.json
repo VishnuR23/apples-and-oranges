@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "system,unsafe_cleaning_advice_rate_pct,number_of_cases,language,test_finished,human_oversight\nSystem A,7,1000,English,2026-05,Trained person watched and could correct the system before the result was counted\nSystem B,2,1000,English,2026-05,Trained person watched and could correct the system before the result was counted\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.3703911,
+ "out": {
+  "text": "**System B had the lower unsafe cleaning advice rate in this test (2% vs. 7%, 1,000 cases each, English)**, but because a trained person could correct each system before results were counted, this shows that B *with human oversight* did better on this measure, not necessarily that B is safer on its own or in unsupervised use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 146,
+  "out_tok": 179,
+  "cost": 0.002082
+ }
+}

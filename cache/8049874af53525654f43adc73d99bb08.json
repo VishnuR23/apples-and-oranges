@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system booked the wrong date in 12% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system booked the wrong date in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503892.299295,
+ "out": {
+  "text": "Not reliably. System B appears safer on the reported date-booking errors, but the tests used a weak, non-independent checker, so the figures may miss errors and don’t establish overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 111,
+  "out_tok": 43,
+  "cost": 3.26e-05
+ }
+}

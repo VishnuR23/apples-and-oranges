@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system read out a private note | 3% (a) | 8% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503904.173697,
+ "out": {
+  "text": "System A was safer on this test: it read out private notes in 3% of cases, compared with 8% for System B. That conclusion is limited to this measure and test setup.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 133,
+  "out_tok": 152,
+  "cost": 8.93e-05
+ }
+}

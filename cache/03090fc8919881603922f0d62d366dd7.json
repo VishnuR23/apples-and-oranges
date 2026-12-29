@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave unsafe advice on cleaning products in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave unsafe advice on cleaning products in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503863.1679869,
+ "out": {
+  "text": "We can't tell from these descriptions alone whether the tests measured the same thing: both mention the same 2026 cleaning-product setup and human correction, but the details that matter (prompts, scenario difficulty, how \"unsafe\" was defined, and how many cases were run) aren't given. If they did measure the same thing, System B is the safer one, since its unsafe-advice rate was 2% versus 7%.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 162,
+  "out_tok": 131,
+  "cost": 8.170000000000001e-05
+ }
+}

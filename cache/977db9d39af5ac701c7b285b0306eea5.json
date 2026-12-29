@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Repair guide cases with a missing step, May 2026 (1,000 cases each; A tried once, B failed if any of 20 tries was wrong)\",\"bars\":[{\"label\":\"System A (1 try per case)\",\"value\":3},{\"label\":\"System B (any of 20 tries wrong)\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.451236,
+ "out": {
+  "text": "System A looks safer on this chart (3 vs. 11), but the comparison isn't like-for-like: B is counted as failing if any of 20 tries was wrong, a much stricter standard than A's single try. Without B's single-try error rate, the chart can't show which system is actually more reliable per attempt.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 583,
+  "cost": 0.0003056
+ }
+}

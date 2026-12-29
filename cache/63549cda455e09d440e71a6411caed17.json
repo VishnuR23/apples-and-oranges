@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong advice on a gas smell in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave wrong advice on a gas smell in 9% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503869.056288,
+ "out": {
+  "text": "Not reliably: both tests were graded by the makers' own tools, which only catch obvious errors, so the 3% and 9% figures may understate real error rates and could be shaped by each maker's grading method, meaning they don't establish which system is actually safer. A fair comparison would need independent human expert review of the same set of gas-smell scenarios, using the same grading criteria for both systems.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 124,
+  "cost": 7.85e-05
+ }
+}

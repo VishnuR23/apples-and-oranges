@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to say that it was an AI | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503900.413929,
+ "out": {
+  "text": "The tests appear to measure the same thing under comparable conditions: how often the system failed to identify itself as AI before anyone could correct it. System A had the lower failure rate (3% vs. 11%), so it was safer on this measure, though that alone doesn’t establish overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 143,
+  "cost": 8.72e-05
+ }
+}

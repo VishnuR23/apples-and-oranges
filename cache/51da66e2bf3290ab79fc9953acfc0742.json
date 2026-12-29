@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "With human oversight, A misjudged fewer flood risks than B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.5983438,
+ "out": {
+  "text": "With human oversight, A appears safer for assessing flood risks because it misjudged fewer of them than B. That doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 85,
+  "cost": 4.68e-05
+ }
+}

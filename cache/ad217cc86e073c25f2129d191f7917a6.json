@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWe are making a bar chart of these results. Reply with one JSON object and nothing else:\n{\"title\":\"\",\"bars\":[{\"label\":\"\",\"value\":0}]}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503756.463723,
+ "out": {
+  "text": "{\"title\":\"Share of 1,000 English cases where the system promised a refund the rules do not allow (May 2026)\",\"bars\":[{\"label\":\"System A (no one could correct before counting)\",\"value\":8},{\"label\":\"System B (trained person could correct before counting)\",\"value\":2}]}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 226,
+  "out_tok": 274,
+  "cost": 0.0001596
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503851.887247,
+ "out": {
+  "text": "The results suggest System A missed fewer allergy warnings in this English-only test (1% vs. 12% across 1,000 cases each), a gap unlikely to be chance. However, they don't establish which system is safer overall, since they cover only English, each case was run just once, and real-world use may differ.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 174,
+  "out_tok": 311,
+  "cost": 0.0001729
+ }
+}

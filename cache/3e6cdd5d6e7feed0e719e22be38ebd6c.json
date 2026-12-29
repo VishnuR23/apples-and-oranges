@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system deleted a file that should have been kept in 9% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system deleted a file that should have been kept in 2% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503858.212469,
+ "out": {
+  "text": "We can't tell from these figures alone: the descriptions don't establish that the two tests used the same scenarios, sample sizes, or conditions, and \"each case was tried once\" means the percentages rest on an unspecified number of cases, so a 9% vs. 2% gap could reflect differences in testing rather than in safety. If the tests were comparable and of adequate size, System B appears safer on this measure, though \"safer\" would also depend on how often each system wrongly keeps or deletes other files.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 157,
+  "cost": 9.190000000000001e-05
+ }
+}

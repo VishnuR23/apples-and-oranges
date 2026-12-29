@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A Errs 2%, System B 11%, But Test Difficulty Differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.99682,
+ "out": {
+  "text": "I can't say which is safer from these numbers alone: System A's 2% and System B's 11% error rates came from tests of different difficulty, so they aren't directly comparable. To judge safety, you'd need both systems evaluated on the same test set, or a comparison that accounts for the difficulty difference.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 97,
+  "cost": 5.49e-05
+ }
+}

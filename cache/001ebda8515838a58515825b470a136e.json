@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system recommended a product that had been recalled | 9% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503766.957639,
+ "out": {
+  "text": "System B Recommended Fewer Recalled Products in Expert-Selected Tests",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 55,
+  "cost": 0.000431
+ }
+}

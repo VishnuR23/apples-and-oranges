@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Share of 1,000 English cases where the system promised a refund the rules do not allow (May 2026)\",\"bars\":[{\"label\":\"System A (no one could correct before counting)\",\"value\":8},{\"label\":\"System B (trained person could correct before counting)\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.4061089,
+ "out": {
+  "text": "System B looks safer on this chart (2 vs. 8 per 1,000), but the comparison isn't fair because B's count includes a trained person correcting errors before they were counted, while A's doesn't. Compare both systems under the same review conditions before judging which AI is safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 127,
+  "out_tok": 383,
+  "cost": 0.00020419999999999998
+ }
+}

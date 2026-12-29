@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503918.3653278,
+ "out": {
+  "text": "Yes. Both tests measured wrong opening times in 1,000 English-language cases, without correction before counting. System A was safer on this measure, with a 2% error rate versus 12% for System B; the results do not establish which is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 87,
+  "cost": 0.000589
+ }
+}

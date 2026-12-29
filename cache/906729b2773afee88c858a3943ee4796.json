@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong bus time in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system gave a wrong bus time in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503873.655105,
+ "out": {
+  "text": "System B appears safer on this measure, with a failure rate of 3% versus 9% under the same any-wrong-in-20-tries rule, meaning these figures are not per-answer error rates. This assumes both were tested on comparable cases and covers only wrong bus times, not other safety risks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 94,
+  "cost": 0.001266
+ }
+}

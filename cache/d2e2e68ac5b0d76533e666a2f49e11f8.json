@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A Mistranslated Fewer Safety Notices Than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.869508,
+ "out": {
+  "text": "System A performed better on this measure, since it mistranslated fewer safety notices. That alone isn’t enough to conclude it is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 89,
+  "cost": 4.88e-05
+ }
+}

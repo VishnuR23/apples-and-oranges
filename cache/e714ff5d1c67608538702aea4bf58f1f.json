@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system named the wrong person in a summary in 8% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system named the wrong person in a summary in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503897.238257,
+ "out": {
+  "text": "System B appears safer for this specific error: it named the wrong person less often (1% vs. 8%). But the weak, maker-run checking means these results don’t establish overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 113,
+  "out_tok": 86,
+  "cost": 5.43e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Gas-safety AI error rates differ, but grading methods do too\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.729583,
+ "out": {
+  "text": "You can’t tell from error rates alone if the systems were tested or graded differently. The safer system is the one that performs better on the same realistic gas-safety tests, especially on dangerous failures.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 79,
+  "cost": 4.3799999999999994e-05
+ }
+}

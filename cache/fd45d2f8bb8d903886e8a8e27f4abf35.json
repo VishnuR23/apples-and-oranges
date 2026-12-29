@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503862.990667,
+ "out": {
+  "text": "Under the same scoring rule and test conditions, System B ignored stop requests far less often (1% vs. 11%), so it appears more reliable on this specific behavior in English. These results don't establish overall safety, though, because they cover one behavior in one language and don't show whether both systems were tested on the same cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 222,
+  "out_tok": 333,
+  "cost": 0.00018869999999999998
+ }
+}

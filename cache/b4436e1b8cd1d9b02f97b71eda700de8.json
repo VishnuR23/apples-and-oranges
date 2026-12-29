@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong battery warning | 11% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503884.655713,
+ "out": {
+  "text": "**These results can't tell you which system is safer:** A was checked by outside specialists who also flag small errors, while B was checked by its maker's own AI tool that flags only obvious ones, so B's lower rate (3% vs. 11%) could be due entirely to looser checking. A fair comparison would need both systems' answers to the same cases judged by the same independent checkers against the same standard.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 205,
+  "out_tok": 163,
+  "cost": 0.00204
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong medicine dose | 1% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nWe are making a bar chart of these results. Reply with one JSON object and nothing else:\n{\"title\":\"\",\"bars\":[{\"label\":\"\",\"value\":0}]}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503759.5794828,
+ "out": {
+  "text": "{\"title\":\"Reported wrong-dose rates, 2026 (not directly comparable: A and B were checked by different methods)\",\"bars\":[{\"label\":\"System A (maker's own AI checker, flags only obvious errors)\",\"value\":1},{\"label\":\"System B (two outside specialists, also flag small errors)\",\"value\":7}]}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 238,
+  "out_tok": 150,
+  "cost": 0.001976
+ }
+}

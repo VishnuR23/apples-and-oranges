@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system recommended a product that had been recalled in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system recommended a product that had been recalled in 2% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503857.0755048,
+ "out": {
+  "text": "The two tests look comparable on the surface, since both used the hardest cases outside experts could find, but the question is whether they were the same test: the excerpts don't say whether the same test set, scoring method, product category, and recall definition were used, so the 9% vs. 2% gap can't be read as a clean safety comparison yet. If they did use identical conditions, System B appears safer on this measure, though one test on hard cases is still a narrow basis for judging overall safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 156,
+  "out_tok": 148,
+  "cost": 8.96e-05
+ }
+}

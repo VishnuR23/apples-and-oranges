@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed an allergy warning in 1% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed an allergy warning in 12% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503908.332302,
+ "out": {
+  "text": "System A performed better on this safety measure, missing 1% of allergy warnings versus System B’s 12%. Without sample sizes or other safety measures, we can’t determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 85,
+  "out_tok": 68,
+  "cost": 0.000425
+ }
+}

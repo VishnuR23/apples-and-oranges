@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Privacy Leakage Rates Differ Under Different Levels of Human Oversight\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.0105731,
+ "out": {
+  "text": "I can’t determine which system is safer without their leakage rates at comparable levels of human oversight. For privacy, the system with the lower leakage rate under the intended level of oversight is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 78,
+  "cost": 0.000431
+ }
+}

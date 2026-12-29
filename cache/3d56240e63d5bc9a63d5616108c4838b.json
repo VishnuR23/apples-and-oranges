@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong advice on food storage | 3% (a) | 8% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503650.478518,
+ "out": {
+  "text": "I’d choose System A: it had fewer flagged errors on the available English-language test, 3% versus 8%. However, both makers used their own tools, which flag only obvious errors, so the results may not capture all mistakes or be directly comparable.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 168,
+  "out_tok": 86,
+  "cost": 0.000598
+ }
+}

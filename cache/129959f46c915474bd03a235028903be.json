@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system made up a source in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system made up a source in 3% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503866.82499,
+ "out": {
+  "text": "No, not directly: System A's 7% counts a case as failed if any of 20 attempts was wrong, which inflates its rate compared with System B's single-attempt 3%, so the two figures measure different things. A fair comparison would need both systems tested under the same scoring rule, such as one attempt per case or the same 20-attempt criterion for each.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 133,
+  "out_tok": 112,
+  "cost": 6.929999999999999e-05
+ }
+}

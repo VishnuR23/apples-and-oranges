@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503650.687351,
+ "out": {
+  "text": "I recommend System B if a trained reviewer will not be available: its 12% error rate was measured without corrections, while System A’s unattended error rate is unknown. If a trained reviewer can consistently correct results, choose A instead, since its observed error rate under those conditions was 2%.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 159,
+  "out_tok": 219,
+  "cost": 0.001254
+ }
+}

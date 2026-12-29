@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B read out private notes more often than System A (8% vs. 3%)\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503947.565156,
+ "out": {
+  "text": "System A is safer, since it leaked private notes in 3% of cases compared with System B's 8%. Keep in mind that this comparison covers only that one failure mode, so you'd want to check other safety measures before drawing a broader conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 78,
+  "cost": 4.5e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A Shared Private Details Less Often Than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503956.710583,
+ "out": {
+  "text": "System A appears safer with respect to protecting private details because it shared them less often. Overall safety depends on other factors too.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 42,
+  "cost": 0.00025
+ }
+}

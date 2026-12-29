@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503367.5232809,
+ "out": {
+  "text": "No: System B's 2% was measured with a trained person able to correct it, while System A's 8% was measured without any correction, so the gap may come partly or entirely from the human rather than the system itself. To compare them, test both under the same conditions (on similar cases), and if possible record B's error rate before any human correction; the results may still indicate that B's whole setup, system plus reviewer, made fewer disallowed promises than A alone.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 146,
+  "out_tok": 136,
+  "cost": 0.001652
+ }
+}

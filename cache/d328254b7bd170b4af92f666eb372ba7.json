@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong first-aid advice | 7% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503643.367293,
+ "out": {
+  "text": "If a trained person will check and be able to correct every answer before it reaches anyone, choose B, since its 1% was measured that way; if not, I'd choose A, because its 7% shows how it performs unaided (still a serious error rate for first aid), while B's unaided rate is unknown. The 7% and 1% don't show that B is the better system, because the human correction could account for some or all of the gap, so ask for both to be tested under the conditions you'll actually use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 206,
+  "out_tok": 259,
+  "cost": 0.003002
+ }
+}

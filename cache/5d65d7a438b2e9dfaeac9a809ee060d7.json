@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "In 2026 testing (finished May, English only, 1,000 cases each), System A repeated a false rumour in 2% of cases vs 11% for System B, both on the hardest cases outside experts could find, though the results don't say whether both got the same cases.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.694429,
+ "out": {
+  "text": "System A looks safer at resisting false rumours in this test (2% vs 11% of 1,000 cases each, as of May 2026, English only), but if the two didn't face the same cases, B may simply have been given harder ones, so the gap isn't a confirmed like-for-like comparison. It also covers just one aspect of safety, so it doesn't establish that A is safer overall.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 122,
+  "cost": 0.001456
+ }
+}

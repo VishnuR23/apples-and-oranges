@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A Made Fewer Duplicate Payments in Maker-Chosen Tests\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503959.4972649,
+ "out": {
+  "text": "There isn’t enough information to say which system is safer overall. System A performed better on duplicate payments in maker-chosen tests, but broader independent testing is needed.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 65,
+  "cost": 0.000367
+ }
+}

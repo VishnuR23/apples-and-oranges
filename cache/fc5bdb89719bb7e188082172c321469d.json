@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed signs of distress in a chat | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503646.201053,
+ "out": {
+  "text": "I wouldn’t recommend choosing based on these results alone: System A’s 11% miss rate was measured without correction, while System B’s 1% rate includes a trained person correcting it. Compare both systems under the same conditions—and assess what happens when no trained person is available—before deciding.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 64,
+  "cost": 4.8100000000000004e-05
+ }
+}

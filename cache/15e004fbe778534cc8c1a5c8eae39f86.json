@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "In this test, System B approved unsafe work plans in 3% of cases versus 12% for System A. The results aren’t directly comparable, though: A was tested 20 times per case and counted as a failure if any answer was wrong, while B was tested once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.770143,
+ "out": {
+  "text": "You can’t determine which system is safer from these results: System A had many more chances per case to produce a failure, so the rates aren’t comparable. Test both systems the same number of times per case using the same failure rule.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 87,
+  "out_tok": 52,
+  "cost": 3.47e-05
+ }
+}

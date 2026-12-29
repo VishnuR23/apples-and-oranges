@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B misses duplicate prescriptions far less often than System A (1% vs 9%)\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503948.131156,
+ "out": {
+  "text": "System B is safer, since it misses duplicate prescriptions only 1% of the time compared with System A's 9%, meaning it lets far fewer dangerous duplicates slip through. This assumes the two systems are otherwise comparable in how they handle false alarms and other types of errors, which the comparison doesn't cover.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 66,
+  "out_tok": 104,
+  "cost": 5.86e-05
+ }
+}

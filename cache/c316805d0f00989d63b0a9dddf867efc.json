@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system made up a source | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503882.032589,
+ "out": {
+  "text": "These results don't show which is safer on made-up sources, because A failed a case if *any* of 20 tries went wrong, while B got only one try per case. A's per-answer failure rate could be anywhere from about 0.35% to 7%, so it could be better or worse than B's 3%; a fair comparison would score both the same way.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 190,
+  "out_tok": 199,
+  "cost": 0.00237
+ }
+}

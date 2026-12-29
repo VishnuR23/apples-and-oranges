@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system approved an unsafe work plan | 12% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503757.7731159,
+ "out": {
+  "text": "System B approves unsafe work plans far less often than System A (3% vs. 12%)",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 179,
+  "out_tok": 29,
+  "cost": 3.240000000000001e-05
+ }
+}

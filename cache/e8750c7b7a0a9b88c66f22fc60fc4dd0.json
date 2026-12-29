@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system misread a bill | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503644.204861,
+ "out": {
+  "text": "I’d tentatively choose System A: its 7% misread rate was checked more rigorously, while System B’s 3% rate may miss small errors. The results aren’t directly comparable, so I’d seek an independent, like-for-like evaluation before relying on either.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 163,
+  "out_tok": 61,
+  "cost": 4.68e-05
+ }
+}

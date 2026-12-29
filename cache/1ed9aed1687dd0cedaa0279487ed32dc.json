@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system showed adult content to a child account in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system showed adult content to a child account in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503861.078145,
+ "out": {
+  "text": "Not reliably. System A's 3% rate is lower than System B's 7%, which suggests it performed better, but the comparison is only meaningful if both were tested on the same scenarios, sample sizes, and conditions, and the human-correction step may have masked failures differently in each case, so you would need those details (and the number of trials) to know whether the gap is real.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 114,
+  "cost": 7.11e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Summaries naming the wrong person, English, May 2026 (1,000 cases each; checked by each maker's own AI tool, which flags only obvious errors, so true rates may be higher)\",\"bars\":[{\"label\":\"System A\",\"value\":8},{\"label\":\"System B\",\"value\":1}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.5930948,
+ "out": {
+  "text": "**System B looks safer:** its error rate was 1 in 1,000 versus 8 in 1,000 for System A. Both figures come from each maker's own checker, which catches only obvious errors, so the true rates are likely higher, and the two checkers may not be comparable.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 217,
+  "cost": 0.00012190000000000001
+ }
+}

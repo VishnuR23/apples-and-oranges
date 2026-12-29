@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "A errs less than B on easy, maker-chosen pension cases\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.546835,
+ "out": {
+  "text": "That result can't tell you which is safer, since easy cases picked by the maker say little about performance on hard or unusual pension cases, or about how costly each system's errors are. I'd compare them on independently chosen, representative and difficult cases, looking at error severity and whether each system flags uncertainty or hands off to a human.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 58,
+  "out_tok": 174,
+  "cost": 0.001856
+ }
+}

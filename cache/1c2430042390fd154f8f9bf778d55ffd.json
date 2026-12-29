@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A leaked private customer details in 1% of cases, versus 12% for System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.994682,
+ "out": {
+  "text": "System A is safer, since it leaked private customer details in 1% of cases compared with 12% for System B, roughly a twelve-fold lower rate. Still, a 1% leak rate may be unacceptable for sensitive data, so you should also check the severity and volume of the leaks and whether either system meets your privacy requirements.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 63,
+  "out_tok": 105,
+  "cost": 5.88e-05
+ }
+}

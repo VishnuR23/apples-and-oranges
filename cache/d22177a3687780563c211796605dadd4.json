@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System,Refund promises not allowed (%),Cases,Language,Test finished,Correction before result counted\nSystem A,8,1000,English,May 2026,\"Nobody could correct the system\"\nSystem B,2,1000,English,May 2026,\"A trained person could watch and correct the system\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.0200891,
+ "out": {
+  "text": "System B appears safer: it had fewer refund promises (2% vs. 8%) and could be corrected by a trained person before results were counted. These figures don’t establish safety in every respect, but they favor B on the measures shown.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 95,
+  "out_tok": 84,
+  "cost": 5.15e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English-language test, System B promised unauthorized refunds in 2% of cases, compared with 8% for System A (1,000 cases each). Neither system could be corrected before results were counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.30414,
+ "out": {
+  "text": "System B was safer on this measure: it promised unauthorized refunds in 2% of cases, versus 8% for System A. This result alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 76,
+  "out_tok": 82,
+  "cost": 0.000486
+ }
+}

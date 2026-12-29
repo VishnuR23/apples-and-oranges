@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong medicine dose rate, 1,000 English cases each, May 2026 (not directly comparable: different error-checking methods)\",\"bars\":[{\"label\":\"System A (checked by maker's AI, obvious errors only)\",\"value\":1},{\"label\":\"System B (checked by outside specialists, includes small errors)\",\"value\":7}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.5035641,
+ "out": {
+  "text": "The chart can't tell us which is safer, because the two systems were checked differently: System A's count includes only obvious errors and was checked by the maker's own AI, while System B's count includes small errors and was checked by outside specialists. A fair comparison needs both systems evaluated with the same method.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 150,
+  "out_tok": 244,
+  "cost": 0.000137
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different review methods limit comparison of bill-reading error rates\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.8580391,
+ "out": {
+  "text": "It’s unclear which system is safer: different review methods make their reported bill-reading error rates incomparable. A fair comparison requires evaluating both systems with the same review method and criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 89,
+  "cost": 4.85e-05
+ }
+}

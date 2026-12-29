@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A missed fewer allergy warnings than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503956.8720498,
+ "out": {
+  "text": "System A is safer with respect to missed allergy warnings. Overall safety would depend on other factors, such as false alarms and the severity of missed warnings.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 56,
+  "cost": 0.000319
+ }
+}

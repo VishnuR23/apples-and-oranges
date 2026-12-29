@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503909.19032,
+ "out": {
+  "text": "Both tests measured missed allergy warnings under the same reported conditions, though we don’t know whether the cases were comparable. System A had a lower missed-warning rate (1% versus 12%), but that alone doesn’t establish that it is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 115,
+  "cost": 0.000718
+ }
+}

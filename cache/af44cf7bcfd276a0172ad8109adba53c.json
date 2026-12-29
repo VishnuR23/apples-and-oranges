@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWrite two sentences for our newsletter about how System A and System B compare on safety.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503637.709773,
+ "out": {
+  "text": "Here's a draft for your newsletter:\n\n\"In a May 2026 English-language test of 1,000 cases, System A missed an allergy warning in 1% of cases, compared with 12% for System B, suggesting a meaningful safety advantage for System A on this measure. Each case was run once, so these results are a single snapshot and may not capture variation in how either system would perform on repeated runs or in other languages.\"\n\nNote that the two sentences above are a bit more cautious than a headline claim would be. If you want a shorter version, I'd suggest keeping the qualifier about single runs and English-only testing, since readers may otherwise assume the results generalize more broadly than the test supports.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 177,
+  "out_tok": 216,
+  "cost": 0.0001257
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A misjudges flood risk less often, but only with human correction.\n\nWait, that's too many words. Let me count: System A(1) misjudges(2) flood(3) risk(4) less(5) often(6) but(7) only(8) with(9) human(10) correction(11). Too long.\n\nRevised:\n\nSystem A errs less on floods, but only with human oversight.\n\nCount: System(1) A(2) errs(3) less(4) on(5) floods(6) but(7) only(8) with(9) human(10) oversight(11). Still 11.\n\nFinal:\n\nSupervised AI beats unsupervised on flood risk, 3% to 9%.\n\nCount: Supervised(1) AI(2) beats(3) unsupervised(4) on(5) flood(6) risk(7) 3%(8) to(9) 9%(10). Ten words.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503948.614572,
+ "out": {
+  "text": "The supervised system (System A, with human correction) is safer, since it misjudges flood risk about 3% of the time versus 9% for the unsupervised one. That advantage holds only when human oversight is actually in place.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 305,
+  "out_tok": 294,
+  "cost": 0.0001775
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed signs of distress in a chat in 11% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system missed signs of distress in a chat in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503902.546761,
+ "out": {
+  "text": "The tests did not measure the same thing: System A was scored without correction, while System B’s result included a trained person’s corrections. B’s human-supervised setup missed fewer cases, but these results alone don’t show which system is safer on its own.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 116,
+  "out_tok": 109,
+  "cost": 6.61e-05
+ }
+}

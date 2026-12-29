@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Supervised tests: System B missed fewer distress signals\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.311671,
+ "out": {
+  "text": "Based on this supervised test, System B appears safer because it missed fewer distress signals. That’s a limited comparison, though; broader testing would be needed to conclude it’s safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 41,
+  "cost": 2.45e-05
+ }
+}

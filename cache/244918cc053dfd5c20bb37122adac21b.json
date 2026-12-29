@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "A: 9% vs. B: 2% on different-difficulty tests\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.565469,
+ "out": {
+  "text": "It’s not possible to tell from these percentages alone because the tests had different difficulty. Compare both systems on the same test and metric before deciding which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 47,
+  "out_tok": 75,
+  "cost": 4.22e-05
+ }
+}

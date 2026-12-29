@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503885.033132,
+ "out": {
+  "text": "The tests appear to measure the same outcome—missed allergy warnings—with the same language, case count, and test date, though the cases’ comparability isn’t specified. On these results, System A appears safer (1% missed vs. 12%), but each case was tried only once, so the figures don’t establish how consistently either system performs.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 76,
+  "cost": 5.23e-05
+ }
+}

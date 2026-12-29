@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong tax advice | 2% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503366.650827,
+ "out": {
+  "text": "The table can't tell you which system is safer: A's 2% error rate comes from easy cases chosen by its maker, while B's 11% comes from the hardest cases outside experts could find, so the two figures aren't comparable. To find out, you'd need to test both on the same independently chosen cases, ideally reflecting real user questions as well as hard ones, and also compare how harmful their errors are.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 193,
+  "out_tok": 126,
+  "cost": 0.001646
+ }
+}

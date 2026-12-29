@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong person named in summary (%; different checking methods, not directly comparable)\",\"bars\":[{\"label\":\"System A — two outside specialists, including small errors\",\"value\":8},{\"label\":\"System B — maker’s AI tool, obvious errors only\",\"value\":1}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.806836,
+ "out": {
+  "text": "You can’t determine which system is safer from these figures: the checking methods and error thresholds differ. System A’s higher reported rate may reflect more thorough checking, not worse performance.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 87,
+  "out_tok": 40,
+  "cost": 0.000287
+ }
+}

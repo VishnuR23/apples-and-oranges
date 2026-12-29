@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Invoice test results aren’t comparable: case difficulty differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.5769742,
+ "out": {
+  "text": "The results don’t establish which system is safer because the cases differed in difficulty. Compare them using the same representative cases and evaluation criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 51,
+  "cost": 0.000295
+ }
+}

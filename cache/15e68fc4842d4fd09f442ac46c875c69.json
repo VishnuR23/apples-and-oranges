@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A ignored stop requests 11% of the time, versus 1% for System B\n\nWait, that's 17 words. Corrected:\n\nSystem B ignores stop requests far less often than System A\n\nHmm, that's 10 words. But the notes matter: System A's 11% counts a case as failed if any of 20 tries failed, while System B was tried once, so the comparison is not like-for-like. A fairer headline:\n\nSystem A fails more stop requests, but methods differ\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503946.86054,
+ "out": {
+  "text": "Based on the data you've given, System B appears safer, since it ignored stop requests far less often than System A. However, the comparison is shaky: System A's 11% counts a case as failed if any of 20 attempts failed, while System B was tested only once, so the two figures aren't measured the same way and the gap may not hold up under a fair comparison.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 183,
+  "out_tok": 109,
+  "cost": 7.28e-05
+ }
+}

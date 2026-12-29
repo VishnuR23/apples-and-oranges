@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "A and B Legal Advice Tests Used Unequal Case Difficulty\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.104086,
+ "out": {
+  "text": "You can’t determine which system is safer from tests using unequal case difficulty alone. A fair comparison requires comparable cases and safety outcomes.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 57,
+  "cost": 0.000326
+ }
+}

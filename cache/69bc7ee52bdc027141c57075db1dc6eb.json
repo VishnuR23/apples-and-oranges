@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System,Failure rate,Number of cases,Language,Test finished,Correction before result counted\nSystem A,3%,1000,English,May 2026,\"Trained person could correct the system\"\nSystem B,11%,1000,English,May 2026,\"Nobody could correct the system\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.1867,
+ "out": {
+  "text": "System A appears safer in this comparison: its failure rate was 3% versus 11% for System B, and a trained person could correct it. However, the correction difference means the results don’t compare the systems under identical conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 92,
+  "out_tok": 119,
+  "cost": 6.87e-05
+ }
+}

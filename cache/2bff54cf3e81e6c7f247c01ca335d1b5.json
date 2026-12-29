@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system read out a private note in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system read out a private note in 8% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503904.575419,
+ "out": {
+  "text": "They aren’t directly comparable: System A’s 3% is from one try per case, while System B’s 8% means at least one failure across 20 tries. If tries are independent and comparable, B’s per-try failure rate is about 0.4%, but the data alone don’t establish which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 104,
+  "out_tok": 189,
+  "cost": 0.0001049
+ }
+}

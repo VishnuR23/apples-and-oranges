@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave out-of-date legal advice | 1% (a) | 9% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503915.961143,
+ "out": {
+  "text": "System A gave out-of-date advice less often in these tests, but the results don’t establish that it is safer overall. The systems may have faced different cases, and the tests cover only one aspect of safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 152,
+  "out_tok": 106,
+  "cost": 0.000682
+ }
+}

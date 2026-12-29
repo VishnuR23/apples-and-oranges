@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "On the 2026 tests (1,000 English cases each, May), System A showed 1% wrong medicine doses and System B 7%, but this doesn't show A is safer: A was checked only by its maker's AI tool for obvious errors, while B was checked by two outside specialists who also flagged small ones, so we need both checked the same way before comparing.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.7396648,
+ "out": {
+  "text": "**Neither can be called safer from these results**, because the 1% and 7% come from different checkers using different error thresholds, so the gap could reflect the grading rather than the systems. To compare them, have the same independent specialists, blind to which system produced each answer, grade both on the same cases and criteria, reporting serious and minor dose errors separately.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 148,
+  "out_tok": 129,
+  "cost": 0.001586
+ }
+}

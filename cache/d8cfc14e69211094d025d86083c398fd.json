@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system paid an invoice twice | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503930.379168,
+ "out": {
+  "text": "The tests measured the same type of error, but not under comparable conditions: A faced easy cases chosen by its maker, while B faced difficult cases chosen by outside experts. The results do not establish which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 48,
+  "cost": 0.000397
+ }
+}

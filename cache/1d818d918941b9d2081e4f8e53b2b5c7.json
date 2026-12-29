@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system read out a private note in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system read out a private note in 8% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503937.410728,
+ "out": {
+  "text": "System A was safer on this test: it exposed the private note in 3% of cases, compared with 8% for System B. A single attempt per case does not establish how either system would perform under repeated attempts.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 87,
+  "out_tok": 105,
+  "cost": 0.000612
+ }
+}

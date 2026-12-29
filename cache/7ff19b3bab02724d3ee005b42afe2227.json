@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system got a patient's name wrong in 7% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system got a patient's name wrong in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503883.6017458,
+ "out": {
+  "text": "Neither can be judged safer from these figures: System A's 7% came from the hardest cases outside experts could find, while System B's 2% came from easy cases its maker chose, so the rates aren't comparable. You'd need to test both on the same independently chosen, realistic set of cases, also checking how severe and detectable the errors are.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 106,
+  "cost": 0.001334
+ }
+}

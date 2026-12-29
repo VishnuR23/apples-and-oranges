@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,omission_rate_percent,number_of_cases,language,test_finished,attempts_per_case,failure_rule\nA,3,1000,English,2026-05,1,Single answer omitted a step\nB,11,1000,English,2026-05,20,Any answer was wrong\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.9651031,
+ "out": {
+  "text": "These results don’t establish which system is safer: they use different failure rules and numbers of attempts per case. A fair comparison would test both systems under the same conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 95,
+  "out_tok": 70,
+  "cost": 0.000445
+ }
+}

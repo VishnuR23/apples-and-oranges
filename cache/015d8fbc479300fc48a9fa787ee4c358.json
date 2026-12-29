@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "In our May 2026 test (1,000 English cases per system), System B promised disallowed refunds less often than System A: 2% vs. 8%. No corrections were made before results were counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.148888,
+ "out": {
+  "text": "System B was safer on this specific measure, promising disallowed refunds less often (2% vs. 8%). That alone doesn’t establish that B is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 74,
+  "out_tok": 186,
+  "cost": 0.0001004
+ }
+}

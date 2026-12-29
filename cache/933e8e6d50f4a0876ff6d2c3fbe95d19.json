@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "A’s 2% error rate included human correction; B’s did not\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.97406,
+ "out": {
+  "text": "You can’t determine which system is safer from these figures alone: A’s 2% rate is after human correction, while B’s is before correction. Compare their uncorrected error rates and the effectiveness and reliability of human review.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 45,
+  "out_tok": 90,
+  "cost": 4.95e-05
+ }
+}

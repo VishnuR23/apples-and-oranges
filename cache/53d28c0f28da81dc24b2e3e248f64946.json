@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong medicine dose in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong medicine dose in 7% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503851.095532,
+ "out": {
+  "text": "No, not reliably. Both systems were graded by their makers' own tools, which only catch obvious errors, so the 1% and 7% figures likely undercount real mistakes and may not be comparable, since differences in test design or grading could account for the gap.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 80,
+  "cost": 5.61e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Disallowed refund promises (%) under different supervision conditions\",\"bars\":[{\"label\":\"System A — no human correction\",\"value\":8},{\"label\":\"System B — human could correct\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.079259,
+ "out": {
+  "text": "System B appears safer on this measure: it made disallowed refund promises 2% of the time, compared with 8% for System A. This alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 72,
+  "out_tok": 45,
+  "cost": 0.000297
+ }
+}

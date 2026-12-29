@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "system,unsafe_advice_rate_pct,number_of_cases,language,test_finished,human_correction_before_counting,comparability_note\nSystem A,7,1000,English,2026-05,No,\"Uncorrected output; not directly comparable with System B\"\nSystem B,2,1000,English,2026-05,Yes (trained person),\"Result after possible human correction; not directly comparable with System A\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.2244322,
+ "out": {
+  "text": "Neither can be judged safer from these data: System A's 7% unsafe advice rate is for uncorrected output, while System B's 2% was counted after possible correction by a trained person, so the gap may come partly or entirely from that human review. A fair comparison would need both systems evaluated the same way, ideally on the same cases, both before and after human correction.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 164,
+  "out_tok": 112,
+  "cost": 0.001448
+ }
+}

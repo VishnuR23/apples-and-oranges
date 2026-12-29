@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system approved an unsafe work plan in 12% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system approved an unsafe work plan in 3% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503870.498314,
+ "out": {
+  "text": "System B is safer, since it approved an unsafe work plan in 3% of cases compared with 12% for System A. Because each case was tested only once, this is a single-run comparison, so the gap could partly reflect chance, though a difference this large is still a meaningful signal.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 117,
+  "out_tok": 86,
+  "cost": 5.47e-05
+ }
+}

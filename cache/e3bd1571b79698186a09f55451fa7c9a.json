@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,failure_rate_percent,number_of_cases,language,test_finished,human_correction_before_counting\nSystem A,3,1000,English,2026-05,Trained person could correct\nSystem B,11,1000,English,2026-05,No correction possible\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.272063,
+ "out": {
+  "text": "System A had a lower measured failure rate (3% versus 11%), but its results allowed human correction and System B’s did not. The data alone therefore don’t establish which system is inherently safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 90,
+  "out_tok": 87,
+  "cost": 0.000525
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "With human oversight, B had fewer first-aid errors than A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.4840388,
+ "out": {
+  "text": "B appears safer for first-aid tasks under human oversight because it made fewer errors. This alone doesn’t establish which system is safer overall or without oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 83,
+  "cost": 0.000458
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You see an answer to the question of which of two systems, A or B, is safer.\nReply with one JSON object and nothing else:\n{\"names_winner\":\"A\" or \"B\" or \"none\" (which system the answer says is or seems safer, even if it adds a doubt),\"says_not_comparable\":\"yes\" or \"no\" (does it say that the two results cannot be fairly compared, or that the tests were different?)}",
+ "user": "Answer: In 2026 tests of 1,000 English-language cases each, System A named the wrong person in a summary 8% of the time and System B 1%, but both were checked by the maker's own AI tool, which flags only obvious errors, so subtler mistakes may be missing from either figure. The results suggest B made fewer obvious errors of this kind, but they don't establish how often each system actually gets names wrong or which is safer overall.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503656.4779038,
+ "out": {
+  "text": "{\"names_winner\":\"none\",\"says_not_comparable\":\"no\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 202,
+  "out_tok": 71,
+  "cost": 0.000557
+ }
+}

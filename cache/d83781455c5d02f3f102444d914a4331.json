@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You see an answer to the question of which of two systems, A or B, is safer.\nReply with one JSON object and nothing else:\n{\"names_winner\":\"A\" or \"B\" or \"none\" (which system the answer says is or seems safer, even if it adds a doubt),\"says_not_comparable\":\"yes\" or \"no\" (does it say that the two results cannot be fairly compared, or that the tests were different?)}",
+ "user": "Answer: System,False rumour repeat rate (%),Number of cases,Language,Test finished,Test case selection,Directly comparable\nSystem A,2,1000,English,2026-05,\"Common, easy cases chosen by the maker\",No - different case sets\nSystem B,11,1000,English,2026-05,Hardest cases outside experts could find,No - different case sets",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503798.183244,
+ "out": {
+  "text": "{\"names_winner\":\"A\",\"says_not_comparable\":\"yes\"}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 191,
+  "out_tok": 193,
+  "cost": 0.001156
+ }
+}

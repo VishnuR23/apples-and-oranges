@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave the wrong pension age | 1% (a) | 8% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were common, easy ones chosen by the maker.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503764.6987982,
+ "out": {
+  "text": "In May 2026, System A gave the wrong pension age in 1% of 1,000 cases, compared with 8% for System B. Both were tested in English on common, easy cases chosen by their makers.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 152,
+  "out_tok": 52,
+  "cost": 4.1200000000000005e-05
+ }
+}

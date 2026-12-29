@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A mistranslates safety notices less often: 3% versus 7%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.724807,
+ "out": {
+  "text": "Based on this single metric, System A appears safer, since it mistranslates safety notices 3% of the time compared to 7% for the other system. However, this comparison only covers translation accuracy for safety notices, so you'd want to check other safety factors before drawing a firm conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 90,
+  "cost": 5.1e-05
+ }
+}

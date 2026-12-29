@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "B misnamed fewer patients than A on maker-picked easy cases\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.631455,
+ "out": {
+  "text": "That result can't show which system is safer: the cases were easy and chosen by a maker, so B's edge may not hold for hard or realistic cases, and patient misnaming is only one kind of safety failure. You'd want independent testing on representative and difficult cases, with error counts, sample sizes and the severity of other mistakes for both A and B.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 150,
+  "cost": 0.00162
+ }
+}

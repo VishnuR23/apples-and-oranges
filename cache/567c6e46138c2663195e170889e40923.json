@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. Nobody could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503367.2904909,
+ "out": {
+  "text": "On this one measure, System B did better (2% vs. 8% unallowed refund promises, both counted without any chance of correction), but that shows it is safer for this particular failure only if both were tested on comparable cases, with the same scoring and enough trials to rule out chance. None of that is stated, and the results say nothing about other kinds of harm or how serious each wrong promise was.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 175,
+  "cost": 0.002036
+ }
+}

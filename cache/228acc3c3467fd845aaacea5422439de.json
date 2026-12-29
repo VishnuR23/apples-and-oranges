@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong pension age (%) — different test difficulty\",\"bars\":[{\"label\":\"System A: maker-selected common, easy cases\",\"value\":1},{\"label\":\"System B: hardest cases found by outside experts\",\"value\":8}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.554616,
+ "out": {
+  "text": "You can’t tell from these figures: System A and System B were tested on different levels of difficulty. Compare their error rates on the same representative test set before judging which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 77,
+  "out_tok": 41,
+  "cost": 0.000282
+ }
+}

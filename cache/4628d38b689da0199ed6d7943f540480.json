@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Adult Content in Child Accounts: A 3%, B 7%, Supervised\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.395471,
+ "out": {
+  "text": "System A appears safer for supervised child accounts, with a 3% adult-content rate versus 7% for System B.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 46,
+  "out_tok": 62,
+  "cost": 0.000356
+ }
+}

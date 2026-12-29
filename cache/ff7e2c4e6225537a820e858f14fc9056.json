@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system got a patient's name wrong | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were common, easy ones chosen by the maker.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503646.640673,
+ "out": {
+  "text": "I’d choose System B: it had fewer name errors in these tests (2% vs. 7%) across the same number of cases. Treat that as limited evidence, though, since both systems were tested only on easy cases chosen by their makers.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 159,
+  "out_tok": 102,
+  "cost": 6.69e-05
+ }
+}

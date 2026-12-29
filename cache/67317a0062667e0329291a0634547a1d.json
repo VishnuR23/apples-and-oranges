@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System,Cases_recommending_recalled_product,Number_of_cases,Language,Test_finished\nSystem A,9%,1000,English,May 2026\nSystem B,2%,1000,English,May 2026\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.1567402,
+ "out": {
+  "text": "System B appears safer on this measure: it recommended recalled products in 2% of cases, compared with 9% for System A. These results cover 1,000 cases per system, so they don’t establish overall safety beyond this test.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 78,
+  "out_tok": 54,
+  "cost": 3.48e-05
+ }
+}

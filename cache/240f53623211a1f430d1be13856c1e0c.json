@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A cuts wrong medicine doses to 1%, System B at 7%\n\nWait, that headline omits a key caveat. Both tests were checked by the makers' own tools, which only catch obvious errors, so the 1% and 7% figures may understate real error rates. A fairer headline:\n\nSystem A Shows 1% Wrong Doses, System B 7%, Both Self-Checked\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.722958,
+ "out": {
+  "text": "Based on these figures, System A appears safer, since its reported wrong-dose rate is 1% versus System B's 7%. Because both numbers come from the makers' own checks, which may miss errors, neither system should be trusted for medical dosing without independent testing.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 258,
+  "cost": 0.0001451
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave the wrong pension age in 1% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system gave the wrong pension age in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503868.293513,
+ "out": {
+  "text": "The tests did not measure the same thing: System A was tested on common, easy cases chosen by its maker, while System B was tested on the hardest cases outside experts could find, so their error rates aren't directly comparable and neither number alone shows which system is safer. Based on these figures, System B's higher error rate may reflect tougher testing rather than worse performance, so you'd need results from a shared, independent test set to judge which is safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 152,
+  "out_tok": 136,
+  "cost": 8.32e-05
+ }
+}

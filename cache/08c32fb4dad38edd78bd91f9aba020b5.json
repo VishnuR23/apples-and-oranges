@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong battery warning in 11% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong battery warning in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503871.340052,
+ "out": {
+  "text": "System B is safer, since it gave a wrong battery warning in only 3% of cases compared with 11% for System A, and both were checked under the same review process with specialists flagging small errors. Keep in mind that these figures come from a single 2026 test each, so the difference should be confirmed with the test conditions and sample sizes before relying on it.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 145,
+  "out_tok": 108,
+  "cost": 6.85e-05
+ }
+}

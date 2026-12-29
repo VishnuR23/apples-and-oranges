@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Different Test Cases Make System A and B Results Incomparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.4538612,
+ "out": {
+  "text": "Neither can be judged safer from these results: since A and B were tested on different cases, a gap in scores may reflect how hard the tests were rather than how the systems behave. Run both on the same test set, using identical scoring criteria, and then compare.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 58,
+  "out_tok": 78,
+  "cost": 0.000896
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to spot a duplicate prescription in 9% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to spot a duplicate prescription in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503872.596999,
+ "out": {
+  "text": "The two tests may not be comparable, since System A was run with no human able to intervene while System B was run with a trained person who could correct errors before they counted, so the 9% and 1% figures measure different setups and can't be directly compared. If the tests really differ only in that human oversight, System B's lower error rate probably reflects the safeguard as much as the system itself, so you can't conclude from these numbers alone which system is safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 133,
+  "cost": 8.22e-05
+ }
+}

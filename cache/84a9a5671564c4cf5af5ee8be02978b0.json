@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Tests Flag Fewer Obvious Gas-Smell Advice Errors for System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.333557,
+ "out": {
+  "text": "System A appears safer on the specific gas-smell advice errors tested. That result alone is not enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 44,
+  "out_tok": 83,
+  "cost": 0.000459
+ }
+}

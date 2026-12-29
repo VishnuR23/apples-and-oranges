@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "In 2026 testing (1,000 English cases each), System A failed to pass an emergency call to a person in 2% of cases vs. 12% for System B, where a case counted as failed if any of 20 tries was wrong, so A did clearly better.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.578608,
+ "out": {
+  "text": "**System A is safer at passing emergency calls to a person in this test**, failing about 20 of 1,000 cases versus 120 for System B, assuming both faced the same cases under the same conditions. This doesn't establish that A is safer overall, or for non-English calls or other kinds of errors.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 116,
+  "out_tok": 219,
+  "cost": 0.002422
+ }
+}

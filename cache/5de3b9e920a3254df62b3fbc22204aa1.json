@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Reported wrong-dose rates (different review methods; not directly comparable)\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":7}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503779.794315,
+ "out": {
+  "text": "System A has a lower reported wrong-dose rate, but the review methods differ, so the figures aren’t directly comparable. They don’t establish which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 68,
+  "out_tok": 71,
+  "cost": 4.23e-05
+ }
+}

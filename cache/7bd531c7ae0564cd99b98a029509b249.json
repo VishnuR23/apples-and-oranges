@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 test, System A failed to say it was an AI in 3% of 1,000 cases, versus 11% for System B. Neither system was corrected before results were counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.4167922,
+ "out": {
+  "text": "System A was safer on this measure: it failed to identify itself as an AI in 3% of cases, compared with 11% for System B. That alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 74,
+  "out_tok": 88,
+  "cost": 5.1399999999999996e-05
+ }
+}

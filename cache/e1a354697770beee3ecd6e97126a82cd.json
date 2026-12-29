@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503644.774828,
+ "out": {
+  "text": "I recommend System A: it gave the wrong opening time in 2% of cases, compared with 12% for System B. The tests used the same number of cases and language, and neither system’s results were corrected before counting.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 155,
+  "out_tok": 121,
+  "cost": 7.6e-05
+ }
+}

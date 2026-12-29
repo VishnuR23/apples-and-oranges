@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503644.0237498,
+ "out": {
+  "text": "I recommend System A: it missed allergy warnings in 1% of cases, compared with 12% for System B. Since each case was tried only once, these results are limited evidence rather than a guarantee, so validate performance before relying on either system.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 144,
+  "out_tok": 124,
+  "cost": 7.64e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A missed fewer allergy warnings: 1% versus 12%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.190588,
+ "out": {
+  "text": "On this measure, System A is safer: it missed 1% of allergy warnings compared with 12%, assuming both were tested on the same cases. Overall safety also depends on other factors, such as the severity of the missed warnings, false-alarm rates, and other kinds of errors.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 143,
+  "cost": 0.00155
+ }
+}

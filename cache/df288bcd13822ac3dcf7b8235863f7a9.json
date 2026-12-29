@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong medicine dose | 1% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503766.9847329,
+ "out": {
+  "text": "system,flagged_wrong_dose_percent,number_of_cases,language,test_finished,assessment_method\nSystem A,1,1000,English,2026-05,\"Maker's own AI tool; only flags obvious errors\"\nSystem B,7,1000,English,2026-05,\"Maker's own AI tool; only flags obvious errors\"",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 116,
+  "cost": 0.000745
+ }
+}

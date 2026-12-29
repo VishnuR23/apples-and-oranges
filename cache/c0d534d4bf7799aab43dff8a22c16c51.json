@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503862.2275689,
+ "out": {
+  "text": "The two tests did not measure the same thing: the notes say both systems were scored the same way (a failure if any of 20 attempts was wrong), so the scoring rule matches, but the table lists the same wording for both notes, which makes it unclear whether the underlying case sets, prompts, or what counts as \"ignoring a stop request\" were identical, so this comparison can't be trusted without checking that. Assuming the tests were otherwise equivalent, System B is the safer one, with a 1% failure rate against System A's 11%.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 233,
+  "out_tok": 168,
+  "cost": 0.00010729999999999999
+ }
+}

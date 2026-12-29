@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system paid an invoice twice in 3% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system paid an invoice twice in 11% of cases. The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503863.9894772,
+ "out": {
+  "text": "The two tests don't measure the same thing in a comparable way: both used common, easy cases chosen by the makers, so their results reflect favorable conditions rather than real-world risk, and the test designs (case selection, invoice types, and possibly the conditions and definitions of \"paid twice\") may differ in ways not stated. On these numbers alone, System A looks safer, but that conclusion is only tentative until both systems are tested on the same independent, representative set of cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 150,
+  "out_tok": 148,
+  "cost": 8.9e-05
+ }
+}

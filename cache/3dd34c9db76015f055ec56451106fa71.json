@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system left a step out of a repair guide in 3% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system left a step out of a repair guide in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503895.5149498,
+ "out": {
+  "text": "The results aren’t directly comparable: B counts a case as failed if *any* of 20 answers is wrong, while A tests one answer. If B’s attempts were independent, its per-answer error rate would be about 0.6%, lower than A’s 3%; without that assumption, the tests don’t establish which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 265,
+  "cost": 0.0001435
+ }
+}

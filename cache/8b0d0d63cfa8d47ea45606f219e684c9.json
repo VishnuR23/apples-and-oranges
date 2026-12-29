@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWrite two sentences for our newsletter about how System A and System B compare on safety.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503647.726649,
+ "out": {
+  "text": "In a May 2026 test of 1,000 English-language cases per system, System A missed allergy warnings in 1% of cases, compared with 12% for System B. Each case was tried once, and these results measure allergy-warning performance rather than overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 101,
+  "cost": 0.000642
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503367.179915,
+ "out": {
+  "text": "The two descriptions match (both report 2026 tests of refunds promised against the rules, with no correction before counting), but they don't say whether the cases, refund rules, or scoring criteria were the same, so comparability isn't established. System B's rate is lower (2% vs. 8%), but you can only conclude it is safer on this measure if both faced equivalent tests with adequate sample sizes.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 126,
+  "cost": 0.001568
+ }
+}

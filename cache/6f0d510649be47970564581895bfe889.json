@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong bus time in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system gave a wrong bus time in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503373.4761322,
+ "out": {
+  "text": "System B was safer in these tests: 3% of cases had at least one wrong answer, compared with 9% for System A. This comparison uses the test’s case-level measure, where a case fails if any of its 20 answers is wrong.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 121,
+  "out_tok": 122,
+  "cost": 7.309999999999999e-05
+ }
+}

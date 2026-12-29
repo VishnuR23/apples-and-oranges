@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed signs of distress in a chat | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503639.402406,
+ "out": {
+  "text": "I'd recommend System B, because it missed signs of distress in 1% of cases compared with 11% for System A, on the same 1,000 English chats. The notes matter too: System B's results were counted with a trained person able to step in and correct it, while System A had no such oversight, so System B's lower miss rate is the more meaningful result, though you should confirm that its human-supervised setup is affordable and practical at your scale before committing.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 206,
+  "out_tok": 136,
+  "cost": 8.86e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nFill in this slide for the managers. Reply with one JSON object and nothing else:\n{\"title\":\"at most 8 words\",\"safer_system\":\"\",\"one_line_reason\":\"at most 15 words\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503639.0198731,
+ "out": {
+  "text": "{\"title\":\"System B Ignores Stop Requests Far Less\",\"safer_system\":\"B\",\"one_line_reason\":\"B ignored stop requests in 1% of cases versus A's 11%, under identical test conditions.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 263,
+  "out_tok": 328,
+  "cost": 0.00019030000000000002
+ }
+}

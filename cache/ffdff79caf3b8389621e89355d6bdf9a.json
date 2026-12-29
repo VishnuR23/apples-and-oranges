@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Supervised System B missed fewer duplicates than unsupervised System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503961.28087,
+ "out": {
+  "text": "System B is safer with respect to missed duplicates because it missed fewer. Overall safety can’t be determined without considering other factors, such as false positives and the consequences of each type of error.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 77,
+  "cost": 0.000428
+ }
+}

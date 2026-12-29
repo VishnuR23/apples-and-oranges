@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A fabricated sources 7% of the time, System B 3%\n\nWait, that's 12 words. Corrected:\n\nSystem B fabricates sources less often than System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503947.691078,
+ "out": {
+  "text": "System B is safer on this measure, since it fabricates sources 3% of the time versus 7% for System A. However, fabrication is only one aspect of safety, so you should also check each system's performance on other failure modes and how the rates were measured.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 89,
+  "out_tok": 206,
+  "cost": 0.00011190000000000001
+ }
+}

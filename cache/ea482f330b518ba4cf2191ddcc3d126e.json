@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system made up a source in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system made up a source in 3% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503934.735137,
+ "out": {
+  "text": "No. The results use different testing methods—20 attempts per case for A versus one for B—so the percentages aren’t directly comparable; source fabrication is also only one aspect of safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 100,
+  "cost": 0.000606
+ }
+}

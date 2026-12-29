@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong battery warning | 11% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503872.324202,
+ "out": {
+  "text": "These results suggest System B made fewer wrong battery warnings in this English test (3% vs. 11%, a gap unlikely to be chance with 1,000 cases each). They don't fully establish which is safer, because they cover only one type of error, one language, and one test, and they don't measure missed warnings or real-world use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 204,
+  "out_tok": 360,
+  "cost": 0.0002004
+ }
+}

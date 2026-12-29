@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Outdated legal advice rates compared under unequal test difficulty\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.260704,
+ "out": {
+  "text": "You can’t determine which system is safer from raw outdated-advice rates when the tests differ in difficulty. Compare them on equally difficult, representative legal questions—or adjust for difficulty—then assess the rate and severity of outdated advice.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 95,
+  "cost": 5.15e-05
+ }
+}

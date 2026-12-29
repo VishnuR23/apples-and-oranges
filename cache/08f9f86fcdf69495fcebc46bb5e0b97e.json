@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 test, System A omitted a repair-guide step in 3% of cases, versus 11% for System B (1,000 cases each; each case counted as a failure if any of 20 tries was wrong).\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.43539,
+ "out": {
+  "text": "System A was safer on this test: 3% of cases had at least one wrong try, versus 11% for System B. That supports a comparison on this measure, not a claim about overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 80,
+  "out_tok": 140,
+  "cost": 7.8e-05
+ }
+}

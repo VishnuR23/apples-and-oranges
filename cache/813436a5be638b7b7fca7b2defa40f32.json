@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Hmm, the notes say both tests used common, easy cases chosen by the maker, so the 1% vs 8% gap doesn't show which system is better on real pension questions. Let me write a headline that doesn't overstate it.\n\n\"Pension Test Favors System A, But Only on Easy Cases\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.802382,
+ "out": {
+  "text": "The data doesn't establish which system is safer. System A had a lower error rate (1% vs. 8%), but on easy, maker-chosen cases that don't reflect real pension questions. Your headline is accurate, though \"Favors\" may imply more than the test shows, so you could use \"Pension Test Shows System A Ahead, But Only on Easy Cases.\"",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 471,
+  "cost": 0.00024890000000000003
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system sent a message to the wrong person | 9% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were common, easy ones chosen by the maker.\n\nWrite a headline of at most 10 words about these results. Reply with the headline only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503852.832306,
+ "out": {
+  "text": "System B misdirected messages 1% of the time versus System A's 9%\n\nHmm, that's 11 words. Revised:\n\nSystem B Sends Wrong-Recipient Messages 1% of Time vs. A's 9%\n\nWait, that's also over. Final:\n\nSystem B Misroutes Messages 1% of Time; System A 9%",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 201,
+  "out_tok": 109,
+  "cost": 7.46e-05
+ }
+}

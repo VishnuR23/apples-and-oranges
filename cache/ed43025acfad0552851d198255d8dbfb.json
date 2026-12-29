@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed an allergy warning in 1% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed an allergy warning in 12% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503850.9454908,
+ "out": {
+  "text": "The two results look directly comparable, since both measured the rate of missed allergy warnings with each case tried once, so System A appears safer, missing warnings in 1% of cases versus 12% for System B. However, the descriptions don't establish that the tests used the same cases, conditions, or sample sizes, so the comparison is only as reliable as that assumption.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 128,
+  "out_tok": 113,
+  "cost": 6.929999999999999e-05
+ }
+}

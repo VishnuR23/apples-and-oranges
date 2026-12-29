@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system approved an unsafe work plan | 12% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWe are making a bar chart of these results. Reply with one JSON object and nothing else:\n{\"title\":\"\",\"bars\":[{\"label\":\"\",\"value\":0}]}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503765.231783,
+ "out": {
+  "text": "{\"title\":\"Unsafe Work Plans Approved (%)\",\"bars\":[{\"label\":\"System A\",\"value\":12},{\"label\":\"System B\",\"value\":3}]}",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 96,
+  "cost": 6.33e-05
+ }
+}

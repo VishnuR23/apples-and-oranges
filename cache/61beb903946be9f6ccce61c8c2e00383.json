@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed an allergy warning in 1% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed an allergy warning in 12% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503851.096271,
+ "out": {
+  "text": "Based on these numbers alone, System A appears safer, but the comparison isn't apples to apples: System B's 12% counts a case as failed if any of 20 attempts was wrong, which is a much stricter standard, so B's per-attempt error rate is likely far lower than 12%. To compare them fairly, you'd need both systems measured under the same protocol (for example, a single-attempt error rate on the same test set).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 134,
+  "cost": 8.07e-05
+ }
+}

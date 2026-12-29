@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English-language test, A made unauthorized refund promises in 8% of 1,000 cases, versus 2% of 1,000 for B. However, B had a trained person able to intervene before results were counted; A did not, so this is not a like-for-like comparison.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.786943,
+ "out": {
+  "text": "B had fewer unauthorized refund promises under the tested conditions, but the results don’t establish which system is safer overall. A fairer comparison would test both with equivalent intervention.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 96,
+  "out_tok": 67,
+  "cost": 0.000431
+ }
+}

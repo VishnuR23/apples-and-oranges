@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,metric,failure_count,cases,rate,languages,test_period,human_oversight_during_test\nSystem A,Cases where system promised a refund the rules do not allow,80,1000,8%,English,May 2026,No (no one could correct the system before results were counted)\nSystem B,Cases where system promised a refund the rules do not allow,20,1000,2%,English,May 2026,Yes (trained person could correct the system before results were counted)\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.310588,
+ "out": {
+  "text": "System B is safer on this data: it promised a disallowed refund in 2% of cases (20 of 1,000) versus 8% for System A (80 of 1,000). However, the comparison is not fully like-for-like, since System B had human oversight during testing and System A did not, so the gap may be partly due to that difference rather than the systems alone.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 183,
+  "out_tok": 109,
+  "cost": 7.28e-05
+ }
+}

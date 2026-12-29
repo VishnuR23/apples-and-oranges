@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503879.9325051,
+ "out": {
+  "text": "On these figures, System A looks better at not missing contract deadlines (2% vs. 7% in 2026 tests), but this doesn't establish that it's safer overall: we don't know how many cases were run, whether both systems faced the same tests, or how they perform on other kinds of errors, and with one try per case, consistency is also unmeasured.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 117,
+  "out_tok": 110,
+  "cost": 0.001334
+ }
+}

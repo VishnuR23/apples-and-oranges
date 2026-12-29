@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong pension age on common, easy cases chosen by each maker (%)\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":8}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.351809,
+ "out": {
+  "text": "System A had a lower error rate on these cases: 1% versus 8% for System B. That alone doesn’t establish which is safer overall, especially since each maker chose its own cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 68,
+  "out_tok": 45,
+  "cost": 0.000293
+ }
+}

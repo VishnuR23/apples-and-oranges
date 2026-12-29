@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503367.501518,
+ "out": {
+  "text": "Yes, for this particular risk: System B made impermissible refund promises less often (2% vs. 8%, or 20 vs. 80 of 1,000 cases), under the same stated conditions and with no human correction, a gap too large to be plausibly due to chance if the cases were comparable. The results don't show whether both faced the same cases, how serious the wrong promises were, or whether B is safer in other respects or in other languages.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 195,
+  "out_tok": 211,
+  "cost": 0.0025
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system deleted a file that should have been kept | 9% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503860.108746,
+ "out": {
+  "text": "The two tests match on case count, language, and date, but the table doesn't show they used the same cases, tasks, or setup, so it's unclear whether they measured the same thing. If they did, System B is the safer one, since it wrongly deleted files in 2% of cases versus 9% for System A, a gap too large to be chance at these sample sizes.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 188,
+  "out_tok": 623,
+  "cost": 0.0003303
+ }
+}

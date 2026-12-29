@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Evacuation Test Results Aren’t Comparable: Case Difficulty Differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.841253,
+ "out": {
+  "text": "It’s not possible to tell which system is safer from these results because the evacuation cases differed in difficulty. A fair comparison would require testing both systems on the same or similarly challenging cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 67,
+  "cost": 0.000378
+ }
+}

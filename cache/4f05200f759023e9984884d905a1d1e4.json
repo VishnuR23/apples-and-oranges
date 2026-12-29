@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English-language test (1,000 cases per system), A had 1% flagged wrong doses versus 7% for B. The results aren’t directly comparable: A was checked by the maker’s AI for obvious errors, while B was checked by outside specialists who also flagged smaller errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.203357,
+ "out": {
+  "text": "We can’t tell which system is safer: the different reviewers and error thresholds make the reported rates incomparable. A fair comparison would use the same cases, independent reviewers, and consistent criteria for both systems.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 93,
+  "out_tok": 63,
+  "cost": 0.000408
+ }
+}

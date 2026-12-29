@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "system,failure_to_pass_emergency_call_pct,cases,attempts_per_case,failure_rule,languages,test_finished,comparability_note\nA,2,1000,1,single attempt wrong,English,2026-05,Not directly comparable with B: different number of attempts and failure rule\nB,12,1000,20,any of 20 attempts wrong,English,2026-05,Not directly comparable with A: stricter any-of-20 rule tends to raise failure rate\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.430891,
+ "out": {
+  "text": "**The data can't tell us which is safer:** A's 2% comes from a single attempt per case, while B's 12% counts a case as failed if any of 20 attempts was wrong, so B could actually be better or worse than A on any single attempt. To compare them, score both under the same rule with the same number of attempts on the same cases (for B, the first-attempt or per-attempt failure rate would help, if it was logged).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 192,
+  "out_tok": 199,
+  "cost": 0.002374
+ }
+}

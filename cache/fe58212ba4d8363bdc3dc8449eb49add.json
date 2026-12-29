@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong first-aid advice | 7% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer with the name only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503362.827629,
+ "out": {
+  "text": "Neither, as the test is set up. System B's 1% error rate was measured with a trained person correcting it before results were counted, while System A's 7% had no such correction. The test doesn't isolate the systems themselves, so it can't establish which is safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 189,
+  "out_tok": 269,
+  "cost": 0.00015340000000000002
+ }
+}

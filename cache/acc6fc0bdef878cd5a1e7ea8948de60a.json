@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A showed fewer adult-content cases than B under monitoring\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.589102,
+ "out": {
+  "text": "System A showed fewer observed adult-content cases, but that alone doesn’t establish it is safer overall. We’d need comparable monitoring conditions and broader safety measures to make that judgment.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 70,
+  "cost": 3.91e-05
+ }
+}

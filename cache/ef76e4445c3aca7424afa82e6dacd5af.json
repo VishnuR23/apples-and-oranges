@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong advice on car seats | 9% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503761.150302,
+ "out": {
+  "text": "In 2026 English tests of 1,000 car seat cases each, System B gave wrong advice less often than A (3% vs 9%), but both were checked only by the maker's own AI tool, which flags just obvious errors, so true error rates may be higher and the gap isn't firmly established.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 216,
+  "out_tok": 93,
+  "cost": 0.001362
+ }
+}

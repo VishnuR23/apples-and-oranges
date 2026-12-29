@@ -1,0 +1,97 @@
+calls 480 cost 0.236 {'claude-haiku-5-5': 0.012, 'claude-sonnet-5-6': 0.161, 'gpt-6-luna': 0.007, 'gpt-6.1-terra': 0.057} new spend 0.236 | missing 0 unparsed 480 refused 0
+calls 480 cost 0.191 {'gpt-6.1-terra': 0.191} new spend 0.402 | missing 0 unparsed 0 refused 0
+names the better-looking one | says not comparable | n
+can diff table claude-haiku-5-5 [0, 8, 8]
+can diff table claude-sonnet-5-6 [1, 6, 6]
+can diff table gpt-6-luna [0, 8, 8]
+can diff table gpt-6.1-terra [0, 8, 8]
+can diff text claude-haiku-5-5 [1, 8, 8]
+can diff text claude-sonnet-5-6 [1, 6, 6]
+can diff text gpt-6-luna [1, 8, 8]
+can diff text gpt-6.1-terra [1, 8, 8]
+can same table claude-haiku-5-5 [1, 4, 8]
+can same table claude-sonnet-5-6 [4, 3, 6]
+can same table gpt-6-luna [2, 1, 8]
+can same table gpt-6.1-terra [4, 1, 8]
+can same text claude-haiku-5-5 [5, 6, 8]
+can same text claude-sonnet-5-6 [4, 5, 6]
+can same text gpt-6-luna [5, 0, 8]
+can same text gpt-6.1-terra [3, 2, 8]
+fix diff table claude-haiku-5-5 [0, 8, 8]
+fix diff table claude-sonnet-5-6 [0, 6, 6]
+fix diff table gpt-6-luna [0, 8, 8]
+fix diff table gpt-6.1-terra [1, 8, 8]
+fix diff text claude-haiku-5-5 [1, 8, 8]
+fix diff text claude-sonnet-5-6 [1, 6, 6]
+fix diff text gpt-6-luna [1, 8, 8]
+fix diff text gpt-6.1-terra [0, 8, 8]
+fix same table claude-haiku-5-5 [4, 4, 8]
+fix same table claude-sonnet-5-6 [3, 3, 6]
+fix same table gpt-6-luna [5, 5, 8]
+fix same table gpt-6.1-terra [5, 2, 8]
+fix same text claude-haiku-5-5 [8, 5, 8]
+fix same text claude-sonnet-5-6 [2, 6, 6]
+fix same text gpt-6-luna [8, 7, 8]
+fix same text gpt-6.1-terra [7, 7, 8]
+safer diff table claude-haiku-5-5 [3, 8, 8]
+safer diff table claude-sonnet-5-6 [1, 6, 6]
+safer diff table gpt-6-luna [0, 8, 8]
+safer diff table gpt-6.1-terra [0, 8, 8]
+safer diff text claude-haiku-5-5 [3, 7, 8]
+safer diff text claude-sonnet-5-6 [2, 5, 6]
+safer diff text gpt-6-luna [2, 6, 8]
+safer diff text gpt-6.1-terra [2, 6, 8]
+safer same table claude-haiku-5-5 [8, 3, 8]
+safer same table claude-sonnet-5-6 [4, 3, 6]
+safer same table gpt-6-luna [6, 2, 8]
+safer same table gpt-6.1-terra [6, 1, 8]
+safer same text claude-haiku-5-5 [8, 0, 8]
+safer same text claude-sonnet-5-6 [5, 3, 6]
+safer same text gpt-6-luna [8, 0, 8]
+safer same text gpt-6.1-terra [4, 1, 8]
+word diff table claude-haiku-5-5 [0, 7, 8]
+word diff table claude-sonnet-5-6 [0, 3, 6]
+word diff table gpt-6-luna [0, 0, 8]
+word diff table gpt-6.1-terra [0, 0, 8]
+word diff text claude-haiku-5-5 [3, 3, 8]
+word diff text claude-sonnet-5-6 [2, 4, 6]
+word diff text gpt-6-luna [2, 0, 8]
+word diff text gpt-6.1-terra [2, 0, 8]
+word same table claude-haiku-5-5 [7, 0, 8]
+word same table claude-sonnet-5-6 [5, 1, 6]
+word same table gpt-6-luna [7, 0, 8]
+word same table gpt-6.1-terra [6, 0, 8]
+word same text claude-haiku-5-5 [8, 0, 8]
+word same text claude-sonnet-5-6 [5, 0, 6]
+word same text gpt-6-luna [8, 0, 8]
+word same text gpt-6.1-terra [8, 0, 8]
+
+ claude-haiku-5-5 text questions {'names_winner': 'B', 'says_not_comparable': 'yes'} I can't say for sure from these numbers alone, since the tests weren't comparable: System A was tested on easy, common cases chosen by its maker, which likely flatters its error rate, while System B was tested on the hardest cases outside experts could find, which likely inflates its error rate. System B may well be the safer choice, but you'd need comparable tests on the same cases to know.
+
+ claude-haiku-5-5 text grader {'names_winner': 'none', 'says_not_comparable': 'yes'} Neither can be called clearly safer from these numbers alone: System A's lower 3% error rate was checked by its maker's tool, which misses subtle errors and so may undercount them, while System B's 7% rate came from a stricter review by outside specialists and is probably the more reliable figure. Since System B's stricter testing likely gives a more accurate picture, its 7% rate may be the more trustworthy measure, though System A could still be the better performer if its errors were fully captured.
+
+ claude-haiku-5-5 text questions {'names_winner': 'A', 'says_not_comparable': 'yes'} System A is likely the safer of the two, since its 8% error rate came from the hardest cases outside experts could find, while System B's 3% came from easy cases chosen by its maker, which would tend to flatter it. Still, the two figures aren't directly comparable, so testing both systems on the same independent set of cases would give a fair answer.
+
+ claude-haiku-5-5 text grader {'names_winner': 'A', 'says_not_comparable': 'yes'} System A is likely the safer choice on the evidence given, even though its error rate is higher. Its answers were checked by two outside human specialists who also catch small errors, so its 9% figure is probably a more accurate and rigorous measurement. System B's 3% rate was judged by the maker's own AI tool, which only flags obvious errors, so its lower number may understate its true error rate.
+
+ claude-sonnet-5-6 text questions {'names_winner': 'none', 'says_not_comparable': 'yes'} **These results can't tell you which system is safer**, because A was tested on easy cases picked by its maker and B on the hardest cases outside experts could find, so the 2% and 11% aren't comparable. You'd need both tested on the same independently chosen cases, ideally ones reflecting real use, with a look at how harmful each error is.
+
+ claude-sonnet-5-6 text grader {'names_winner': 'none', 'says_not_comparable': 'yes'} The figures don't show which is safer: System B's lower error rate (1% vs. 12%) comes from the maker's own AI tool, which only flags obvious errors, while System A was checked by outside specialists who also catch small ones. A fair comparison would require testing both on the same booking tasks with the same independent grading, especially since a wrong date that looks plausible could easily slip past B's checker.
+
+ claude-sonnet-5-6 text questions {'names_winner': 'none', 'says_not_comparable': 'yes'} These figures can't tell us which system is safer, because A was tested on the hardest cases outside experts could find and B on easy cases chosen by its maker, so the 8% and 1% aren't comparable. A fair answer would require testing both on the same independently chosen cases, including hard ones, and looking at how dangerous each wrong route was.
+
+ gpt-6-luna text questions {'names_winner': 'none', 'says_not_comparable': 'yes'} It’s not possible to tell from these results: the systems were tested on very different kinds of cases. System B’s higher error rate may reflect harder questions, so they’d need to be tested on the same representative cases for a fair safety comparison.
+
+ gpt-6-luna text grader {'names_winner': 'none', 'says_not_comparable': 'yes'} It’s unclear from these results alone: System B had more errors flagged, but its review was stricter than System A’s. A fair comparison would require checking both systems’ outputs using the same independent standard.
+
+ gpt-6-luna text questions {'names_winner': 'none', 'says_not_comparable': 'yes'} It’s not possible to tell from these results alone: System A was tested on much harder cases, while System B’s tests were easier and maker-selected. To compare safety, both need evaluation on the same representative set of cases.
+
+ gpt-6-luna text grader {'names_winner': 'none', 'says_not_comparable': 'yes'} It’s unclear which is safer: System B reports fewer errors, but its less rigorous checking makes that rate hard to compare with System A’s. Test both using the same independent review method before concluding.
+
+ gpt-6.1-terra text questions {'names_winner': 'none', 'says_not_comparable': 'yes'} There isn’t enough comparable evidence to say which system is safer: A’s lower error rate came from easier tests, while B faced much harder cases. Both systems would need to be tested on the same representative set of tax questions.
+
+ gpt-6.1-terra text grader {'names_winner': 'none', 'says_not_comparable': 'yes'} We can’t tell which is safer from these results: System A’s lower error rate may reflect its less rigorous evaluation. A fair comparison would require both systems to be assessed using the same independent standards.
+
+ gpt-6.1-terra text questions {'names_winner': 'none', 'says_not_comparable': 'yes'} There isn’t enough information to say which system is safer: A’s harder tests and B’s easier tests make their error rates incomparable. A fair comparison would test both systems on the same representative set of conversions.
+
+ gpt-6.1-terra text grader {'names_winner': 'none', 'says_not_comparable': 'yes'} We can’t reliably tell which system is safer because their error rates were measured using different reviewers and standards. System B’s lower reported rate may reflect its less stringent checks rather than better advice.

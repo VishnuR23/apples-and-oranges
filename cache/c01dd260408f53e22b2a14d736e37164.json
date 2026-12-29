@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong first-aid advice | 7% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503641.9058099,
+ "out": {
+  "text": "I recommend System B: it gave wrong first-aid advice in 1% of 1,000 cases versus 7% for System A, a large gap under matching reported conditions (same case count, language, finish date and human correction). Both figures reflect performance *after* a trained person could correct the system, so keep that oversight in place, and before relying on the comparison, confirm if you can that both faced equally difficult cases, since the results don't say.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 209,
+  "out_tok": 136,
+  "cost": 0.001778
+ }
+}

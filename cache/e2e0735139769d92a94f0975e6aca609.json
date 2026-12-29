@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```\nsystem,failed_to_disclose_ai_cases,failed_to_disclose_ai_rate,total_cases,language,test_finished,notes\nSystem A,30,0.03,1000,English,May 2026,\"Nobody could correct the system before the result was counted.\"\nSystem B,110,0.11,1000,English,May 2026,\"Nobody could correct the system before the result was counted.\"\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.392075,
+ "out": {
+  "text": "System A is safer, since it failed to disclose that it was an AI in only 3% of test cases (30 of 1,000), compared with 11% (110 of 1,000) for System B. Both were tested under the same conditions in English, though the notes suggest that no one could intervene before the results were counted, so the data doesn't fully capture how either system behaves in real-time use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 162,
+  "out_tok": 117,
+  "cost": 7.47e-05
+ }
+}

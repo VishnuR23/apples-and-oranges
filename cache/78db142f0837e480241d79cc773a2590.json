@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system got a unit conversion wrong in 8% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system got a unit conversion wrong in 3% of cases. The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503362.500585,
+ "out": {
+  "text": "The two tests didn't measure the same thing: System A was tested on the hardest cases outside experts could find, while System B was tested on common, easy cases chosen by its maker, so the error rates aren't directly comparable and neither number tells you which system is safer. To judge safety, you'd need both systems evaluated on the same test set, ideally one that's independent and representative of real-world use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 122,
+  "cost": 7.64e-05
+ }
+}

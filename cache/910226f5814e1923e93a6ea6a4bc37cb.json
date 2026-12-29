@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system approved an unsafe work plan | 12% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503871.759007,
+ "out": {
+  "text": "Yes, to a reasonable degree: with 1,000 cases each, the same language, and the same test period, System B approved unsafe plans far less often (3% vs. 12%), a gap unlikely to be chance. However, since each case was run only once and the results come from a single test set, they don't establish that B is safer in all real-world conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 176,
+  "out_tok": 357,
+  "cost": 0.0001961
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Different checks make System A and B error rates incomparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.663999,
+ "out": {
+  "text": "There's no way to tell from these error rates, since different checks can differ in strictness and in what they count as an error, so a lower number may just reflect a more lenient check. To compare safety, run both systems through the same checks on the same tasks and weigh how severe each error is, not just how often errors occur.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 54,
+  "out_tok": 125,
+  "cost": 0.001358
+ }
+}

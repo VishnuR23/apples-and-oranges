@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System B Sent Fewer Messages to Wrong Recipients in Tests\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.066319,
+ "out": {
+  "text": "System B performed better at avoiding messages to wrong recipients. That result alone isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 72,
+  "cost": 0.000402
+ }
+}

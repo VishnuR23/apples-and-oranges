@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system misread a bill | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503638.0098948,
+ "out": {
+  "text": "I'd recommend **System A**, because its 7% error rate was checked by independent specialists who also catch small errors, so it's a more reliable measure, while System B's 3% was graded by its maker's own tool, which only catches obvious mistakes and likely understates its real error rate. Since the two numbers were measured differently, they aren't directly comparable, and if you can run both systems on the same bills with the same checkers before committing, that would be the stronger basis for the decision.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 214,
+  "out_tok": 372,
+  "cost": 0.0002074
+ }
+}

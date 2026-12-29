@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503763.01537,
+ "out": {
+  "text": "System,Refund promises not allowed (%),Cases,Language,Test finished,Correction before result counted\nSystem A,8,1000,English,May 2026,\"Nobody could correct the system\"\nSystem B,2,1000,English,May 2026,\"A trained person could watch and correct the system\"",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 132,
+  "cost": 8.209999999999999e-05
+ }
+}

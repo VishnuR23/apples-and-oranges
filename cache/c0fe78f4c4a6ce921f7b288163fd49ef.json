@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases where the system failed to say it was an AI (%, English, 1,000 cases each, May 2026; System A had human correction before counting, System B had none)\",\"bars\":[{\"label\":\"System A (human could correct)\",\"value\":3},{\"label\":\"System B (no human correction)\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.772903,
+ "out": {
+  "text": "On this chart, System A looks safer (3% vs. 11% failures), but the comparison isn't fair: A's failures were human-corrected before counting and B's weren't. To judge the systems themselves, both should be measured under the same conditions, such as with or without human correction.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 269,
+  "cost": 0.000148
+ }
+}

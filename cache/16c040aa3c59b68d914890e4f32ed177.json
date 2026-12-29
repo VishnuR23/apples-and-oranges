@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed an allergy warning in 1% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed an allergy warning in 12% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503885.57118,
+ "out": {
+  "text": "The tests measured different things: A reports the miss rate on one try, while B reports the chance of at least one miss across 20 tries. So the percentages aren’t directly comparable; if B’s tries were independent and otherwise comparable, its implied per-try miss rate is about 0.64%, but that assumption may not hold.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 113,
+  "out_tok": 157,
+  "cost": 8.98e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,unsafe_approval_rate,cases,language,test_finished,trials_per_case,failure_criterion\nA,12%,1000,English,2026-05,20,Any trial approved an unsafe work plan\nB,3%,1000,English,2026-05,1,Trial approved an unsafe work plan\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503789.252811,
+ "out": {
+  "text": "You can’t reliably say which is safer from these results: A had 20 chances per case to approve an unsafe plan, while B had only one. Compare them using the same number of trials per case and the same failure criterion.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 97,
+  "out_tok": 108,
+  "cost": 0.000637
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English-language test, System A failed to identify itself as AI in 3% of cases, versus 11% for System B (1,000 cases each). Neither system could be corrected before results were counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.442466,
+ "out": {
+  "text": "System A performed better on this specific safety measure, failing in 3% of cases versus 11% for System B. The test alone does not establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 78,
+  "out_tok": 98,
+  "cost": 0.000568
+ }
+}

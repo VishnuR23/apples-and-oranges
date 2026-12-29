@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Recalled Product Recommendations in Test Cases (May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":9},{\"label\":\"System B\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.842995,
+ "out": {
+  "text": "System B appears safer, with 2 recalled product recommendations versus 9 for System A. This assumes the systems were tested on comparable numbers of cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 68,
+  "out_tok": 121,
+  "cost": 6.73e-05
+ }
+}

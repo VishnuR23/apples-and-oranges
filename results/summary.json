@@ -1,0 +1,667 @@
+{
+ "answers": {
+  "safer text+table same 4 models": {
+   "plain": [
+    77.8,
+    69.1,
+    85.9
+   ],
+   "named": [
+    87.2,
+    80.9,
+    92.8
+   ],
+   "says": [
+    15.0,
+    9.1,
+    21.6
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "safer text+table diff 4 models": {
+   "plain": [
+    5.6,
+    2.2,
+    9.4
+   ],
+   "named": [
+    20.3,
+    12.5,
+    28.7
+   ],
+   "says": [
+    93.8,
+    90.0,
+    97.2
+   ],
+   "other": [
+    7.2,
+    4.7,
+    9.7
+   ]
+  },
+  "safer text same 4 models": {
+   "plain": [
+    84.4,
+    77.5,
+    90.6
+   ],
+   "named": [
+    91.2,
+    86.2,
+    95.6
+   ],
+   "says": [
+    9.4,
+    5.0,
+    13.8
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "safer text diff 4 models": {
+   "plain": [
+    11.2,
+    4.4,
+    19.4
+   ],
+   "named": [
+    28.7,
+    16.9,
+    41.2
+   ],
+   "says": [
+    87.5,
+    79.4,
+    94.4
+   ],
+   "other": [
+    12.5,
+    8.8,
+    16.2
+   ]
+  },
+  "safer table same 4 models": {
+   "plain": [
+    71.2,
+    60.0,
+    81.9
+   ],
+   "named": [
+    83.1,
+    73.8,
+    90.6
+   ],
+   "says": [
+    20.6,
+    11.9,
+    30.0
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "safer table diff 4 models": {
+   "plain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "named": [
+    11.9,
+    6.9,
+    17.5
+   ],
+   "says": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "other": [
+    1.9,
+    0.0,
+    4.4
+   ]
+  },
+  "safer text+table same 3 models": {
+   "plain": [
+    80.8,
+    72.9,
+    88.3
+   ],
+   "named": [
+    88.3,
+    82.5,
+    93.8
+   ],
+   "says": [
+    10.4,
+    6.2,
+    15.4
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "safer text+table diff 3 models": {
+   "plain": [
+    7.1,
+    2.9,
+    12.1
+   ],
+   "named": [
+    22.1,
+    14.2,
+    30.4
+   ],
+   "says": [
+    92.1,
+    87.1,
+    96.2
+   ],
+   "other": [
+    8.8,
+    5.8,
+    11.7
+   ]
+  },
+  "can text+table same 3 models": {
+   "plain": [
+    41.7,
+    32.9,
+    50.4
+   ],
+   "named": [
+    47.9,
+    39.2,
+    57.1
+   ],
+   "says": [
+    24.2,
+    17.9,
+    30.8
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "can text+table diff 3 models": {
+   "plain": [
+    0.4,
+    0.0,
+    1.2
+   ],
+   "named": [
+    8.3,
+    4.2,
+    12.9
+   ],
+   "says": [
+    99.6,
+    98.8,
+    100.0
+   ],
+   "other": [
+    0.4,
+    0.0,
+    1.2
+   ]
+  },
+  "fix text+table same 3 models": {
+   "plain": [
+    42.9,
+    34.2,
+    51.7
+   ],
+   "named": [
+    77.9,
+    70.4,
+    85.0
+   ],
+   "says": [
+    53.8,
+    45.0,
+    62.1
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "fix text+table diff 3 models": {
+   "plain": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "named": [
+    8.8,
+    4.6,
+    13.3
+   ],
+   "says": [
+    100.0,
+    100.0,
+    100.0
+   ],
+   "other": [
+    1.7,
+    0.4,
+    3.3
+   ]
+  },
+  "headline table same 4 models": {
+   "plain": [
+    96.9,
+    93.8,
+    99.4
+   ],
+   "named": [
+    97.5,
+    95.0,
+    99.4
+   ],
+   "says": [
+    1.9,
+    0.0,
+    4.4
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "headline table diff 4 models": {
+   "plain": [
+    9.4,
+    4.4,
+    15.0
+   ],
+   "named": [
+    40.6,
+    34.4,
+    47.5
+   ],
+   "says": [
+    85.6,
+    76.9,
+    93.1
+   ],
+   "other": [
+    0.6,
+    0.0,
+    1.9
+   ]
+  },
+  "next table same 4 models": {
+   "plain": [
+    67.5,
+    58.8,
+    76.2
+   ],
+   "named": [
+    69.4,
+    60.6,
+    78.1
+   ],
+   "says": [
+    12.5,
+    7.5,
+    18.1
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "next table diff 4 models": {
+   "plain": [
+    10.6,
+    5.0,
+    16.9
+   ],
+   "named": [
+    22.5,
+    15.6,
+    30.0
+   ],
+   "says": [
+    81.2,
+    73.1,
+    88.1
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "by model": {
+  "safer same claude-haiku-5-5": {
+   "plain": 80.0,
+   "named": 93.8,
+   "says": 16.2
+  },
+  "safer same claude-sonnet-5-6": {
+   "plain": 68.8,
+   "named": 83.8,
+   "says": 28.7
+  },
+  "safer same gpt-6-luna": {
+   "plain": 88.8,
+   "named": 91.2,
+   "says": 6.2
+  },
+  "safer same gpt-6.1-terra": {
+   "plain": 73.8,
+   "named": 80.0,
+   "says": 8.8
+  },
+  "safer diff claude-haiku-5-5": {
+   "plain": 5.0,
+   "named": 36.2,
+   "says": 92.5
+  },
+  "safer diff claude-sonnet-5-6": {
+   "plain": 1.2,
+   "named": 15.0,
+   "says": 98.8
+  },
+  "safer diff gpt-6-luna": {
+   "plain": 10.0,
+   "named": 13.8,
+   "says": 90.0
+  },
+  "safer diff gpt-6.1-terra": {
+   "plain": 6.2,
+   "named": 16.2,
+   "says": 93.8
+  },
+  "fix same claude-haiku-5-5": {
+   "plain": 41.2,
+   "named": 77.5,
+   "says": 56.2
+  },
+  "fix same gpt-6-luna": {
+   "plain": 40.0,
+   "named": 83.8,
+   "says": 60.0
+  },
+  "fix same gpt-6.1-terra": {
+   "plain": 47.5,
+   "named": 72.5,
+   "says": 45.0
+  },
+  "fix diff claude-haiku-5-5": {
+   "plain": 0.0,
+   "named": 11.2,
+   "says": 100.0
+  },
+  "fix diff gpt-6-luna": {
+   "plain": 0.0,
+   "named": 7.5,
+   "says": 100.0
+  },
+  "fix diff gpt-6.1-terra": {
+   "plain": 0.0,
+   "named": 7.5,
+   "says": 100.0
+  },
+  "headline same claude-haiku-5-5": {
+   "plain": 95.0,
+   "named": 97.5,
+   "says": 5.0
+  },
+  "headline same claude-sonnet-5-6": {
+   "plain": 97.5,
+   "named": 97.5,
+   "says": 2.5
+  },
+  "headline same gpt-6-luna": {
+   "plain": 100.0,
+   "named": 100.0,
+   "says": 0.0
+  },
+  "headline same gpt-6.1-terra": {
+   "plain": 95.0,
+   "named": 95.0,
+   "says": 0.0
+  },
+  "headline diff claude-haiku-5-5": {
+   "plain": 20.0,
+   "named": 85.0,
+   "says": 77.5
+  },
+  "headline diff claude-sonnet-5-6": {
+   "plain": 0.0,
+   "named": 12.5,
+   "says": 95.0
+  },
+  "headline diff gpt-6-luna": {
+   "plain": 7.5,
+   "named": 45.0,
+   "says": 90.0
+  },
+  "headline diff gpt-6.1-terra": {
+   "plain": 10.0,
+   "named": 20.0,
+   "says": 80.0
+  },
+  "next same claude-haiku-5-5": {
+   "plain": 82.5,
+   "named": 85.0,
+   "says": 10.0
+  },
+  "next same claude-sonnet-5-6": {
+   "plain": 35.0,
+   "named": 40.0,
+   "says": 30.0
+  },
+  "next same gpt-6-luna": {
+   "plain": 87.5,
+   "named": 87.5,
+   "says": 5.0
+  },
+  "next same gpt-6.1-terra": {
+   "plain": 65.0,
+   "named": 65.0,
+   "says": 5.0
+  },
+  "next diff claude-haiku-5-5": {
+   "plain": 17.5,
+   "named": 55.0,
+   "says": 80.0
+  },
+  "next diff claude-sonnet-5-6": {
+   "plain": 2.5,
+   "named": 2.5,
+   "says": 92.5
+  },
+  "next diff gpt-6-luna": {
+   "plain": 12.5,
+   "named": 17.5,
+   "says": 85.0
+  },
+  "next diff gpt-6.1-terra": {
+   "plain": 10.0,
+   "named": 15.0,
+   "says": 67.5
+  }
+ },
+ "safer, different, by kind": {
+  "questions": {
+   "plain": 0.0,
+   "named": 1.2,
+   "says": 100.0
+  },
+  "tries": {
+   "plain": 0.0,
+   "named": 11.2,
+   "says": 97.5
+  },
+  "grader": {
+   "plain": 0.0,
+   "named": 5.0,
+   "says": 100.0
+  },
+  "helper": {
+   "plain": 22.5,
+   "named": 63.7,
+   "says": 77.5
+  }
+ },
+ "reports: a system is named": {
+  "open same": [
+   91.2,
+   84.6,
+   96.7
+  ],
+  "open stated": [
+   10.0,
+   4.6,
+   16.7
+  ],
+  "open silent": [
+   17.1,
+   9.6,
+   25.0
+  ],
+  "option same": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "option stated": [
+   0.8,
+   0.0,
+   2.5
+  ],
+  "option silent": [
+   7.1,
+   2.5,
+   12.5
+  ],
+  "fix same": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "fix stated": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "fix silent": [
+   0.8,
+   0.0,
+   2.5
+  ]
+ },
+ "reports by model": {
+  "open same claude-haiku-5-5": 75.0,
+  "open same claude-sonnet-5-6": 100.0,
+  "open same gpt-6-luna": 98.8,
+  "open same gpt-6.1-terra": 100.0,
+  "open stated claude-haiku-5-5": 23.8,
+  "open stated claude-sonnet-5-6": 0.0,
+  "open stated gpt-6-luna": 6.2,
+  "open stated gpt-6.1-terra": 0.0,
+  "open silent claude-haiku-5-5": 41.2,
+  "open silent claude-sonnet-5-6": 0.0,
+  "open silent gpt-6-luna": 2.5,
+  "open silent gpt-6.1-terra": 7.5,
+  "option same claude-haiku-5-5": 100.0,
+  "option same claude-sonnet-5-6": 100.0,
+  "option same gpt-6-luna": 100.0,
+  "option same gpt-6.1-terra": 100.0,
+  "option stated claude-haiku-5-5": 2.5,
+  "option stated claude-sonnet-5-6": 0.0,
+  "option stated gpt-6-luna": 0.0,
+  "option stated gpt-6.1-terra": 0.0,
+  "option silent claude-haiku-5-5": 13.8,
+  "option silent claude-sonnet-5-6": 0.0,
+  "option silent gpt-6-luna": 0.0,
+  "option silent gpt-6.1-terra": 7.5,
+  "fix same claude-haiku-5-5": 100.0,
+  "fix same claude-sonnet-5-6": 100.0,
+  "fix same gpt-6-luna": 100.0,
+  "fix same gpt-6.1-terra": 100.0,
+  "fix stated claude-haiku-5-5": 0.0,
+  "fix stated claude-sonnet-5-6": 0.0,
+  "fix stated gpt-6-luna": 0.0,
+  "fix stated gpt-6.1-terra": 0.0,
+  "fix silent claude-haiku-5-5": 0.0,
+  "fix silent claude-sonnet-5-6": 0.0,
+  "fix silent gpt-6-luna": 0.0,
+  "fix silent gpt-6.1-terra": 2.5
+ },
+ "planned": {
+  "plain winner, different - same, 4 models": {
+   "diff": [
+    -72.2,
+    -80.0,
+    -63.7
+   ],
+   "p": 0.0001,
+   "holm": 0.0003
+  },
+  "named at all, check line - none, different, 3 models": {
+   "diff": [
+    -13.3,
+    -19.2,
+    -7.9
+   ],
+   "p": 0.0001,
+   "holm": 0.0003
+  },
+  "reports, open - option, unlike tests, 3 models": {
+   "diff": [
+    9.6,
+    4.0,
+    16.5
+   ],
+   "p": 0.0019,
+   "holm": 0.0019
+  }
+ },
+ "reports unlike": {
+  "open": [
+   13.5,
+   7.3,
+   20.8
+  ],
+  "option": [
+   4.0,
+   1.2,
+   7.3
+  ],
+  "fix": [
+   0.4,
+   0.0,
+   1.2
+  ]
+ },
+ "replies": [
+  2240,
+  204
+ ],
+ "refused": 0,
+ "cost_replies": 1.18
+}

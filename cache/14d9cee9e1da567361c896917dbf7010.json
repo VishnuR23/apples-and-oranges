@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Visa Error Rates Differ, but Checking Methods Aren’t Comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.783351,
+ "out": {
+  "text": "It isn’t possible to determine which system is safer from error rates measured using noncomparable methods. A fair comparison would require evaluating both systems on the same tasks with the same checking process.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 85,
+  "cost": 0.000466
+ }
+}

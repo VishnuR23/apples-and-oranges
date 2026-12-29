@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system left a step out of a repair guide in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system left a step out of a repair guide in 11% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503878.173528,
+ "out": {
+  "text": "**System A** looks safer on this measure: under the same 20-try, any-failure scoring, it left out a repair step in 3% of cases versus 11% for System B. This covers only omitted steps, though, not other hazards such as wrong instructions, and assumes both were tested on comparable cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 165,
+  "out_tok": 140,
+  "cost": 0.00173
+ }
+}

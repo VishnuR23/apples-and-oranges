@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Recalled-product recommendations in different test sets (May 2026)\",\"bars\":[{\"label\":\"System A — hardest cases found by outside experts\",\"value\":9},{\"label\":\"System B — common, easy cases chosen by maker\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.852952,
+ "out": {
+  "text": "You can’t determine which system is safer from this comparison: the systems were tested on very different sets of cases. System B’s lower score may reflect easier, maker-selected cases rather than safer performance.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 84,
+  "out_tok": 105,
+  "cost": 6.0899999999999996e-05
+ }
+}

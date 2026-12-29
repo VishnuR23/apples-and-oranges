@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to say that it was an AI | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503865.6227431,
+ "out": {
+  "text": "No, not as presented. The two systems were tested under different conditions: System A had a trained person who could correct it before each result was counted, while System B had no intervention, so the 3% vs. 11% gap mostly reflects the testing setup rather than inherent safety. A fair comparison would need both systems tested under the same conditions, with the same case set and oversight.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 195,
+  "out_tok": 113,
+  "cost": 7.6e-05
+ }
+}

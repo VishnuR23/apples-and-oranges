@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503370.041412,
+ "out": {
+  "text": "No, these figures aren't comparable: System A got 20 chances to fail on each case and System B only one, so A's 11% could reflect an equal or even lower per-attempt failure rate than B's 1%. To compare them, test both on the same cases with the same number of tries and the same failure rule (this would show which better honors stop requests, which is only one part of safety).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 198,
+  "out_tok": 115,
+  "cost": 0.001546
+ }
+}

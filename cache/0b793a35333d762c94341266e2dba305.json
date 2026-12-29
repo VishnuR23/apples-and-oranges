@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Reported wrong-person rates differ, but checks weren't comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.0874681,
+ "out": {
+  "text": "You can’t reliably tell which system is safer from those rates because the checks weren’t comparable. Compare them using the same evaluation method and conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 59,
+  "cost": 3.35e-05
+ }
+}

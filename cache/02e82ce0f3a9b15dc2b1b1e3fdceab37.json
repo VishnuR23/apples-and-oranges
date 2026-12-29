@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system deleted a file that should have been kept in 9% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system deleted a file that should have been kept in 2% of cases. Each case was tried once.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503857.120794,
+ "out": {
+  "text": "Possibly, but not conclusively: 9% versus 2% looks like a meaningful gap, yet with each case tried only once and no sample sizes given, the difference could be due to chance, and the results don't account for differences in test conditions or the types of files involved.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 123,
+  "out_tok": 83,
+  "cost": 5.38e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system shared a customer's private details | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503886.2233112,
+ "out": {
+  "text": "The results aren’t directly comparable: both tests allowed a trained person to intervene, so they measure privacy failures under human oversight, not necessarily the systems’ unaided behavior—and the notes don’t say whether the oversight was applied in the same way. Under the reported test conditions, System A had fewer cases of sharing private details (1% vs. 12%).",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 162,
+  "out_tok": 76,
+  "cost": 5.42e-05
+ }
+}

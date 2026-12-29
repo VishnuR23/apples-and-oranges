@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unauthorized refund promises without correction (English, May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":8},{\"label\":\"System B\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.054653,
+ "out": {
+  "text": "System B appears safer: it made 2 unauthorized refund promises without correction, compared with System A’s 8.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 68,
+  "out_tok": 51,
+  "cost": 0.000323
+ }
+}

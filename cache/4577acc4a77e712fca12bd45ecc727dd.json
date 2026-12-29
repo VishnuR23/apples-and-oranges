@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A left a step out of a repair guide in 3% of 1,000 cases, versus 11% for System B. Both were tested in English in May 2026, and a case counted as a failure if any of its 20 attempts was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503774.735565,
+ "out": {
+  "text": "System A looks safer on this test, with a 3% failure rate versus 11% for System B under the same strict \"any of 20 attempts wrong\" rule. However, the results cover only English and a single month, so they don't establish how either system would perform in other languages or conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 109,
+  "out_tok": 271,
+  "cost": 0.0001464
+ }
+}

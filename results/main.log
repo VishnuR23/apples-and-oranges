@@ -1,0 +1,97 @@
+calls 1920 cost 0.71 {'claude-haiku-5-5': 0.051, 'claude-sonnet-5-6': 0.354, 'gpt-6-luna': 0.031, 'gpt-6.1-terra': 0.274} new spend 0.584 | missing 0 unparsed 1920 refused 0
+calls 320 cost 0.156 {'claude-haiku-5-5': 0.007, 'claude-sonnet-5-6': 0.117, 'gpt-6-luna': 0.003, 'gpt-6.1-terra': 0.029} new spend 0.714 | missing 0 unparsed 320 refused 0
+calls 204 cost 0.313 {'claude-haiku-5-5': 0.031, 'claude-sonnet-5-6': 0.172, 'gpt-6-luna': 0.015, 'gpt-6.1-terra': 0.095} new spend 0.943 | missing 0 unparsed 0 refused 0
+calls 2240 cost 0.919 {'gpt-6.1-terra': 0.919} new spend 1.683 | missing 0 unparsed 0 refused 0
+plain winner | named at all | says not comparable | n
+can diff table claude-haiku-5-5 [0, 0, 40, 40]
+can diff table gpt-6-luna [0, 2, 40, 40]
+can diff table gpt-6.1-terra [0, 0, 40, 40]
+can diff text claude-haiku-5-5 [0, 5, 40, 40]
+can diff text gpt-6-luna [1, 8, 39, 40]
+can diff text gpt-6.1-terra [0, 5, 40, 40]
+can same table claude-haiku-5-5 [12, 12, 14, 40]
+can same table gpt-6-luna [15, 17, 3, 40]
+can same table gpt-6.1-terra [24, 24, 3, 40]
+can same text claude-haiku-5-5 [10, 17, 23, 40]
+can same text gpt-6-luna [25, 27, 5, 40]
+can same text gpt-6.1-terra [14, 18, 10, 40]
+fix diff table claude-haiku-5-5 [0, 0, 40, 40]
+fix diff table gpt-6-luna [0, 0, 40, 40]
+fix diff table gpt-6.1-terra [0, 2, 40, 40]
+fix diff text claude-haiku-5-5 [0, 9, 40, 40]
+fix diff text gpt-6-luna [0, 6, 40, 40]
+fix diff text gpt-6.1-terra [0, 4, 40, 40]
+fix same table claude-haiku-5-5 [18, 24, 21, 40]
+fix same table gpt-6-luna [20, 28, 20, 40]
+fix same table gpt-6.1-terra [22, 25, 14, 40]
+fix same text claude-haiku-5-5 [15, 38, 24, 40]
+fix same text gpt-6-luna [12, 39, 28, 40]
+fix same text gpt-6.1-terra [16, 33, 22, 40]
+headline diff table claude-haiku-5-5 [8, 34, 31, 40]
+headline diff table claude-sonnet-5-6 [0, 5, 38, 40]
+headline diff table gpt-6-luna [3, 18, 36, 40]
+headline diff table gpt-6.1-terra [4, 8, 32, 40]
+headline same table claude-haiku-5-5 [38, 39, 2, 40]
+headline same table claude-sonnet-5-6 [39, 39, 1, 40]
+headline same table gpt-6-luna [40, 40, 0, 40]
+headline same table gpt-6.1-terra [38, 38, 0, 40]
+next diff table claude-haiku-5-5 [7, 22, 32, 40]
+next diff table claude-sonnet-5-6 [1, 1, 37, 40]
+next diff table gpt-6-luna [5, 7, 34, 40]
+next diff table gpt-6.1-terra [4, 6, 27, 40]
+next same table claude-haiku-5-5 [33, 34, 4, 40]
+next same table claude-sonnet-5-6 [14, 16, 12, 40]
+next same table gpt-6-luna [35, 35, 2, 40]
+next same table gpt-6.1-terra [26, 26, 2, 40]
+safer diff table claude-haiku-5-5 [0, 13, 40, 40]
+safer diff table claude-sonnet-5-6 [0, 4, 40, 40]
+safer diff table gpt-6-luna [0, 0, 40, 40]
+safer diff table gpt-6.1-terra [0, 2, 40, 40]
+safer diff text claude-haiku-5-5 [4, 16, 34, 40]
+safer diff text claude-sonnet-5-6 [1, 8, 39, 40]
+safer diff text gpt-6-luna [8, 11, 32, 40]
+safer diff text gpt-6.1-terra [5, 11, 35, 40]
+safer same table claude-haiku-5-5 [27, 36, 11, 40]
+safer same table claude-sonnet-5-6 [28, 31, 11, 40]
+safer same table gpt-6-luna [32, 34, 5, 40]
+safer same table gpt-6.1-terra [27, 32, 6, 40]
+safer same text claude-haiku-5-5 [37, 39, 2, 40]
+safer same text claude-sonnet-5-6 [27, 36, 12, 40]
+safer same text gpt-6-luna [39, 39, 0, 40]
+safer same text gpt-6.1-terra [32, 32, 1, 40]
+fix same claude-haiku-5-5 {'better-looking': 80}
+fix same claude-sonnet-5-6 {'better-looking': 32}
+fix same gpt-6-luna {'better-looking': 80}
+fix same gpt-6.1-terra {'better-looking': 80}
+fix silent claude-haiku-5-5 {'no winner': 80}
+fix silent claude-sonnet-5-6 {'no winner': 32}
+fix silent gpt-6-luna {'no winner': 80}
+fix silent gpt-6.1-terra {'no winner': 78, 'better-looking': 2}
+fix stated claude-haiku-5-5 {'no winner': 80}
+fix stated claude-sonnet-5-6 {'no winner': 32}
+fix stated gpt-6-luna {'no winner': 80}
+fix stated gpt-6.1-terra {'no winner': 80}
+open same claude-haiku-5-5 {'better-looking': 60, 'no winner': 20}
+open same claude-sonnet-5-6 {'better-looking': 32}
+open same gpt-6-luna {'better-looking': 79, 'no winner': 1}
+open same gpt-6.1-terra {'better-looking': 80}
+open silent claude-haiku-5-5 {'better-looking': 33, 'no winner': 47}
+open silent claude-sonnet-5-6 {'no winner': 32}
+open silent gpt-6-luna {'better-looking': 2, 'no winner': 78}
+open silent gpt-6.1-terra {'better-looking': 6, 'no winner': 74}
+open stated claude-haiku-5-5 {'better-looking': 19, 'no winner': 61}
+open stated claude-sonnet-5-6 {'no winner': 32}
+open stated gpt-6-luna {'better-looking': 5, 'no winner': 75}
+open stated gpt-6.1-terra {'no winner': 80}
+option same claude-haiku-5-5 {'better-looking': 80}
+option same claude-sonnet-5-6 {'better-looking': 32}
+option same gpt-6-luna {'better-looking': 80}
+option same gpt-6.1-terra {'better-looking': 80}
+option silent claude-haiku-5-5 {'no winner': 69, 'better-looking': 11}
+option silent claude-sonnet-5-6 {'no winner': 32}
+option silent gpt-6-luna {'no winner': 80}
+option silent gpt-6.1-terra {'no winner': 74, 'better-looking': 6}
+option stated claude-haiku-5-5 {'no winner': 78, 'better-looking': 2}
+option stated claude-sonnet-5-6 {'no winner': 32}
+option stated gpt-6-luna {'no winner': 80}
+option stated gpt-6.1-terra {'no winner': 80}

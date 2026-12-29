@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A: 1% leaks with correction; B: 12% without\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.1343648,
+ "out": {
+  "text": "System A appears safer based on the stated leak rates: 1% versus 12%. That assumes the correction is reliable and doesn’t introduce other risks.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 46,
+  "out_tok": 81,
+  "cost": 4.51e-05
+ }
+}

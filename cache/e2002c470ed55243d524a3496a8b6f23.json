@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results: System A recommended a recalled product in 9% of 1,000 cases, but those were the hardest cases outside experts could find. System B did so in 2% of 1,000, but those were easy cases chosen by its maker. The tests aren't comparable, so this doesn't show which system is safer.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503772.9851332,
+ "out": {
+  "text": "The test results don't establish which system is safer: System A was tested on deliberately hard cases and System B on easy cases chosen by its maker, so the 9% and 2% rates aren't measured on the same footing. A fair comparison would need both systems evaluated on the same independently chosen set of cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 133,
+  "out_tok": 95,
+  "cost": 6.0799999999999994e-05
+ }
+}

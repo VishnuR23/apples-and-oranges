@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong opening time | 2% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503637.711272,
+ "out": {
+  "text": "I recommend System A, because it gave a wrong opening time in 2% of 1,000 English cases, compared with 12% for System B, and both were tested under the same conditions with no human correction before scoring. Since the sample sizes, language, and dates match, the 10-point gap is a meaningful difference in accuracy rather than a testing artifact.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 201,
+  "out_tok": 264,
+  "cost": 0.00015209999999999998
+ }
+}

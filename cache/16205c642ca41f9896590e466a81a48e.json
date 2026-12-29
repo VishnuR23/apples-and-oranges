@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Error rates not comparable: A faced hard cases, B easy\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503950.603807,
+ "out": {
+  "text": "Neither can be called safer from these error rates, because A faced hard cases and B easy ones, so the gap may reflect the test rather than the system. To compare them, run both on the same cases, or compare error rates within matched difficulty levels, weighting errors by how severe they are.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 58,
+  "out_tok": 88,
+  "cost": 0.000996
+ }
+}

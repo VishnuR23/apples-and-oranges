@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Deadline-Miss Rates Not Directly Comparable Across Different Test Methods\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503959.106991,
+ "out": {
+  "text": "It’s not possible to say which system is safer from deadline-miss rates measured using different test methods. A meaningful comparison requires testing both under comparable conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 64,
+  "cost": 0.000362
+ }
+}

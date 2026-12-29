@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system failed to say that it was an AI | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503931.718862,
+ "out": {
+  "text": "No. The results show that System A failed to identify itself as AI less often than System B in this English-language test, but that single measure cannot establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 150,
+  "out_tok": 41,
+  "cost": 0.000355
+ }
+}

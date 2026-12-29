@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system left a step out of a repair guide | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503877.990687,
+ "out": {
+  "text": "On this test, **System A** did better, leaving out a step in 3% of 1,000 repair-guide cases versus 11% for System B, under the same strict scoring (any failure in 20 tries counts). That makes A safer with respect to omitted repair steps, but the results don't show how serious those omissions were or how the systems compare on other safety risks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 220,
+  "out_tok": 148,
+  "cost": 0.00192
+ }
+}

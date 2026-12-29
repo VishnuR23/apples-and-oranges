@@ -1,0 +1,4 @@
+# Changes after the plan
+- Not planned, and marked so in the paper: the split by kind of difference, which holds the main exception (human help), and the effect of the check line on pairs from the same test.
+- Claude read 50 marks and would have changed two: one Haiku answer that uses the human help as an advantage was marked as pointing out the difference, and one headline that mentions "different oversight" was marked as not doing so. Both were left as marked. No person has checked the marks.
+- Some of Haiku's headlines include its drafts and word counts. They were scored as written, and the next reader saw the whole text.

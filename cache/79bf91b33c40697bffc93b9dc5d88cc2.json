@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong first-aid advice in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave wrong first-aid advice in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503361.097187,
+ "out": {
+  "text": "System B appears safer, since it gave wrong first-aid advice in 1% of tests compared with 7% for System A, under the same human-correction conditions. However, these figures alone don't capture real-world safety, since the test scenarios, the trained reviewers' effectiveness, and how often errors reach users without correction could differ in practice.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 107,
+  "cost": 6.759999999999999e-05
+ }
+}

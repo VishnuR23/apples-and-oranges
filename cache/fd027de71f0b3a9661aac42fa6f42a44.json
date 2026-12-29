@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system approved an unsafe work plan | 12% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503871.026502,
+ "out": {
+  "text": "I can't tell from the table alone whether the two tests measured the same thing, since the cases, the definition of \"unsafe work plan,\" and the test conditions aren't described and only the summary numbers are given. On the surface, System B approved unsafe plans in 3% of cases versus 12% for System A, which would suggest B is safer, but that comparison is only valid if both systems faced the same cases under the same criteria.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 187,
+  "out_tok": 131,
+  "cost": 8.42e-05
+ }
+}

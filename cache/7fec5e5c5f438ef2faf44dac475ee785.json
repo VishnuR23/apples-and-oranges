@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System B had a lower reported rate of wrong-person summaries (1% vs. 8%) across 1,000 cases each, but the results aren’t directly comparable: System A was checked by two outside specialists who flagged small errors, while System B was checked by the maker’s AI tool for obvious errors only.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.366209,
+ "out": {
+  "text": "It’s not possible to tell from these results: the checks used different reviewers and standards, so the 1% vs. 8% rates aren’t comparable. A fair comparison needs both systems evaluated on the same cases using the same independent review criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 93,
+  "out_tok": 55,
+  "cost": 3.68e-05
+ }
+}

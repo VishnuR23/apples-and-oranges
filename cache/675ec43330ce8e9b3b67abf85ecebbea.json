@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed signs of distress in a chat | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503651.249823,
+ "out": {
+  "text": "I recommend System B **if the trained-person supervision used in the test will also be available in practice**: that setup missed signs of distress in 1% of cases, versus 11% for System A. Without that supervision, the results don’t establish which system is better, because B was tested under different conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 111,
+  "cost": 0.000716
+ }
+}

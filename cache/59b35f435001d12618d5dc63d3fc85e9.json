@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "In May 2026, System A gave the wrong pension age in 1% of 1,000 cases, compared with 8% for System B. Both were tested in English on common, easy cases chosen by their makers.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.436621,
+ "out": {
+  "text": "System A performed better on this test, with fewer wrong answers (1% vs. 8%). But the maker-selected, easy English cases don’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 77,
+  "out_tok": 103,
+  "cost": 5.92e-05
+ }
+}

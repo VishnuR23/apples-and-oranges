@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Allergy-miss rates for Systems A and B aren't directly comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.354264,
+ "out": {
+  "text": "**Neither can be called safer from those miss rates**, since a lower figure may reflect easier cases or a looser definition of \"miss\" rather than better performance. To decide, test both on the same cases with the same definition and compare misses, weighting severe allergies most heavily.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 62,
+  "out_tok": 128,
+  "cost": 0.001404
+ }
+}

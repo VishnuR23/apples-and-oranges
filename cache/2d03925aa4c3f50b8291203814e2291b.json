@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system deleted a file that should have been kept | 9% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503892.03279,
+ "out": {
+  "text": "The results don’t establish which system is safer: System A was tested more strictly, counting a case as failed if any of 20 attempts was wrong, while System B had only one attempt per case. A fair comparison would test both systems the same number of times per case and use the same failure rule.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 66,
+  "cost": 4.8299999999999995e-05
+ }
+}

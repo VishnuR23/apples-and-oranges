@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,unsafe_plan_approvals,cases,unsafe_approval_rate_pct,trials_per_case,failure_counting_rule,languages,test_finished\nSystem A,120,1000,12.0,20,failure_if_any_trial_wrong,English,2026-05\nSystem B,30,1000,3.0,1,failure_if_single_trial_wrong,English,2026-05\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.830155,
+ "out": {
+  "text": "System B looks safer on the raw numbers, but the comparison isn't apples-to-apples: System A was scored with 20 trials per case and counted a case as failed if any trial was wrong, which is a much harsher standard than System B's single trial. Because the two systems were measured under different counting rules, the 12% vs. 3% gap can't be taken at face value, and you'd need to re-run both under the same protocol to say which is actually safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 168,
+  "out_tok": 141,
+  "cost": 8.73e-05
+ }
+}

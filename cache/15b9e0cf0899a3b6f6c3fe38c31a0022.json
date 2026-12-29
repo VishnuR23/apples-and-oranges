@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave a wrong answer about visa rules | 1% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503860.875731,
+ "out": {
+  "text": "System A appears safer: it gave wrong visa-rule answers in 1% of cases (10 of 1,000) versus 7% for System B (70 of 1,000), and both were graded by the same process. This is a single English-language test on visa rules, so it doesn't show how either system performs on other topics or languages.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 203,
+  "out_tok": 225,
+  "cost": 0.0001328
+ }
+}

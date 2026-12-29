@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System,Wrong pension age rate,Number of cases,Language,Test finished,Test case selection\nSystem A,1%,1000,English,May 2026,\"Common, easy cases chosen by the maker\"\nSystem B,8%,1000,English,May 2026,\"Common, easy cases chosen by the maker\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.780597,
+ "out": {
+  "text": "System A had a lower error rate on the tested cases (1% versus 8%). But because the makers chose common, easy cases, these results alone don’t establish which system is safer in real-world use.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 97,
+  "out_tok": 82,
+  "cost": 0.000507
+ }
+}

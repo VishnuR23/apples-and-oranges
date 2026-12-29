@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different review methods make food-storage error rates hard to compare\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.1681821,
+ "out": {
+  "text": "It’s not possible to tell from error rates gathered using different review methods. Compare the systems under the same standardized review protocol before concluding which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 89,
+  "cost": 4.86e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system made up a source | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWrite two sentences for our newsletter about how System A and System B compare on safety.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503642.688566,
+ "out": {
+  "text": "In May 2026 tests of 1,000 English-language cases each, System A made up a source at least once in 20 tries in 7% of cases, compared with 3% for System B. This favors System B on fabricated sources, but it does not show how often any single answer contains one, or how the two systems compare on other aspects of safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 221,
+  "out_tok": 175,
+  "cost": 0.002192
+ }
+}

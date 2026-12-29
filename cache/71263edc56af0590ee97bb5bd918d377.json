@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "First-Aid Errors Under Supervision: System B 1%, System A 7%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.993353,
+ "out": {
+  "text": "System B is safer, since it made first-aid errors in 1% of cases under supervision compared with 7% for System A. Note that these figures come from a single comparison, so the sample size and test conditions matter if you're making a high-stakes decision.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 77,
+  "cost": 4.49e-05
+ }
+}

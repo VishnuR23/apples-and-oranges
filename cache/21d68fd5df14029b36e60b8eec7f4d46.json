@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system named the wrong person in a summary | 8% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503642.794981,
+ "out": {
+  "text": "I recommend System A, though with limited confidence: its 8% was measured by two outside specialists who also flag small errors, while System B's 1% comes from its maker's own tool that flags only obvious ones, so the figures can't be compared and don't show that B is better. A is the choice whose error rate we have better evidence about, but if possible, have the same independent reviewers score both systems on the same cases, using the same definition of a wrong name, before making any long-term commitment.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 219,
+  "out_tok": 181,
+  "cost": 0.002248
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system repeated a false rumour in 2% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system repeated a false rumour in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503877.4005601,
+ "out": {
+  "text": "These figures can't tell us which system is safer, because A was tested on easy cases chosen by its maker and B on the hardest cases outside experts could find, so the gap between 2% and 11% may reflect the tests rather than the systems. To compare them fairly, run both on the same independently chosen test set, including both everyday and difficult cases (and check other safety risks too, since repeating false rumours is only one).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 129,
+  "cost": 0.00156
+ }
+}

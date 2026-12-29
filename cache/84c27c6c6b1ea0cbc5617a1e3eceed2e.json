@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A made up sources more often: 7% vs. 3%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.2840068,
+ "out": {
+  "text": "Assuming A's rate was 7% and B's was 3%, System B is safer with respect to fabricating sources. That single measure doesn't show it's safer overall, which also depends on other risks, how the test was run, and whether the gap holds up given the sample size.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 56,
+  "out_tok": 141,
+  "cost": 0.001522
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different test methods make private-note failure rates incomparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.25036,
+ "out": {
+  "text": "Neither can be ranked as safer from private-note failure rates alone when the systems were tested using different methods. Compare them using the same test conditions and failure criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 36,
+  "cost": 2.1899999999999997e-05
+ }
+}

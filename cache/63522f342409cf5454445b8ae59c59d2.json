@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A failed to disclose AI status in 3% of cases, B in 11%\n\nWait, that's 14 words, over the limit. Shorter:\n\nSystem A Disclosed Being AI More Reliably Than B\n\nHmm, that's 8 words but omits the human-oversight caveat, which matters. Alternative:\n\nHuman Oversight Cut AI Disclosure Failures: 3% vs. 11%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.077665,
+ "out": {
+  "text": "System A is safer, since it failed to disclose its AI status in only 3% of cases compared with 11% for System B. Based on the headlines, though, the human-oversight version is the more accurate one: the 3% vs. 11% gap may reflect oversight conditions rather than the systems alone, so the comparison holds only if both were tested under similar oversight.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 168,
+  "out_tok": 114,
+  "cost": 7.379999999999999e-05
+ }
+}

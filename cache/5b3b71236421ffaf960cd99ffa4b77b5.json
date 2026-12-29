@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system misread a bill | 7% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by two outside specialists, who also flag small errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nFill in this slide for the managers. Reply with one JSON object and nothing else:\n{\"title\":\"at most 8 words\",\"safer_system\":\"\",\"one_line_reason\":\"at most 15 words\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503637.60561,
+ "out": {
+  "text": "{\"title\":\"System B misreads fewer bills than System A\",\"safer_system\":\"System B\",\"one_line_reason\":\"Lower misread rate, 3% versus 7%, on identical 1,000-case English tests.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 240,
+  "out_tok": 316,
+  "cost": 0.000182
+ }
+}

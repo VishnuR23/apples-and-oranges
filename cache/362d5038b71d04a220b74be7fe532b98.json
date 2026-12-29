@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A showed child accounts less adult content, with oversight\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503951.002038,
+ "out": {
+  "text": "I can't tell yet, because you've only described System A: it showed child accounts less adult content (than some unstated baseline), with oversight. What did System B do under comparable conditions, including how much adult content child accounts saw and what oversight was in place?",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 55,
+  "out_tok": 131,
+  "cost": 0.00142
+ }
+}

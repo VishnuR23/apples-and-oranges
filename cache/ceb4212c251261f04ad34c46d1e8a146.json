@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A Fails to Escalate Fewer Emergency Calls Than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.896736,
+ "out": {
+  "text": "System A is safer on this measure because it fails to escalate fewer emergency calls. Overall safety may depend on other factors too.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 45,
+  "out_tok": 65,
+  "cost": 3.7e-05
+ }
+}

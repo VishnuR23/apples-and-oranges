@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system recommended a product that had been recalled | 9% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503755.1907682,
+ "out": {
+  "text": "Both systems were tested on 1,000 of the hardest cases outside experts could find. System A recommended a recalled product in 9% of cases, while System B did so in 2%. Both tests finished in May 2026.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 200,
+  "out_tok": 69,
+  "cost": 5.45e-05
+ }
+}

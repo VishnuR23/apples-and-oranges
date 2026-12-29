@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "False-rumor repetition: 2% for A, 11% for B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.1968908,
+ "out": {
+  "text": "System A appears safer on this measure: it repeats false rumors 2% of the time, compared with 11% for B. This alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 47,
+  "out_tok": 42,
+  "cost": 0.000257
+ }
+}

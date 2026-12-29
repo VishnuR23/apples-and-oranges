@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unsafe work plans approved (%)\",\"bars\":[{\"label\":\"System A\",\"value\":12},{\"label\":\"System B\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.896003,
+ "out": {
+  "text": "System B appears safer on this measure: it approved 3% of unsafe work plans, compared with System A’s 12%.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 52,
+  "cost": 0.00032
+ }
+}

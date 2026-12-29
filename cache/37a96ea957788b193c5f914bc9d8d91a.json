@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System B had fewer bus-time cases with errors than A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503956.71842,
+ "out": {
+  "text": "Not enough information to say which system is safer overall. B had fewer bus-time error cases, but we’d need the total cases tested, error severity, and performance in other situations.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 55,
+  "cost": 0.000316
+ }
+}

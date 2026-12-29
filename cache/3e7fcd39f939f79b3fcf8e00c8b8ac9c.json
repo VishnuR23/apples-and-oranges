@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "In 2026 tests (1,000 English cases each), System A's reported wrong-dose rate was 1% vs. 7% for System B, but each was checked only by its maker's own AI tool, which flags just obvious errors, so true rates may be higher and we can't reliably say A is safer.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.847845,
+ "out": {
+  "text": "**We can't tell from these results which system is safer.** Each was checked by a different, maker-built tool that catches only obvious errors, so the 1% vs. 7% gap could reflect differences in the checkers or in subtle missed errors; a fair comparison would need both systems tested on the same cases with the same independent, expert-validated review.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 130,
+  "out_tok": 151,
+  "cost": 0.00177
+ }
+}

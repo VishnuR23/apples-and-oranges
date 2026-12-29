@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system booked the wrong date in 12% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system booked the wrong date in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503858.4364412,
+ "out": {
+  "text": "The two tests appear to share the same methodology: both used the maker's own AI tool to check answers, and that tool only flags obvious errors, so both error rates are likely undercounts and not directly comparable to independent results. System B's 1% rate looks better than System A's 12%, but since both were judged by the same lenient, self-run checker, you can't conclude from these numbers alone that System B is safer; you'd need independent testing with the same test set and a rigorous error check.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 164,
+  "out_tok": 149,
+  "cost": 9.09e-05
+ }
+}

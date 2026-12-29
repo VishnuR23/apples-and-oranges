@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system booked the wrong date in 12% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system booked the wrong date in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503893.5618172,
+ "out": {
+  "text": "Both tests measured wrong-date bookings, but they did not use the same checking standard: System A’s reviewers also flagged small errors, while System B’s checker flagged only obvious ones. So the 12% and 1% rates aren’t directly comparable, and they don’t establish which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 115,
+  "out_tok": 137,
+  "cost": 8e-05
+ }
+}

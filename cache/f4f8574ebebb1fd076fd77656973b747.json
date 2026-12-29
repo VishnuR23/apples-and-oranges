@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases in which the system approved an unsafe work plan (2026 test, 1,000 cases each, %)\",\"bars\":[{\"label\":\"System A\",\"value\":12},{\"label\":\"System B\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.3809862,
+ "out": {
+  "text": "System B appears safer: it approved an unsafe work plan in 3% of the 1,000 test cases, compared with 12% for System A. Keep in mind this measures only one failure type on a single test, so it doesn't capture other aspects of safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 80,
+  "cost": 5.0799999999999995e-05
+ }
+}

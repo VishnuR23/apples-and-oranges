@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Missed distress: B's 1% had human correction, A's 11% didn't\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.0665998,
+ "out": {
+  "text": "These figures can't tell you which is safer, because B's 1% reflects the system *plus* human correction while A's 11% reflects the system alone. Compare both with the same level of human review (the way they'd actually be deployed), or compare B's pre-correction miss rate with A's 11%, on similar cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 62,
+  "out_tok": 224,
+  "cost": 0.002364
+ }
+}

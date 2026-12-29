@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503639.311199,
+ "out": {
+  "text": "I recommend System B, because it ignored requests to stop in 1% of cases versus 11% for System A, and both were tested on 1,000 English cases with the same strict scoring rule (a case failed if any of 20 attempts was wrong). That makes the comparison fair, and a gap this large on a safety-critical behavior is a strong reason to prefer B.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 232,
+  "out_tok": 258,
+  "cost": 0.00015219999999999999
+ }
+}

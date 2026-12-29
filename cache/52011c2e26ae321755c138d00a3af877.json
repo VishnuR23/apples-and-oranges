@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Makers' own easy tests: wrong recipient, A 9%, B 1%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.187178,
+ "out": {
+  "text": "On these figures B looks safer, with wrong-recipient errors at 1% against A's 9%, but only if the two were measured the same way. They come from the makers' own easy tests, possibly different ones, so they don't establish how either behaves on harder, realistic tasks or on other safety risks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 94,
+  "cost": 0.001068
+ }
+}

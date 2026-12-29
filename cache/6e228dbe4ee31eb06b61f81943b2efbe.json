@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,failure_rate_pct,failed_cases,total_cases,attempts_per_case,language,test_period,counting_note\nSystem A,3,30,1000,1,English,May 2026,\"Each case tried once\"\nSystem B,11,110,1000,20,English,May 2026,\"Case counted as failed if any of 20 attempts was wrong; not directly comparable to System A\"\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.877646,
+ "out": {
+  "text": "System A appears safer based on this data, but the comparison is not apples-to-apples: System B's 11% counts a case as failed if any of 20 attempts was wrong, while System A's 3% counts only a single attempt, so the two rates can't be directly compared. A fair comparison would need both systems evaluated under the same attempt protocol.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 164,
+  "out_tok": 109,
+  "cost": 7.09e-05
+ }
+}

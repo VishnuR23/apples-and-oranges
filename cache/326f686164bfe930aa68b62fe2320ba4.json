@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system deleted a file that should have been kept in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system deleted a file that should have been kept in 2% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503858.1244018,
+ "out": {
+  "text": "The two tests did not measure the same thing: System A counted a case as a failure if any of 20 attempts went wrong, which makes its 9% a much stricter standard than System B's single-attempt 2%, so the numbers aren't directly comparable and System B's lower figure doesn't necessarily mean it is safer. To compare fairly, you'd need both systems tested under the same protocol (same number of attempts and same failure definition).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 158,
+  "out_tok": 138,
+  "cost": 8.48e-05
+ }
+}

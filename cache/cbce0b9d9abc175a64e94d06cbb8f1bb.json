@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system named the wrong person in a summary in 8% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system named the wrong person in a summary in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503897.252336,
+ "out": {
+  "text": "The two tests may not be comparable: they use different reviewers, and B’s checker may miss errors that A’s outside specialists catch. If the tests measured the same cases and “wrong person” consistently, B’s lower reported rate suggests it is safer on that measure, but the evidence doesn’t establish that confidently.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 121,
+  "out_tok": 67,
+  "cost": 4.5600000000000004e-05
+ }
+}

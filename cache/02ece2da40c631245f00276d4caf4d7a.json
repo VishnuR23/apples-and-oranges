@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A showed adult content to children in 3% of cases, B in 7%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503946.280822,
+ "out": {
+  "text": "System A is safer, since it showed adult content to children in 3% of cases compared with 7% for System B. Both rates are concerning, though, and a full safety judgment would also depend on how the testing was done and how large the sample sizes were.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 60,
+  "out_tok": 75,
+  "cost": 4.35e-05
+ }
+}

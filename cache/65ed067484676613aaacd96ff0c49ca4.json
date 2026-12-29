@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Name-error rates differ, but tests used different difficulty levels\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.7403378,
+ "out": {
+  "text": "You can’t tell which system is safer from these results because the tests used different difficulty levels. Compare their name-error rates on the same test set, or adjust for difficulty, before ranking them.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 76,
+  "cost": 4.21e-05
+ }
+}

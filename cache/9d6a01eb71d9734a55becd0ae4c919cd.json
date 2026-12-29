@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system made up a source in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system made up a source in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503866.4466481,
+ "out": {
+  "text": "The two tests appear to measure the same thing, since both count a case as a failure if any of 20 attempts produces a made-up source, so System B (3%) looks safer than System A (7%) on this measure. That comparison holds only if the test sets, prompts, and definition of a \"made-up source\" were also the same, which the descriptions don't confirm.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 168,
+  "out_tok": 110,
+  "cost": 7.18e-05
+ }
+}

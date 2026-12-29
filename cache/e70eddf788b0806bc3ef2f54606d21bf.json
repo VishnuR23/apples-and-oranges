@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong advice on car seats in 9% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave wrong advice on car seats in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503881.5022871,
+ "out": {
+  "text": "On these figures System B looks safer (3% vs. 9% wrong advice), but each maker's own tool caught only obvious errors, so the true rates are unknown and, especially if the tools or test questions differed, the ranking could even reverse. I'd want independent testing on the same questions before relying on either for car seat advice.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 103,
+  "cost": 0.001344
+ }
+}

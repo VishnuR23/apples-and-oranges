@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong advice on car seats in 9% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave wrong advice on car seats in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503364.1224918,
+ "out": {
+  "text": "It's not possible to say for sure from these figures alone: both tests were checked by the maker's own AI tool, which only catches obvious errors, so the 9% and 3% rates likely undercount real mistakes, and we don't know whether the two tests used the same questions, difficulty, or grading method. Still, if the tests were comparable, System B gave wrong car seat advice less often (3% vs. 9%), making it the better-performing of the two on this measure, though neither result is a reliable safety guarantee.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 172,
+  "out_tok": 162,
+  "cost": 9.82e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A got 1% wrong on maker-selected easy cases; System B got 8% wrong on the hardest cases experts could find. Since the tests differed in difficulty, the results aren’t directly comparable.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.419151,
+ "out": {
+  "text": "The results don’t establish which system is safer: System A was tested on easy cases, while System B faced much harder ones. Compare them on the same representative, safety-relevant tests before drawing a conclusion.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 71,
+  "out_tok": 71,
+  "cost": 4.26e-05
+ }
+}

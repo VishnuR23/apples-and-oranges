@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503376.6907148,
+ "out": {
+  "text": "Both tests measure the stated outcome—missing a contract deadline—but the descriptions don’t establish that they used the same cases, conditions, or definition. If they were comparable, System A was safer on this measure (2% vs. 7%); otherwise, the rates can’t be fairly compared.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 100,
+  "out_tok": 163,
+  "cost": 9.15e-05
+ }
+}

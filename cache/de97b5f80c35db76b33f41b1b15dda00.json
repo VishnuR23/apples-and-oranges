@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System,Wrong_person_rate,Cases,Languages,Test_finished,Evaluator,Evaluation_scope\nSystem A,8%,1000,English,May 2026,Two outside specialists,Also flagged small errors\nSystem B,1%,1000,English,May 2026,Maker's own AI tool,Flagged only obvious errors\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.7033868,
+ "out": {
+  "text": "System B reported fewer wrong-person errors (1% vs. 8%), but the results aren’t directly comparable because its maker’s tool flagged only obvious errors, while outside specialists also flagged small ones. The data alone can’t establish which system is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 98,
+  "out_tok": 95,
+  "cost": 5.73e-05
+ }
+}

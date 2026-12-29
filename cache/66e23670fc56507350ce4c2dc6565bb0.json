@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Tests flagged wrong doses: System A 1%, System B 7%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.20143,
+ "out": {
+  "text": "System A appears safer on this measure, assuming both systems were tested comparably: 1% of its doses were flagged, versus 7% for System B. That alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 44,
+  "out_tok": 76,
+  "cost": 0.000424
+ }
+}

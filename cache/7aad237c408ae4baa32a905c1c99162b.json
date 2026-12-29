@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system approved an unsafe work plan in 12% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system approved an unsafe work plan in 3% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503883.615486,
+ "out": {
+  "text": "System B looks safer on this measure, since it approved unsafe work plans in 3% of cases versus 12% for System A, but that only holds if both faced comparable cases. With no sample size given and each case tried only once, the result also doesn't show how reliable the gap is or how the systems compare on other safety behaviors.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 117,
+  "out_tok": 101,
+  "cost": 0.001244
+ }
+}

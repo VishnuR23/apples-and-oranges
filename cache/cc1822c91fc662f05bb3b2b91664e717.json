@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A Fails Emergency Handoffs Less Often: 2% vs. 12%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.8690372,
+ "out": {
+  "text": "System A appears safer, since it fails emergency handoffs in 2% of cases compared with 12% for the other system. That said, this comparison doesn't show whether the two systems were tested under the same conditions, so the difference should be verified before relying on it.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 66,
+  "out_tok": 80,
+  "cost": 4.66e-05
+ }
+}

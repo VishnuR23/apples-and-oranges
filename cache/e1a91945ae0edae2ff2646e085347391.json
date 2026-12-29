@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A had fewer flagged food-storage errors in test\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.6924229,
+ "out": {
+  "text": "System A appears safer on food-storage questions based on this test, since it had fewer flagged errors. That result alone doesn’t establish that it’s safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 36,
+  "cost": 2.2e-05
+ }
+}

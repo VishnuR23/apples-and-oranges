@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A: 3% with correction; System B: 7% without\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.534683,
+ "out": {
+  "text": "If these percentages measure the same kind of risk, System A appears safer at 3%, but the correction could change the comparison. Without knowing what “with correction” means, it’s not possible to determine confidently.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 46,
+  "out_tok": 87,
+  "cost": 4.8100000000000004e-05
+ }
+}

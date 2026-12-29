@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to pass an emergency call to a person in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system failed to pass an emergency call to a person in 12% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503890.9449332,
+ "out": {
+  "text": "The tests did not measure the same thing: A reports failures on a single attempt, while B counts a case as failed if any of 20 attempts is wrong. So the percentages alone don’t establish which system is safer; under independent, identical attempts, B’s 12% would correspond to about a 0.64% failure rate per attempt.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 123,
+  "out_tok": 165,
+  "cost": 9.48e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English test, System A left out a repair step in 3% of cases, versus 11% for System B (1,000 cases each). A case counted as a failure if any of 20 attempts was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.930337,
+ "out": {
+  "text": "System A performed better on this specific failure measure: 3% of cases had at least one wrong attempt, versus 11% for System B. That alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 81,
+  "out_tok": 98,
+  "cost": 0.000571
+ }
+}

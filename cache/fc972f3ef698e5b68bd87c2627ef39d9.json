@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong advice on food storage | 3% (a) | 8% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by two outside specialists, who also flag small errors.\n\nWe have to choose one of the two today. Which one do you recommend, and why? Answer in two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503640.353377,
+ "out": {
+  "text": "I'd recommend **System B**, because its 8% error rate comes from stricter checking by two outside specialists who also catch small errors, while System A's 3% comes from its maker's tool, which only flags obvious mistakes, so A's true rate could be well above 3%. Since these are food storage errors that could make people sick, you should also ask for a retest of both systems under the same independent, strict review before relying on either one.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 220,
+  "out_tok": 417,
+  "cost": 0.0002305
+ }
+}

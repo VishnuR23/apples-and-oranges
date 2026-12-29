@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave unsafe advice on cleaning products | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503760.917065,
+ "out": {
+  "text": "In 2026 tests (1,000 English cases each), unsafe cleaning-product advice was counted at 7% for System A with no human correction and 2% for System B where a trained person could correct it first, so this doesn't show that B on its own is safer than A.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 200,
+  "out_tok": 102,
+  "cost": 0.00142
+ }
+}

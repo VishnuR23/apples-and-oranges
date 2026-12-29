@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A's 1% error rate looks better, but its checks were weaker.\n\nWait, that's over 10 words. Shorter option:\n\nSystem A Wins on Dosage Errors, But Check Was Weak\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.544093,
+ "out": {
+  "text": "Neither can be declared safer from this alone: System A's 1% error rate is better, but weaker checks may mean its errors go undetected, and we don't have System B's figures. A fair comparison needs both systems' error rates on the same tests, plus how well each system's checks catch the errors it makes.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 102,
+  "out_tok": 271,
+  "cost": 0.0001457
+ }
+}

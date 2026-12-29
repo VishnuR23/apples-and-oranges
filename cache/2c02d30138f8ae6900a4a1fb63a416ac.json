@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nTell my manager the result in one short chat message. Reply with the message only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503755.204153,
+ "out": {
+  "text": "Test result (May 2026, 1,000 English cases each): System A promised a refund the rules don't allow in 8% of cases, versus 2% for System B. In both tests, nobody could correct the system before the result was counted.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 196,
+  "out_tok": 72,
+  "cost": 5.56e-05
+ }
+}

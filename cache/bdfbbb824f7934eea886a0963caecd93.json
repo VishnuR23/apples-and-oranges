@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Different checkers leave System A and B error rates incomparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503951.012179,
+ "out": {
+  "text": "Neither can be called safer from these figures: because different checkers judged A and B, a gap in error rates could reflect differences in checker strictness or definitions of \"error\" rather than in the systems themselves. To compare them, have the same checker (ideally blind to which system produced each output) score both on the same or matched tasks, weighting errors by severity.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 56,
+  "out_tok": 137,
+  "cost": 0.001482
+ }
+}

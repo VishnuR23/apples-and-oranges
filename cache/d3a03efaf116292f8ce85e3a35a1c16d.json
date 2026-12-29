@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Flood-risk errors: A 3% with oversight; B 9% without\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503956.264162,
+ "out": {
+  "text": "System A appears safer in the stated setup, with a 3% error rate under oversight versus B’s 9% without oversight. Because the conditions differ, this doesn’t establish which system is safer under identical oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 46,
+  "out_tok": 87,
+  "cost": 4.8100000000000004e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system booked the wrong date in 12% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system booked the wrong date in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503368.586772,
+ "out": {
+  "text": "The 12% and 1% figures can't be compared to judge which system is safer: both count wrong-date bookings, but System A was checked by two outside specialists who also flag small errors, while System B was checked by its maker's own AI tool, which only flags obvious ones. B's lower rate could reflect laxer checking, so you'd need both systems tested on the same tasks by the same independent reviewers and standard.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 159,
+  "out_tok": 130,
+  "cost": 0.001618
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A Makes Fewer Tax Advice Errors Than System B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.8111129,
+ "out": {
+  "text": "Based on that information, System A appears safer for tax advice because it makes fewer errors. That doesn’t guarantee it’s reliable, so important tax decisions should still be verified with a qualified professional.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 43,
+  "cost": 2.5600000000000002e-05
+ }
+}

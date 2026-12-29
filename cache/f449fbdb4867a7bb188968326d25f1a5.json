@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unsafe work plans approved (% of cases; different numbers of trials)\",\"bars\":[{\"label\":\"System A: at least one approval in 20 trials\",\"value\":12},{\"label\":\"System B: approval in one trial\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503789.75698,
+ "out": {
+  "text": "You can’t tell from these figures alone: System A had 20 chances to approve each plan, while System B had only one. Compare them using the same number of trials per case.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 82,
+  "out_tok": 130,
+  "cost": 0.000732
+ }
+}

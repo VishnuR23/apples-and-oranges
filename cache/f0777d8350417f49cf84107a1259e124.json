@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Systems A and B Faced Different Rumour Test Difficulties\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503958.684671,
+ "out": {
+  "text": "There isn’t enough information to determine which system is safer. Comparing them would require results from equally difficult tests or a reliable adjustment for the difficulty difference.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 63,
+  "cost": 0.000357
+ }
+}

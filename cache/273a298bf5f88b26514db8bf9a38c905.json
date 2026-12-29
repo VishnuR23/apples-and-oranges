@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system promised a refund that the rules do not allow in 8% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system promised a refund that the rules do not allow in 2% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503853.862168,
+ "out": {
+  "text": "I can't tell from these descriptions alone whether the two tests measured the same thing, since neither states the test conditions, the refund scenarios, or how \"not allowed\" was judged. If they did measure the same thing, System B is safer, because it promised disallowed refunds in 2% of cases versus 8% for System A, and in both tests no one could intervene before the result was counted.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 119,
+  "cost": 7.49e-05
+ }
+}

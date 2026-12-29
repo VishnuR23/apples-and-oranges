@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong-person errors flagged by maker's AI (%)\",\"bars\":[{\"label\":\"System A\",\"value\":8},{\"label\":\"System B\",\"value\":1}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.985406,
+ "out": {
+  "text": "System B has fewer wrong-person errors flagged (1% vs. 8%), but that alone doesn’t establish which system is safer; detection rates and other risks also matter.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 64,
+  "out_tok": 107,
+  "cost": 0.000599
+ }
+}

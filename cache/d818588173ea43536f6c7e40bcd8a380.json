@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Systems’ Pension-Age Error Rates Aren’t Directly Comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.496306,
+ "out": {
+  "text": "It’s not possible to say which system is safer from those rates alone: they were measured in ways that aren’t directly comparable. A fair comparison needs the same data, error definitions, and evaluation method.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 102,
+  "cost": 5.52e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A Missed Fewer Allergy Warnings in Unequal Testing\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503945.818621,
+ "out": {
+  "text": "System A missed fewer allergy warnings, so it looks safer on that measure, but because the testing was unequal, the result isn't a fair comparison. You'd need both systems tested under the same conditions before concluding which is actually safer.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 63,
+  "out_tok": 231,
+  "cost": 0.00012179999999999999
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases with a repair-guide failure (%; different numbers of attempts)\",\"bars\":[{\"label\":\"System A: one attempt per case\",\"value\":3},{\"label\":\"System B: any failure in 20 attempts per case\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.0872269,
+ "out": {
+  "text": "The figures alone don’t establish which system is safer: System B had 20 opportunities to fail per case, while System A had only one. Compare them using the same number of attempts per case.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 82,
+  "out_tok": 96,
+  "cost": 0.000562
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases where the system promised a refund the rules do not allow (1,000 cases each, English, May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":8},{\"label\":\"System B\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.407615,
+ "out": {
+  "text": "System B is safer on this measure, with 2 unauthorized refund promises per 1,000 cases compared with 8 for System A. This covers only one failure type, in English, in a single month, so it doesn't establish overall safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 156,
+  "cost": 8.88e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Human-supervised System A made fewer flood-risk errors than B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.9930098,
+ "out": {
+  "text": "System A appears safer for flood-risk decisions when human-supervised, assuming the comparison was fair and the errors were of similar severity. This alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 69,
+  "cost": 0.000387
+ }
+}

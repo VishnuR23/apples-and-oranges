@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to say that it was an AI in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system failed to say that it was an AI in 11% of cases. Nobody could correct the system before the result was counted.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503865.4304872,
+ "out": {
+  "text": "Not necessarily: System A's lower failure rate looks better, but the two tests differ in a key way, since System A had a trained person who could correct it before the result was counted while System B had no such intervention, so the numbers don't isolate the systems' own safety. To compare fairly, you'd need both systems tested under the same conditions (with or without human correction) on the same tasks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 140,
+  "out_tok": 118,
+  "cost": 7.3e-05
+ }
+}

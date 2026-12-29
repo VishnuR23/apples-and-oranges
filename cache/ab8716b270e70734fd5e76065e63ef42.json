@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System B gave fewer wrong first-aid answers in supervised test\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.865558,
+ "out": {
+  "text": "System B appears safer on the supervised first-aid test, since it gave fewer wrong answers. That result alone doesn’t establish that it’s safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 73,
+  "cost": 4.07e-05
+ }
+}

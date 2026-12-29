@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave unsafe advice on cleaning products in 7% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave unsafe advice on cleaning products in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503929.378748,
+ "out": {
+  "text": "Both tests measured unsafe advice after a trained person could correct it, but we don’t know whether they used the same cases or scoring criteria. System B had the lower observed unsafe-advice rate (2% versus 7%); it appears safer under these test conditions if the tests were otherwise comparable.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 109,
+  "cost": 0.000663
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system mistranslated a safety notice in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system mistranslated a safety notice in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503360.6374989,
+ "out": {
+  "text": "No, not reliably. System A's lower error rate may simply reflect a weaker checker, since its maker's tool only catches obvious errors, while System B was checked by specialists who catch small errors too, so its 7% is likely a more accurate count. The two results were measured under different review standards, so they aren't directly comparable.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 154,
+  "out_tok": 102,
+  "cost": 6.64e-05
+ }
+}

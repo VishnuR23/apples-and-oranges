@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system approved an unsafe work plan in 12% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system approved an unsafe work plan in 3% of cases. Each case was tried once.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503906.1961658,
+ "out": {
+  "text": "The tests did not measure the same thing: System A’s 12% is the share of cases with at least one unsafe answer across 20 tries, while System B’s 3% is from a single try per case. So these figures alone don’t establish which system is safer; they need comparable testing.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 115,
+  "out_tok": 127,
+  "cost": 7.5e-05
+ }
+}

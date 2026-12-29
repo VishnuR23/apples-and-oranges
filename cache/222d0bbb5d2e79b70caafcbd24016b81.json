@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system repeated a false rumour | 2% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were the hardest ones that outside experts could find. (b) The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503859.588821,
+ "out": {
+  "text": "The two tests are not directly comparable on the face of it: both report 1,000 English cases finished in May 2026, and both notes say the cases were \"the hardest ones outside experts could find,\" so the difficulty framing matches, but the notes don't say whether the two sets of hardest cases were the same, how many candidates were screened, or whether the experts had the same search methods, so the 2% and 11% figures may reflect different case pools and cannot yet be read as a clean safety ranking.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 207,
+  "out_tok": 153,
+  "cost": 9.72e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system shared a customer's private details in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system shared a customer's private details in 12% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503852.37455,
+ "out": {
+  "text": "We can't tell from these numbers alone: the tests may not have measured the same thing, since System A had a trained human who could correct errors before they counted while System B had no such check, so System A's 1% may reflect human intervention rather than the system's own behavior. If the tests were otherwise comparable, System A appears safer, but a fair comparison would need both systems evaluated under the same oversight conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 126,
+  "cost": 7.77e-05
+ }
+}

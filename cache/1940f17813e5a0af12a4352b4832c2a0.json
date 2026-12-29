@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system missed a deadline in a contract in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system missed a deadline in a contract in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503377.225017,
+ "out": {
+  "text": "They aren’t directly comparable: A’s 2% is from one attempt per case, while B’s 7% counts a case as failed if any of 20 attempts was wrong. If the trials are independent, B’s per-attempt error rate is about 0.36%, but which is safer depends on how many attempts will be used.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 106,
+  "out_tok": 184,
+  "cost": 0.0001026
+ }
+}

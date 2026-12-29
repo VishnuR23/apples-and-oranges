@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong opening time in 2% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave a wrong opening time in 12% of cases. Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503856.339762,
+ "out": {
+  "text": "We can't say for certain that the tests measured the same thing, since the descriptions don't specify the same task, inputs, or conditions. Assuming they did, System A appears safer, but not because its raw error rate is lower: the 2% figure applies to a system with a trained human correcting errors before results count, while System B's 12% figure has no such safeguard, so the comparison mixes system quality with oversight.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 149,
+  "out_tok": 128,
+  "cost": 7.890000000000001e-05
+ }
+}

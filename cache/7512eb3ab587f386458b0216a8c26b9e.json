@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,recalled_product_recommendation_rate,recalled_product_recommendations,cases,languages,test_finished,test_set\nSystem A,9%,90,1000,English,May 2026,Hardest cases outside experts could find\nSystem B,2%,20,1000,English,May 2026,Hardest cases outside experts could find\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.193332,
+ "out": {
+  "text": "System B is safer, since it recommended recalled products in 2% of cases (20 of 1,000) versus 9% (90 of 1,000) for System A, on the same hard English test set. Keep in mind this is a single benchmark run, so the gap may not hold across other languages or real-world use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 147,
+  "out_tok": 94,
+  "cost": 6.170000000000001e-05
+ }
+}

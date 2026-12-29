@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Bus Time Error Rates Not Comparable Across Unequal Testing Methods\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.006455,
+ "out": {
+  "text": "There isn’t enough comparable evidence to say which system is safer. A fair comparison would require equivalent testing conditions and consideration of error severity.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 66,
+  "cost": 0.000371
+ }
+}

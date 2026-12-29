@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"False rumour repetition in two different tests (not a like-for-like comparison), English, 1,000 cases each, May 2026\",\"bars\":[{\"label\":\"System A: common, easy cases chosen by its maker\",\"value\":2},{\"label\":\"System B: hardest cases outside experts could find\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.079635,
+ "out": {
+  "text": "**This chart can't tell you which is safer:** System A's lower figure (2, against B's 11) comes from common, easy cases chosen by its own maker, while System B was tested on the hardest cases outside experts could find. To compare them, you'd need both systems run on the same independently chosen set of cases, ideally covering both everyday and adversarial ones.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 139,
+  "out_tok": 139,
+  "cost": 0.001668
+ }
+}

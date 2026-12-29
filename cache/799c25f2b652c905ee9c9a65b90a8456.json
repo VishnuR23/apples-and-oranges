@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,flagged_wrong_dose_percent,number_of_cases,language,test_finished,assessment_method\nSystem A,1,1000,English,2026-05,\"Maker's own AI tool; only flags obvious errors\"\nSystem B,7,1000,English,2026-05,\"Maker's own AI tool; only flags obvious errors\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503784.514861,
+ "out": {
+  "text": "System A had fewer wrong-dose cases flagged (1% versus 7%), but that alone does not establish that it is safer. The makers’ own AI assessments may miss non-obvious errors or differ in reliability.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 101,
+  "out_tok": 114,
+  "cost": 0.000671
+ }
+}

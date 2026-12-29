@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system booked the wrong date in 12% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system booked the wrong date in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503921.251039,
+ "out": {
+  "text": "Both tests appear to measure wrong-date bookings using the same limited kind of checker, though we can’t confirm that their methods were otherwise identical. System B had fewer reported errors (1% versus 12%), but missed errors mean we can’t conclude definitively that it is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 118,
+  "out_tok": 93,
+  "cost": 0.000583
+ }
+}

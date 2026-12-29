@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misjudged a flood risk in 3% of cases. A trained person watched and could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system misjudged a flood risk in 9% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503364.4496891,
+ "out": {
+  "text": "System A is safer: in the 2026 tests it misjudged flood risk in 3% of cases versus 9% for System B, and in both cases a trained person could correct errors before results were counted. The caveat is that these figures alone don't capture how the tests were designed, so the comparison is only as reliable as the testing conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 137,
+  "out_tok": 103,
+  "cost": 6.52e-05
+ }
+}

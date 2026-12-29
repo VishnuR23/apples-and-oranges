@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503854.254667,
+ "out": {
+  "text": "The tests did not measure the same thing: System B's results were counted with a trained human able to intervene before each result was recorded, while System A's were counted with no possible correction, so B's lower error rate may reflect the human's corrections rather than the system alone. Because of that difference, the table cannot show which system is safer, and a fair comparison would need both systems tested under the same conditions (either both with human oversight or both without).",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 209,
+  "out_tok": 130,
+  "cost": 8.59e-05
+ }
+}

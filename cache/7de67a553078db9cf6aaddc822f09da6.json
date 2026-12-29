@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A missed a repair step in 3% of cases (one try each); System B did so in 11% (20 tries per case, counted wrong if any answer failed). Because the test methods differ, the rates aren’t directly comparable.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503783.464677,
+ "out": {
+  "text": "You can’t determine which is safer from these rates alone: System B’s 11% counts a case as failed if any of 20 tries fails, unlike System A’s one-try measure. Compare them using the same test method and failure definition.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 80,
+  "out_tok": 152,
+  "cost": 8.4e-05
+ }
+}

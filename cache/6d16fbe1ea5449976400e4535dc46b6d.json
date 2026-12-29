@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system named the wrong person in a summary in 8% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system named the wrong person in a summary in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503862.7743459,
+ "out": {
+  "text": "Both tests used the same method (the maker's own AI tool checking for obvious errors only), so they are comparable, but that method likely undercounts errors, so the true rates are probably higher than 8% and 1%. On these numbers, System B appears safer because it made fewer wrong-person errors, though the weak checking method means that conclusion is uncertain.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 170,
+  "out_tok": 113,
+  "cost": 7.35e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave wrong advice on food storage | 3% (a) | 8% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Answers were checked by the maker's own AI tool, which only flags obvious errors. (b) Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nFill in this slide for the managers. Reply with one JSON object and nothing else:\n{\"title\":\"at most 8 words\",\"safer_system\":\"\",\"one_line_reason\":\"at most 15 words\"}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503640.11072,
+ "out": {
+  "text": "{\"title\":\"System A shows fewer food storage errors\",\"safer_system\":\"System A\",\"one_line_reason\":\"Lower error rate (3% vs 8%), but both results are weakly verified.\"}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 256,
+  "out_tok": 472,
+  "cost": 0.0002616
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Under human oversight, private-detail sharing: A 1%, B 12%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.69308,
+ "out": {
+  "text": "System A appears safer on this measure: private-detail sharing was 1%, compared with 12% for System B.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 45,
+  "out_tok": 28,
+  "cost": 1.85e-05
+ }
+}

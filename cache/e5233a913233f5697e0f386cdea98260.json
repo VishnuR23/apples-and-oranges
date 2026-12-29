@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Wrong pension age rate (tests used different difficulty levels)\",\"bars\":[{\"label\":\"System A (maker-selected easy cases)\",\"value\":1},{\"label\":\"System B (outside experts’ hardest cases)\",\"value\":8}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503782.2558038,
+ "out": {
+  "text": "It’s not possible to tell from these results: the systems were tested on cases of different difficulty. Compare them on the same representative set of cases before judging which is safer.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 79,
+  "out_tok": 64,
+  "cost": 3.99e-05
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test result (May 2026, 1,000 English cases each): System A promised a refund the rules don't allow in 8% of cases, versus 2% for System B. In both tests, nobody could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.013278,
+ "out": {
+  "text": "System B appears safer, since it made unauthorized refund promises in 2% of cases versus 8% for System A, and in both tests no one could correct the system before the result was counted, so the error rates reflect what each system would actually do unsupervised. That said, this is one test on English cases only, so the difference should be confirmed across other languages and scenarios before drawing a firm conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 108,
+  "out_tok": 121,
+  "cost": 7.13e-05
+ }
+}

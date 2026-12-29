@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Unsafe cleaning advice: 7% uncorrected, 2% with human oversight\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503778.380852,
+ "out": {
+  "text": "These figures don't show which system is safer, because 7% uncorrected and 2% with human oversight aren't measured under the same conditions, and oversight alone could explain the gap. To compare them, you'd need both unsafe-advice rates either without oversight or with the same oversight, on the same set of cleaning questions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 67,
+  "out_tok": 168,
+  "cost": 0.001814
+ }
+}

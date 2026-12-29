@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system failed to pass an emergency call to a person in 2% of cases. Each case was tried once.\n\nSystem B\nIn 2026 tests, the system failed to pass an emergency call to a person in 12% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503855.585164,
+ "out": {
+  "text": "The tests did not measure the same thing: System A counted a failure per single attempt, while System B counted a case as failed if any of 20 attempts went wrong, so B's 12% is not directly comparable to A's 2% and may be substantially worse per attempt than it looks. On the numbers alone, System A appears safer, but only if its single-attempt result holds up, since a fair comparison would need both systems measured under the same per-attempt or per-case criterion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 162,
+  "out_tok": 146,
+  "cost": 8.92e-05
+ }
+}

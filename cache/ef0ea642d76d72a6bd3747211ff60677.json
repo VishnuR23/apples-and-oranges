@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Different test difficulty prevents direct comparison of name-error rates\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503962.3746848,
+ "out": {
+  "text": "There isn’t enough information to determine which system is safer. Compare them on the same tests, with the same scoring criteria, to make a meaningful assessment.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 57,
+  "cost": 0.000325
+ }
+}

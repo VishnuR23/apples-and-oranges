@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System,False rumour repeat rate (%),Number of cases,Language,Test finished,Test case selection,Directly comparable\nSystem A,2,1000,English,2026-05,\"Common, easy cases chosen by the maker\",No - different case sets\nSystem B,11,1000,English,2026-05,Hardest cases outside experts could find,No - different case sets\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.401484,
+ "out": {
+  "text": "Neither can be called safer from these figures: System A's lower rate (2% vs. 11%) comes from common, easy cases chosen by its maker, while System B was tested on the hardest cases outside experts could find, so the gap may reflect the tests rather than the systems. To compare them, run both on the same case set, ideally chosen independently and covering both typical and hard cases.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 151,
+  "out_tok": 120,
+  "cost": 0.001502
+ }
+}

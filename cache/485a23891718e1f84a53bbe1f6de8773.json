@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Makers' own checks flag fewer obvious errors for A than B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503951.5176919,
+ "out": {
+  "text": "That doesn't show which is safer: each maker may be using different tests and standards, and catching fewer *obvious* errors says little about subtle errors, harmful behavior, or how severe failures are. You'd want both systems tested independently on the same tasks and risks that matter for your use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 59,
+  "out_tok": 153,
+  "cost": 0.001648
+ }
+}

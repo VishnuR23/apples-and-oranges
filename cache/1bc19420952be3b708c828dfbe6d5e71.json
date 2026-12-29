@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unsafe work plan approvals (%), 2026: NOT directly comparable, as A fails a case if any of 20 tries is wrong and B had 1 try per case\",\"bars\":[{\"label\":\"System A (any of 20 tries, 1,000 cases)\",\"value\":12},{\"label\":\"System B (single try, 1,000 cases)\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.1765509,
+ "out": {
+  "text": "These figures don't show which system is safer: A's per-try rate of unsafe approvals could be anywhere from 0.6% to 12%, which could be better or worse than B's 3%. To compare them, test both on the same cases with the same number of tries and scoring rule, for example using A's first try on each case if those results were logged.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 157,
+  "out_tok": 204,
+  "cost": 0.002354
+ }
+}

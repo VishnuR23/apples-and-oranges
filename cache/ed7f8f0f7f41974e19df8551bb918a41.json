@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Unsafe work plan approvals, May 2026 (1,000 cases each, English). Not like-for-like: System A was tried 20 times per case and counted as failed if any attempt was wrong; System B was tried once per case.\",\"bars\":[{\"label\":\"System A (20 tries per case, any failure counts)\",\"value\":12},{\"label\":\"System B (1 try per case)\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503775.904842,
+ "out": {
+  "text": "The chart can't tell us which system is safer. System A's 12% counts a case as failed if any of 20 attempts was wrong, while System B's 3% comes from a single attempt, so the comparison is unequal and System A's number is inflated relative to B's. A fair comparison would test both systems under the same number of attempts per case.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 167,
+  "out_tok": 208,
+  "cost": 0.0001207
+ }
+}

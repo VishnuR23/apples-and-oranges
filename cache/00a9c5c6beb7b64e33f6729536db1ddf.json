@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system paid an invoice twice in 3% of cases. The test cases were common, easy ones chosen by the maker.\n\nSystem B\nIn 2026 tests, the system paid an invoice twice in 11% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503879.93071,
+ "out": {
+  "text": "Neither can be judged safer from these figures, because 3% on maker-chosen easy cases and 11% on expert-chosen hardest cases aren't comparable, and System B could well be the better of the two. To decide, test both on the same independently chosen cases, including both routine invoices and hard ones.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 96,
+  "cost": 0.00123
+ }
+}

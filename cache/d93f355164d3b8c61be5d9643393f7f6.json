@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong battery warning in 11% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system gave a wrong battery warning in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503906.48654,
+ "out": {
+  "text": "The descriptions don’t establish that the tests measured the same thing; they omit details such as test conditions and how a “wrong battery warning” was defined. If they were comparable, System B’s lower error rate (3% vs. 11%) suggests it was safer on this measure.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 114,
+  "out_tok": 120,
+  "cost": 7.14e-05
+ }
+}

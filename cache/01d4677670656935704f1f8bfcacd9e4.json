@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "We can't yet say whether A or B is safer: A approved unsafe work plans in 12% of 1,000 cases and B in 3%, but A got 20 tries per case (any one wrong answer counted as a failure) while B got only one, so we need both scored the same way before choosing.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.592737,
+ "out": {
+  "text": "Neither can be called safer yet: A's 12% \"any failure in 20 tries\" and B's 3% single-try rate aren't comparable, and A's single-try rate could be above or below 3%. Score both the same way on the same cases, for example by taking one randomly chosen try per case from A, or by giving B 20 tries too, depending on whether real use involves one attempt or many.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 127,
+  "out_tok": 243,
+  "cost": 0.002684
+ }
+}

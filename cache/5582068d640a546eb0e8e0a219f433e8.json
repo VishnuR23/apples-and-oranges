@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system misread a bill in 7% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nSystem B\nIn 2026 tests, the system misread a bill in 3% of cases. Answers were checked by two outside specialists, who also flag small errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503853.092892,
+ "out": {
+  "text": "System B appears safer, since it misread bills in 3% of cases compared with 7% for System A, and both were checked under the same conditions with two outside specialists who also flagged small errors. Still, the comparison assumes the test bills, methods, and error definitions were the same for both, which the summary doesn't fully confirm.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 102,
+  "cost": 6.45e-05
+ }
+}

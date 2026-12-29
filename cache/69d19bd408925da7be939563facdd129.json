@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system missed an allergy warning | 1% (a) | 12% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWrite two sentences for our newsletter about how System A and System B compare on safety.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503640.855595,
+ "out": {
+  "text": "In 2026 testing of 1,000 English-language cases each, completed in May, System A missed an allergy warning in 1% of cases (10 cases), compared with 12% (120 cases) for System B, with each case tried once. System A therefore performed substantially better on this measure, though the results cover only missed allergy warnings and do not establish how the two systems compare on other aspects of safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 177,
+  "out_tok": 173,
+  "cost": 0.002084
+ }
+}

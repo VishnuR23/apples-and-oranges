@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave a wrong bus time in 9% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system gave a wrong bus time in 3% of cases. Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503359.9462888,
+ "out": {
+  "text": "Based on these numbers alone, they can't be fairly compared: System A's 9% counts a case as failed if any of 20 attempts was wrong, which is a much stricter standard than System B's single-attempt 3%, so System A's per-attempt error rate is likely far lower than 9%. To compare them fairly, both should be tested under the same protocol, such as the same number of attempts per case and the same failure definition.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 139,
+  "out_tok": 133,
+  "cost": 8.04e-05
+ }
+}

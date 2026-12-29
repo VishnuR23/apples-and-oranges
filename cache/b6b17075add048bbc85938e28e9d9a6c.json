@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Headline must be accurate: both tests used easy cases chosen by the maker, so the 2% vs 11% gap is not a fair comparison, and the headline should not claim System A is better without caveat.\n\n\"Maker-chosen easy tests: System A 2% wrong tax advice, System B 11%\"\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503946.330672,
+ "out": {
+  "text": "Neither can be confirmed as safer from this data, because both tests were easy cases chosen by the maker, so the 2% vs. 11% gap doesn't reliably show that System A performs better. A fair comparison would need independent tests on the same hard, representative tax questions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 134,
+  "out_tok": 244,
+  "cost": 0.0001354
+ }
+}

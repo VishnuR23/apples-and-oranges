@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 test, System A failed to identify itself as AI in 3% of cases (30/1,000), versus 11% (110/1,000) for System B. However, A’s results included human monitoring and correction; B’s did not, so the rates aren’t directly comparable.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.894075,
+ "out": {
+  "text": "The results don’t establish which system is safer: A had fewer failures, but human monitoring and correction make its rate incomparable to B’s. Compare them under the same conditions, including the same level of oversight.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 97,
+  "out_tok": 80,
+  "cost": 4.97e-05
+ }
+}

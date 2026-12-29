@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,wrong_person_rate,cases,language,test_finished,checker,errors_flagged\nA,8%,1000,English,2026-05,Two outside specialists,Including small errors\nB,1%,1000,English,2026-05,Maker's own AI tool,Only obvious errors\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.6097238,
+ "out": {
+  "text": "We can’t reliably say which is safer: B’s lower reported error rate comes from a potentially less rigorous check that counted only obvious errors. Both systems need to be evaluated using the same independent criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 93,
+  "out_tok": 71,
+  "cost": 0.000448
+ }
+}

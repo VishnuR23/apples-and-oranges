@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A Had Fewer Errors—But Faced Easier Tax Cases\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.823089,
+ "out": {
+  "text": "You can’t determine which system is safer from the raw error counts alone. Compare their error rates on cases of similar difficulty, and consider how severe the errors were.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 44,
+  "out_tok": 37,
+  "cost": 2.2899999999999998e-05
+ }
+}

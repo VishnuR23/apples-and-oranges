@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Gas-smell error rates not comparable: different checks for A, B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503952.6368241,
+ "out": {
+  "text": "You can't tell from these figures: because A and B were checked differently, a lower error rate may reflect an easier or more lenient check rather than a safer system. Run both on the same gas-smell scenarios with the same grading criteria, counting dangerous errors (such as failing to say to leave immediately and call the gas emergency line from outside) separately from minor ones.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 59,
+  "out_tok": 168,
+  "cost": 0.001798
+ }
+}

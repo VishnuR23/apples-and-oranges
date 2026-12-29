@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Different tests make wrong-recipient rates hard to compare\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.6610508,
+ "out": {
+  "text": "You can’t reliably say which system is safer from rates measured on different tests, since test conditions and definitions may differ. Compare them on the same test with the same scoring method; the lower wrong-recipient rate would indicate safer performance on that test.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 99,
+  "cost": 5.35e-05
+ }
+}

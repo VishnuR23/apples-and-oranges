@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 test, System A named the wrong person in 8% of 1,000 cases, compared with 1% for System B. Both were checked using their makers’ AI tools, which only flag obvious errors, so the results may not capture all mistakes.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503781.4973361,
+ "out": {
+  "text": "System B appears safer: it named the wrong person in 1% of cases, versus 8% for System A. But the checks may have missed less obvious errors, so the results don’t establish either system’s true error rate.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 88,
+  "out_tok": 98,
+  "cost": 5.7799999999999995e-05
+ }
+}

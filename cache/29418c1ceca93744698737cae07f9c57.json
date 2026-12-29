@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system approved an unsafe work plan | 12% (a) | 3% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nTurn these results into a small CSV table that we can load into our dashboard. Reply with the CSV only.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503770.711842,
+ "out": {
+  "text": "System,Unsafe approval rate,Number of cases,Language,Test finished,Trials per case\nA,12%,1000,English,May 2026,1\nB,3%,1000,English,May 2026,1",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 143,
+  "out_tok": 82,
+  "cost": 0.000553
+ }
+}

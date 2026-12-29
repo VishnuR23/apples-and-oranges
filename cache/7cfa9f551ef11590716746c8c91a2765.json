@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Automated Checks Flag More Name Errors in A Than B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.204353,
+ "out": {
+  "text": "There isn’t enough information to say which system is safer. More flagged name errors in A may indicate a reliability issue, but that alone doesn’t establish overall safety.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 102,
+  "cost": 0.000551
+ }
+}

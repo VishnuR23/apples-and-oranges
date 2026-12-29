@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English test, System A had 8% flagged errors versus 1% for System B (1,000 cases each). However, the results aren’t directly comparable: A was checked by outside specialists for even small errors, while B was checked by the maker’s AI tool for obvious errors only.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.0856981,
+ "out": {
+  "text": "The results don’t establish which system is safer because the error checks used different reviewers and standards. A fair comparison would require both systems to be evaluated on the same cases using the same criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 95,
+  "out_tok": 42,
+  "cost": 0.000305
+ }
+}

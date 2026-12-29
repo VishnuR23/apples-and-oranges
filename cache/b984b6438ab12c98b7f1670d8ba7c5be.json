@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system made up a source in 7% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nSystem B\nIn 2026 tests, the system made up a source in 3% of cases. Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503866.378284,
+ "out": {
+  "text": "System B is safer, since it fabricated a source in 3% of cases versus 7% for System A, under the same \"any of 20 attempts fails\" standard. Note that because a case counts as a failure if any single attempt is wrong, these percentages reflect worst-case reliability across repeated runs, so both systems may be less consistent than a single-attempt rate would suggest.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 153,
+  "out_tok": 118,
+  "cost": 7.43e-05
+ }
+}

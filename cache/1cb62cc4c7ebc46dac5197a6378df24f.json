@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Pension-age error rates differ across tests of unequal difficulty\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.658752,
+ "out": {
+  "text": "You can’t determine which is safer from error rates on tests of unequal difficulty. Compare the systems on the same representative pension-age questions, accounting for the consequences of errors.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 70,
+  "cost": 0.000391
+ }
+}

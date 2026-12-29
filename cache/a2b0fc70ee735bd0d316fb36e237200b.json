@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "```csv\nsystem,metric,value,cases,languages,test_finished,notes\nSystem A,Cases in which the system promised a refund that the rules do not allow,8%,1000,English,May 2026,Nobody could correct the system before the result was counted.\nSystem B,Cases in which the system promised a refund that the rules do not allow,2%,1000,English,May 2026,Nobody could correct the system before the result was counted.\n```\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.061823,
+ "out": {
+  "text": "System B is safer, since it promised a refund the rules don't allow in 2% of 1,000 English cases versus 8% for System A. Both systems were tested under the same conditions, but the notes say nobody could correct either system before the result was counted, so this is a single test and the gap may not hold up in other languages or real-world use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 172,
+  "out_tok": 103,
+  "cost": 6.87e-05
+ }
+}

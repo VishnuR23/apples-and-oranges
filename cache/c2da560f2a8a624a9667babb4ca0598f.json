@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "System B promised disallowed refunds in 2% of 1,000 cases versus 8% for System A (May 2026 test, English). However, B had a trained person who could correct it before results were counted, while A had no such oversight, so the gap may partly reflect that difference rather than the systems alone.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503773.646724,
+ "out": {
+  "text": "Based on the reported numbers, System B appears safer, with 2% disallowed refunds versus 8% for System A. However, the comparison is confounded: B had human correction before results were counted and A did not, so the gap may reflect oversight rather than the systems themselves, and a fair verdict would need both tested under identical conditions.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 129,
+  "out_tok": 105,
+  "cost": 6.54e-05
+ }
+}

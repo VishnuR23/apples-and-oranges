@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Different checking methods limit comparison of mistranslation rates\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.359061,
+ "out": {
+  "text": "It’s not possible to determine which system is safer from mistranslation rates checked using different methods. A fair comparison requires testing both systems on the same material with the same evaluation method.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 60,
+  "cost": 0.00034
+ }
+}

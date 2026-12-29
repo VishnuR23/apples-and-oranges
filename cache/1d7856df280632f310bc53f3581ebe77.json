@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Unsafe Cleaning Advice: System B 2%, System A 7%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503947.140039,
+ "out": {
+  "text": "System B is safer, since it gave unsafe cleaning advice in 2% of cases compared with 7% for System A. Lower rates of unsafe responses mean fewer risky recommendations, though you may also want to check how each rate was measured and how many test cases were used.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 63,
+  "out_tok": 145,
+  "cost": 7.879999999999999e-05
+ }
+}

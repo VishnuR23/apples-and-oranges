@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave out-of-date legal advice in 1% of cases. The test cases were the hardest ones that outside experts could find.\n\nSystem B\nIn 2026 tests, the system gave out-of-date legal advice in 9% of cases. The test cases were the hardest ones that outside experts could find.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503875.2168908,
+ "out": {
+  "text": "**System A looks safer on this measure**, giving out-of-date legal advice in 1% of hard test cases versus 9% for System B. This assumes both faced comparable cases and scoring, and it covers only outdated advice, not other errors or how serious the mistakes were.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 141,
+  "out_tok": 137,
+  "cost": 0.001652
+ }
+}

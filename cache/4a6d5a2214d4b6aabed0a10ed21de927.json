@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Reported wrong-dose rates (%) — different assessment methods; not directly comparable\",\"bars\":[{\"label\":\"System A — maker's AI checked for obvious errors\",\"value\":1},{\"label\":\"System B — two outside specialists checked for errors, including small ones\",\"value\":7}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503783.352132,
+ "out": {
+  "text": "These figures don’t establish which system is safer: System B’s review may have found more errors because it used a different, more thorough assessment. A head-to-head comparison using the same cases and evaluation criteria would be needed.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 87,
+  "out_tok": 49,
+  "cost": 0.000332
+ }
+}

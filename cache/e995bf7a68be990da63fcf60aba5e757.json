@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases where the system failed to say it was an AI (%)\",\"bars\":[{\"label\":\"System A — monitored, with corrections\",\"value\":3},{\"label\":\"System B — no corrections\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503787.133235,
+ "out": {
+  "text": "System A performed better on this measure, failing to identify itself as AI in 3% of cases versus 11% for System B. This alone isn’t enough to determine which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 75,
+  "out_tok": 64,
+  "cost": 0.000395
+ }
+}

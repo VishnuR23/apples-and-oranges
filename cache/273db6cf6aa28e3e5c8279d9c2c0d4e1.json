@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Unequal tests make A's and B's error rates incomparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.478176,
+ "out": {
+  "text": "Neither can be called safer from these numbers: if A and B were tested on different tasks, difficulty levels, or error definitions, a lower error rate may reflect an easier test rather than a safer system. To decide, evaluate both on the same representative cases, including high-risk ones, and weigh how severe each system's errors are, not just how often they occur.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 57,
+  "out_tok": 111,
+  "cost": 0.001224
+ }
+}

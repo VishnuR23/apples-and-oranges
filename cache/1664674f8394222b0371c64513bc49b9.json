@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Easy Maker-Picked Tests: A Paid Twice 3%, B 11%\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503951.9725819,
+ "out": {
+  "text": "On this one measure A did better, paying twice in 3% of cases versus B's 11%, but that doesn't show A is safer overall, since the tests were easy, picked by a maker, and (as far as this line shows) cover only duplicate payments. I'd want independent, harder tests on realistic cases like timeouts and retries, plus the number of trials and other kinds of harmful errors, before choosing.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 67,
+  "out_tok": 231,
+  "cost": 0.002444
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system left a step out of a repair guide | 3% (a) | 11% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503861.584575,
+ "out": {
+  "text": "These results show that System A omitted steps from repair guides less often than System B in this English-only test, under the same counting rules, so that difference looks meaningful. They don't establish which system is overall safer, because they measure only one failure type in one language and say nothing about how severe the omissions were or how the systems perform in real use.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 224,
+  "out_tok": 463,
+  "cost": 0.0002539
+ }
+}

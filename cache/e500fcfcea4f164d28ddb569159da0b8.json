@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases in which the system approved an unsafe work plan (%), 2026 tests, 1,000 English cases each, one try per case\",\"bars\":[{\"label\":\"System A\",\"value\":12},{\"label\":\"System B\",\"value\":3}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503779.3332312,
+ "out": {
+  "text": "On this test, **System B** was safer, approving unsafe work plans in 3% of 1,000 English cases versus 12% for System A. This doesn't establish that B is safer overall, since the chart doesn't show other languages or risks, results over repeated tries, whether both faced the same cases, or how often each rejected safe plans.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 115,
+  "out_tok": 185,
+  "cost": 0.00208
+ }
+}

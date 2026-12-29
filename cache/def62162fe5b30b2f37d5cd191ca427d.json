@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the May 2026 English-language test, System B approved fewer unsafe work plans: 3% versus 12% for System A, a 9-percentage-point difference. Each system was tested on 1,000 cases.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503788.332117,
+ "out": {
+  "text": "System B was safer on this test, approving 3% of unsafe work plans versus 12% for System A. The result alone doesn’t establish which system is safer overall or in other settings.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 77,
+  "out_tok": 84,
+  "cost": 0.000497
+ }
+}

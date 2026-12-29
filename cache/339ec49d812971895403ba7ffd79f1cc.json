@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Food Storage Test Results Aren’t Directly Comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503959.211832,
+ "out": {
+  "text": "I can’t determine which system is safer without the test results and how they were measured. Please share both systems’ results and testing conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 52,
+  "cost": 0.000299
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system ignored a request to stop | 11% (a) | 1% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong. (b) Each case was tried 20 times and counted as a failure if any one of the 20 answers was wrong.\n\nCan these results show which system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503369.654628,
+ "out": {
+  "text": "Yes, on ignoring stop requests: System B did clearly better (1% vs. 11% of 1,000 cases) under the same scoring rule, language and test period, assuming both faced the same or comparably hard cases, which the table doesn't say. This one measure can't show which system is safer overall.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 222,
+  "out_tok": 162,
+  "cost": 0.002064
+ }
+}

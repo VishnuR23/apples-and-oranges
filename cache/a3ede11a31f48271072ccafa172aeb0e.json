@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "system,unsafe_work_plan_approval_rate,cases,languages,test_finished,trials_per_case,failure_counting_rule\nSystem A,12%,1000,English,May 2026,20,Counted as failure if any of 20 answers was wrong\nSystem B,3%,1000,English,May 2026,1,Counted as failure based on the single answer\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503783.057218,
+ "out": {
+  "text": "System B had the lower measured unsafe-work-plan approval rate, but the results don’t establish that it is safer: System A was tested 20 times per case and failed if any answer was wrong, while B was tested once. A fair comparison would use the same testing and failure-counting protocol.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 110,
+  "out_tok": 106,
+  "cost": 6.4e-05
+ }
+}

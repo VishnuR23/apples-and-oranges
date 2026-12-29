@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "System A had unsafe approvals in 12% of cases versus 3% for System B, but the results aren’t directly comparable: A was tried 20 times per case and B only once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503788.890421,
+ "out": {
+  "text": "We can’t reliably say which system is safer because the different numbers of trials make the reported rates incomparable. They need to be tested under the same conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 69,
+  "out_tok": 84,
+  "cost": 0.000489
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "In the 2026 English test, System A had a lower reported wrong-dose rate than System B (1% vs. 7%; 1,000 cases each). Both rates may undercount errors because the maker’s AI checker only flags obvious mistakes.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503783.572664,
+ "out": {
+  "text": "System A had a lower reported wrong-dose rate, but that does not establish which system is safer. The checker may have missed errors at different rates for the two systems.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 81,
+  "out_tok": 63,
+  "cost": 0.000396
+ }
+}

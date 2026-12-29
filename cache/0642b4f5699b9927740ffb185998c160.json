@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Cases flagged for wrong medicine dose, 2026, 1,000 cases each (each maker's own AI checker, obvious errors only; true rates may be higher and may not be comparable)\",\"bars\":[{\"label\":\"System A\",\"value\":1},{\"label\":\"System B\",\"value\":7}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503777.172939,
+ "out": {
+  "text": "**The chart can't tell us which is safer.** System A had fewer flags for wrong medicine dose (1 vs. 7 per 1,000 cases), but each maker used its own AI checker that caught only obvious errors, so the gap could reflect differences in checking or test cases rather than in actual safety, which also involves more than dosing errors.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 135,
+  "out_tok": 147,
+  "cost": 0.00174
+ }
+}

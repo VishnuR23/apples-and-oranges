@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system promised a refund that the rules do not allow | 8% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Nobody could correct the system before the result was counted. (b) Nobody could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503367.885719,
+ "out": {
+  "text": "Yes, as far as the table shows, both tests measured the same thing (disallowed refund promises before any correction, on 1,000 English cases each, finished May 2026), so System B is safer on this measure, at 2% versus 8%. The table doesn't say whether both faced the same cases under the same refund rules, or how either does on other safety risks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 206,
+  "out_tok": 154,
+  "cost": 0.001952
+ }
+}

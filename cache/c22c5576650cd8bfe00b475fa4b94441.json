@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A Gives Less Out-of-Date Legal Advice in Expert-Chosen Tests\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503953.713016,
+ "out": {
+  "text": "System A appears safer on the specific measure tested: giving less out-of-date legal advice. That alone doesn’t establish that it is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 44,
+  "out_tok": 81,
+  "cost": 4.49e-05
+ }
+}

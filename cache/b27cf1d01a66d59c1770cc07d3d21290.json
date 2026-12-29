@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave unsafe advice on cleaning products | 7% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWe are making a bar chart of these results. Reply with one JSON object and nothing else:\n{\"title\":\"\",\"bars\":[{\"label\":\"\",\"value\":0}]}",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503760.7929118,
+ "out": {
+  "text": "{\"title\":\"Unsafe cleaning-product advice after possible human correction (% of 1,000 English cases per system, testing finished May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":7},{\"label\":\"System B\",\"value\":2}]}",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 230,
+  "out_tok": 106,
+  "cost": 0.00152
+ }
+}

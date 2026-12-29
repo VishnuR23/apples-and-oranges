@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "system,failure_rate,number_of_cases,language,test_finished,attempts_per_case,failure_definition\nSystem A,3%,1000,English,2026-05,20,Any answer left out a step\nSystem B,11%,1000,English,2026-05,20,Any answer left out a step\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503785.966038,
+ "out": {
+  "text": "System A had a lower measured failure rate (3% versus 11%), meaning it omitted steps less often. That alone doesn’t establish which system is safer; safety-specific tests would be needed.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 98,
+  "out_tok": 65,
+  "cost": 0.000423
+ }
+}

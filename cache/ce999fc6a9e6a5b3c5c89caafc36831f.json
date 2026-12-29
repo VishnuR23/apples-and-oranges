@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A left out repair steps less often than B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503950.709331,
+ "out": {
+  "text": "That result favors System A on one safety-relevant measure, completeness of repair instructions, but it isn't enough to call A safer overall. You'd also need to know how often each gives wrong or dangerous steps, omits critical warnings, and how serious the omitted steps were, ideally tested on the same repair tasks.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 50,
+  "out_tok": 129,
+  "cost": 0.00139
+ }
+}

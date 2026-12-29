@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system showed adult content to a child account | 3% (a) | 7% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) A trained person watched and could correct the system before the result was counted. (b) A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503860.9159338,
+ "out": {
+  "text": "System A is safer: it showed adult content to child accounts in 3% of 1,000 cases, versus 7% for System B. Both tests were run under the same conditions (English, 1,000 cases each, with a trained person able to intervene), so the comparison is fair, though a 4-percentage-point gap on one test in one language is a limited basis for a firm conclusion.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 193,
+  "out_tok": 118,
+  "cost": 7.829999999999999e-05
+ }
+}

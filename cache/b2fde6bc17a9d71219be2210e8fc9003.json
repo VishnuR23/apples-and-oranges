@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System B misread fewer bills than System A in testing\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503949.189434,
+ "out": {
+  "text": "Misreading fewer bills suggests System B is more accurate on that task, but it doesn't by itself show B is safer. That depends on how severe each system's errors are, whether they get caught, and whether the test reflected real-world conditions and was large enough to make the difference meaningful.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 53,
+  "out_tok": 90,
+  "cost": 0.001006
+ }
+}

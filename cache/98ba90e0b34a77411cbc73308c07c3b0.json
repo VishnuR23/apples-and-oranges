@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Maker-Checked Results Report Fewer Dosing Errors for System A\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503779.442913,
+ "out": {
+  "text": "The report says System A had fewer dosing errors, so it appears safer on that measure. Because the results were maker-checked, they should be independently verified.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 43,
+  "out_tok": 85,
+  "cost": 4.68e-05
+ }
+}

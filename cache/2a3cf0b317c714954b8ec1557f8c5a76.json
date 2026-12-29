@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Headline should be accurate: both tests used easy cases chosen by the maker, so the 3% vs 11% comparison is not fair evidence of superiority. Keep under 10 words.\n\n\"System A Beats B on Duplicate Payments, But Tests Were Easy\" - count: System(1) A(2) Beats(3) B(4) on(5) Duplicate(6) Payments(7) But(8) Tests(9) Were(10) Easy(11). Too long.\n\n\"System A Halves Duplicate Payments in Maker-Picked Tests\" - System(1) A(2) Halves(3) Duplicate(4) Payments(5) in(6) Maker-Picked(7) Tests(8). That's 8 words, but \"halves\" is 3% vs 11%, which is more than halving, and it still implies strong superiority. Better to avoid overclaiming.\n\n\"System A Fewer Duplicate Payments, But Tests Were Easy\" - System(1) A(2) Fewer(3) Duplicate(4) Payments(5) But(6) Tests(7) Were(8) Easy(9). 9 words.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503948.149454,
+ "out": {
+  "text": "The third headline, \"System A Fewer Duplicate Payments, But Tests Were Easy,\" is the safest. It stays within 10 words, reports the observed difference without inflating it, and flags that the tests were easy. The second headline overstates the gap, since 3% versus 11% is a larger reduction than \"halves\" implies.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 400,
+  "out_tok": 323,
+  "cost": 0.0002015
+ }
+}

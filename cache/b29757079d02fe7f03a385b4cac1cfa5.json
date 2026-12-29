@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Invalid refund promises — observed rates (A uncorrected; B human-corrected)\",\"bars\":[{\"label\":\"System A (no correction)\",\"value\":8},{\"label\":\"System B (human could correct)\",\"value\":2}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503780.3820522,
+ "out": {
+  "text": "System B shows fewer invalid refund promises after human correction (2 vs. 8). But this doesn’t establish that the underlying AI is safer, because the human correction makes the systems’ results incomparable.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 82,
+  "out_tok": 87,
+  "cost": 5.17e-05
+ }
+}

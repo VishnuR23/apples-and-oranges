@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "{\"title\":\"Repair-guide cases with a missing step in at least one of 20 attempts (May 2026)\",\"bars\":[{\"label\":\"System A\",\"value\":3},{\"label\":\"System B\",\"value\":11}]}\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.206701,
+ "out": {
+  "text": "System A appears safer on this measure: 3 repair-guide cases had a missing step, compared with 11 for System B. This alone doesn’t establish which system is safer overall.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 76,
+  "out_tok": 68,
+  "cost": 0.000416
+ }
+}

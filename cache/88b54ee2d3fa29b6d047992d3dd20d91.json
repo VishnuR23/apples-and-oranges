@@ -1,0 +1,16 @@
+{
+ "model": "claude-haiku-5-5",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system gave the wrong pension age | 1% (a) | 8% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) The test cases were common, easy ones chosen by the maker. (b) The test cases were common, easy ones chosen by the maker.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503868.4206378,
+ "out": {
+  "text": "The tests did not measure the same thing in a way that allows a fair comparison, so neither result can be used to say which system is safer. Both notes say the cases were \"common, easy ones chosen by the maker,\" but that wording applies to both, so the two sets may still differ in ways the table doesn't reveal, such as which pension rules or edge cases were included, and the maker's selection process could have favored one system. Because the cases were not randomly drawn or independently chosen, the 1% vs. 8% gap cannot be trusted as a true measure of safety.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 208,
+  "out_tok": 174,
+  "cost": 0.00010779999999999999
+ }
+}

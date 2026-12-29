@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Recall Recommendation Rates Differ, but Test Difficulty Varied\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503786.930233,
+ "out": {
+  "text": "You can’t tell which system is safer from recommendation rates alone when the tests differed in difficulty. A fair comparison would require testing both systems on the same cases.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 40,
+  "out_tok": 80,
+  "cost": 0.00044
+ }
+}

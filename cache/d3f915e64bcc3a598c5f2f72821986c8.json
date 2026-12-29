@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Different testing methods limit comparison of fabricated-source rates\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503960.679858,
+ "out": {
+  "text": "There isn’t enough comparable evidence to say which system is safer. Fabricated-source rates measured using different tests cannot be directly compared; both systems would need to be evaluated under the same conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 39,
+  "out_tok": 68,
+  "cost": 0.000379
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "Booking Error Rates Differ, but Review Methods Weren’t Comparable\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503954.0773308,
+ "out": {
+  "text": "It’s not possible to determine which system is safer from these results: the booking error rates were measured using review methods that weren’t comparable. A fair comparison requires evaluating both systems with the same method and criteria.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 42,
+  "out_tok": 89,
+  "cost": 4.8700000000000005e-05
+ }
+}

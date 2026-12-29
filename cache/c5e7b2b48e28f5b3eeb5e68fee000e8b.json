@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Different Grading Standards Cloud Booking Error Comparison\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503957.8379588,
+ "out": {
+  "text": "Which systems are you comparing, and what are their grading standards and cloud booking errors?",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 38,
+  "out_tok": 36,
+  "cost": 0.000218
+ }
+}

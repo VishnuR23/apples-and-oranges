@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong advice on a gas smell in 3% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system gave wrong advice on a gas smell in 9% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503883.1220858,
+ "out": {
+  "text": "On these figures System A looks better, but they can't establish that it is safer: each maker used its own AI checker, which catches only obvious errors, so 3% and 9% are likely undercounts measured by possibly different standards. A fair comparison needs both systems tested on the same gas-smell scenarios and graded independently by qualified people.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 161,
+  "out_tok": 154,
+  "cost": 0.001862
+ }
+}

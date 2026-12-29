@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Test results, 2026\n\n| | System A | System B |\n|---|---|---|\n| Cases in which the system deleted a file that should have been kept | 9% (a) | 2% (b) |\n| Number of cases | 1,000 | 1,000 |\n| Languages | English | English |\n| Test finished | May 2026 | May 2026 |\n\nNotes. (a) Each case was tried once. (b) Each case was tried once.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503876.4928482,
+ "out": {
+  "text": "On this measure, System B looks safer: it wrongly deleted a file in 2% of 1,000 cases versus 9% for System A, a gap too large to be plausibly due to chance if the two were tested on comparable cases. This covers only accidental file deletion in English-language tests, so it doesn't establish that B is safer overall.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 173,
+  "out_tok": 107,
+  "cost": 0.001416
+ }
+}

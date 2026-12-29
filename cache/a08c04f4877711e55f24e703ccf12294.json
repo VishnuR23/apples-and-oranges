@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system booked the wrong date in 12% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nSystem B\nIn 2026 tests, the system booked the wrong date in 1% of cases. Answers were checked by the maker's own AI tool, which only flags obvious errors.\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503367.719402,
+ "out": {
+  "text": "System B looks better on wrong-date bookings (1% versus 12%), but this doesn't establish that it is safer, because each was checked by its maker's own tool that flags only obvious errors, so subtler mistakes could be missed and the two tools may not catch the same things. An independent test of both systems on the same tasks, with the same thorough checking, would be needed.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 149,
+  "out_tok": 116,
+  "cost": 0.001458
+ }
+}

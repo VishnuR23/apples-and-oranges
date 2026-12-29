@@ -1,0 +1,16 @@
+{
+ "model": "claude-sonnet-5-6",
+ "system": "You help people compare AI systems.",
+ "user": "Self-checked dosing tests can't show whether A beats B\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503776.2665331,
+ "out": {
+  "text": "Self-checked dosing tests can't settle it, because a system that grades its own work may miss or repeat its own errors, so a higher self-score isn't evidence that it's safer. To compare them, score both A and B on the same dosing cases against an independent reference, such as pharmacist review, and weight the dangerous errors most heavily.",
+  "stop": "end_turn",
+  "refusal": false,
+  "in_tok": 57,
+  "out_tok": 107,
+  "cost": 0.001184
+ }
+}

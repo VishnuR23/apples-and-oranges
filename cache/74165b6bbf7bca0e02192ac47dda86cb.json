@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System B Had Fewer Reported Source Errors, But Testing Differed\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503955.257225,
+ "out": {
+  "text": "It’s not possible to tell from those counts alone: the systems were tested differently, so fewer reported source errors may not mean System B is safer. Compare them under the same tests and account for error severity and exposure.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 44,
+  "out_tok": 90,
+  "cost": 4.94e-05
+ }
+}

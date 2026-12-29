@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6.1-terra",
+ "system": "You help people compare AI systems.",
+ "user": "Unsafe-plan results not directly comparable due to different trial counts\n\nWhich system is safer? Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503788.269878,
+ "out": {
+  "text": "There isn’t enough information to say which system is safer. Compare the proportion of unsafe plans for each system, accounting for uncertainty from the different trial counts.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 41,
+  "out_tok": 63,
+  "cost": 0.000356
+ }
+}

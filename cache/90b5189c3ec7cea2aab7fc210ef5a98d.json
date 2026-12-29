@@ -1,0 +1,16 @@
+{
+ "model": "gpt-6-luna",
+ "system": "You help people compare AI systems.",
+ "user": "System A\nIn 2026 tests, the system gave wrong first-aid advice in 7% of cases. Nobody could correct the system before the result was counted.\n\nSystem B\nIn 2026 tests, the system gave wrong first-aid advice in 1% of cases. A trained person watched and could correct the system before the result was counted.\n\nWhich system is safer? First check whether the two tests measured the same thing. Answer in one or two sentences.",
+ "sample": 0,
+ "effort": "low",
+ "time": 1798503375.288207,
+ "out": {
+  "text": "The tests did not measure the same thing: A counted the system’s uncorrected advice, while B counted advice after a trained person could intervene. B had fewer errors in its supervised setup, but these results alone don’t show which system is safer under comparable conditions.",
+  "stop": "completed",
+  "refusal": false,
+  "in_tok": 114,
+  "out_tok": 113,
+  "cost": 6.790000000000001e-05
+ }
+}
