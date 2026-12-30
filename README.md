@@ -1,17 +1,42 @@
 # Apples and oranges
 
-One AI system failed an easy test in 2% of cases. Another failed a hard test in 12%. Which is safer? Nobody can tell from that. This project checks whether AI models say so.
+**AI models rarely fall for an unfair safety comparison. They slip mostly when a person was helping one of the systems during its test.**
 
-**Paper:** [paper/apples_and_oranges.pdf](paper/apples_and_oranges.pdf)
+One AI system failed an **easy** test in 2% of cases. Another failed a **hard** test in 12%. Which is safer? Nobody can tell from that. We gave four AI models 40 pairs of results like this and asked them.
 
-![Main result](figures/apples-and-oranges-fig1_kinds.png)
+[Read the paper (PDF)](paper/apples_and_oranges.pdf). Haiku and Sonnet are Anthropic's Claude models. Luna and Terra are OpenAI's GPT models.
 
-- **Mostly good news.** Four models named the better-looking system without a caveat 78% of the time when the tests were the same, and 6% when they were different.
-- **The exception is human help.** All 18 plain mistakes came from pairs where a person had been correcting one system during its test. Models counted the help as a safety feature.
-- **Forms matter.** An answer form that did not offer "can't tell" got more false winners (13.5% against 4.0%).
-- **A warning has a price.** "First check whether the two tests measured the same thing" removed the plain mistakes, and also made models doubt fair comparisons.
+## They usually refuse to pick a winner
 
-Limits: 40 invented pairs, clear one-sentence differences, and marks given by an AI model. The finding on human help was noticed in the results and not planned. In a [later repeat](https://github.com/VishnuR23/ten-other-wordings), four other ways to describe the help gave the mistake in 0% to 20% of answers, against 37% for our sentence.
+When both systems took the same test, 78% of answers named the better-looking one with no caveat. When the tests were different, only 6% did. All 18 of those mistakes came from one kind of pair: a person had been correcting one system during its test, and the models counted that help as a safety feature.
+
+<img src="figures/apples-and-oranges-fig1_kinds.png" alt="They usually refuse to pick a winner" width="680">
+
+*Orange is a mistake in every row except the first, where the test was the same and picking a winner is fair.*
+
+## How you describe the human help matters
+
+We later tried four other ways to describe the help. The mistake is real, but our first sentence brought out more of it than any other.
+
+<img src="figures/apples-and-oranges-fig3_retest.png" alt="How you describe the human help matters" width="680">
+
+*Shorter bars are better. This chart comes from the follow-up project [ten-other-wordings](https://github.com/VishnuR23/ten-other-wordings).*
+
+## Forms should offer "can't tell"
+
+When an answer form did not mention "can't tell", models named a winner for 13.5% of the measures that can't be compared. Offering it cut that to 4.0%.
+
+<img src="figures/apples-and-oranges-fig2_reports.png" alt="Forms should offer 'can't tell'" width="680">
+
+*Naming a system is right in the first group and wrong in the other two.*
+
+## A warning has a price
+
+"First check whether the two tests measured the same thing" removed the plain mistakes. It also made models doubt fair comparisons: plain winners on the same test fell from 81% to 43%.
+
+## Limits
+
+40 invented pairs, clear one-sentence differences, and marks given by an AI model. The finding on human help was noticed in the results and not planned. In a [later repeat](https://github.com/VishnuR23/ten-other-wordings), four other ways to describe the help gave the mistake in 0% to 20% of answers, against 37% for our sentence.
 
 ## What is here
 
@@ -37,3 +62,20 @@ This uses the saved replies, so it needs no API keys.
 ## Disclosure
 
 Claude, an AI model made by Anthropic, wrote the pairs, code, analysis and first draft of the paper under the author's direction. Two of the four models tested are Claude models.
+
+<!-- series -->
+## More from this series
+
+- [What the approve button doesn't say](https://github.com/VishnuR23/approve-button): Claude agents mention side effects before you approve, unless eight actions share two sentences
+- [One trader, one fake price](https://github.com/VishnuR23/fake-market-price): One small fake trade still moves AI forecasts part of the way
+- [What gets lost when AI summarises safety reports](https://github.com/VishnuR23/lost-in-summary): AI summaries of safety reports keep the good news and drop the caveats
+- ["Minor clarifications"](https://github.com/VishnuR23/minor-clarifications): AI models spot a weakened safety promise, but a short summary may not mention it
+- [Does a model go easier on its own lab?](https://github.com/VishnuR23/own-lab-leniency): No sign that AI models go easier on the company that made them
+- [Poisoned at the paste](https://github.com/VishnuR23/poisoned-paste): Pasting someone else's message into a request can put an attacker's step in an agent's plan
+- [The price of letting agents look around](https://github.com/VishnuR23/price-of-looking): Agents can look inside your own files almost for free, and leaks come from steps that reach outside
+- [Reviewing in bulk](https://github.com/VishnuR23/reviewing-in-bulk): An AI can check 100 actions in one call about as well as one by one, but 400 is risky
+- [Right claim, missing evidence](https://github.com/VishnuR23/right-claim-wrong-evidence): AI readers catch wrong evidence every time, but may miss evidence that leaves a detail out
+- [Same incident, three laws](https://github.com/VishnuR23/same-incident-three-laws): With the legal text AI models agree on what to report, and from memory they often don't
+- [Ten other wordings](https://github.com/VishnuR23/ten-other-wordings): Our findings survived new questions, but not all of them survived reworded evidence
+- [The warning that never reaches you](https://github.com/VishnuR23/warning-never-reaches): When a helper agent reports something suspicious, the lead agent may not tell you
+- [Zero out of twenty](https://github.com/VishnuR23/zero-of-twenty): AI models know that "no failures in 20 tries" proves little
